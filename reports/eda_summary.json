@@ -1,0 +1,72 @@
+{
+  "summary": {
+    "rows": 16800,
+    "columns": 23,
+    "features_modelled": 14,
+    "positives": 3196,
+    "negatives": 13604,
+    "positive_rate": 0.19023809523809523,
+    "imbalance_ratio": 4.256570713391739,
+    "missing_cells": 2165,
+    "locations": 14,
+    "date_range": [
+      "2015-01-01",
+      "2024-12-31"
+    ],
+    "is_synthetic": true,
+    "source": "PHYSICS-INFORMED SIMULATION"
+  },
+  "top_spearman_correlations_with_target": {
+    "rainfall_intensity_mm_hr": 0.594,
+    "cumulative_rainfall_mm": 0.573,
+    "prev_rainfall_history_mm": 0.546,
+    "soil_moisture_pct": 0.433,
+    "humidity_pct": 0.301,
+    "temperature_c": 0.179,
+    "drainage_density_km_per_km2": 0.087,
+    "prediction_window_hr": 0.086
+  },
+  "missingness": [
+    {
+      "column": "soil_moisture_pct",
+      "missing": 687,
+      "missing_pct": 4.09
+    },
+    {
+      "column": "humidity_pct",
+      "missing": 420,
+      "missing_pct": 2.5
+    },
+    {
+      "column": "temperature_c",
+      "missing": 336,
+      "missing_pct": 2.0
+    },
+    {
+      "column": "river_proximity_m",
+      "missing": 302,
+      "missing_pct": 1.8
+    },
+    {
+      "column": "drainage_density_km_per_km2",
+      "missing": 252,
+      "missing_pct": 1.5
+    },
+    {
+      "column": "prev_rainfall_history_mm",
+      "missing": 168,
+      "missing_pct": 1.0
+    }
+  ],
+  "figures": {
+    "missing_values": "C:\\Users\\manas\\OneDrive\\Documents\\New project\\reports\\figures\\01_missing_values.png",
+    "class_balance": "C:\\Users\\manas\\OneDrive\\Documents\\New project\\reports\\figures\\02_class_balance.png",
+    "feature_distributions": "C:\\Users\\manas\\OneDrive\\Documents\\New project\\reports\\figures\\03_feature_distributions.png",
+    "correlation": "C:\\Users\\manas\\OneDrive\\Documents\\New project\\reports\\figures\\04_correlation_heatmap.png",
+    "class_boxplots": "C:\\Users\\manas\\OneDrive\\Documents\\New project\\reports\\figures\\05_class_boxplots.png",
+    "land_cover": "C:\\Users\\manas\\OneDrive\\Documents\\New project\\reports\\figures\\06_land_cover.png",
+    "location_risk": "C:\\Users\\manas\\OneDrive\\Documents\\New project\\reports\\figures\\07_location_risk.png",
+    "rainfall_vs_soilmoisture": "C:\\Users\\manas\\OneDrive\\Documents\\New project\\reports\\figures\\08_rainfall_vs_soilmoisture.png",
+    "window_effect": "C:\\Users\\manas\\OneDrive\\Documents\\New project\\reports\\figures\\09_window_effect.png"
+  }
+}

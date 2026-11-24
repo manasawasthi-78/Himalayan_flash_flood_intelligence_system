@@ -1,0 +1,46 @@
+{
+ "generated": "2026-11-15T12:46:29+00:00",
+ "dataset": "data/processed/multi_event_dataset.csv",
+ "rows": 35376,
+ "events": [
+  "HP_2005_07_DFO2689",
+  "HP_2007_08_DFO156"
+ ],
+ "locations": 528,
+ "leave_one_event_out": {
+  "applicable": true,
+  "group_column": "event_id",
+  "folds": [
+   {
+    "test_event": "HP_2005_07_DFO2689",
+    "holdout": [
+     "HP_2005_07_DFO2689"
+    ]
+   },
+   {
+    "test_event": "HP_2007_08_DFO156",
+    "holdout": [
+     "HP_2007_08_DFO156"
+    ]
+   }
+  ],
+  "why": "each flood is entirely absent from training in its fold, so the model is always scored on a flood it has never seen"
+ },
+ "leave_one_location_out": {
+  "applicable": true,
+  "group_column": "location_id",
+  "folds": 5,
+  "why": "no grid cell appears in both train and test"
+ },
+ "temporal": {
+  "applicable": true,
+  "cutoffs": [
+   {
+    "train_before": "2007-08-12",
+    "test_event": "HP_2007_08_DFO156"
+   }
+  ],
+  "why": "a chronological split needs two or more floods separated in time; with fewer, the fold would test on the same flood it trained on"
+ },
+ "warning": "no model was trained in Phase 4.5; these are configurations only"
+}

@@ -1,0 +1,14 @@
+{
+  "url": "http://127.0.0.1:8501",
+  "browser": "chrome.exe",
+  "errors_or_warnings": [
+    {
+      "type": "warning",
+      "text": "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently"
+    }
+  ],
+  "screenshots": {
+    "desktop": "dashboard-final-1648x923.png",
+    "fullpage": "dashboard-final-fullpage.png"
+  }
+}

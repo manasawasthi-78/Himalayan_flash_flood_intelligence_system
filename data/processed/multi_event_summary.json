@@ -1,0 +1,68 @@
+{
+ "generated_utc": "2026-11-15T12:46:29+00:00",
+ "events": [
+  {
+   "event_id": "HP_2007_08_DFO156",
+   "name": "Himachal Pradesh monsoon floods, 12-17 August 2007",
+   "state": "Himachal Pradesh",
+   "began": "2007-08-12",
+   "ended": "2007-08-17",
+   "gfd_id": 3164,
+   "archive": "DFO_3164_From_20070812_to_20070817.zip",
+   "rows": 8448,
+   "cells": 528,
+   "raw_positive_rows": 834,
+   "verified_positive_rows": 120,
+   "raw_positive_cells": 139,
+   "verified_positive_cells": 20,
+   "rain_max_24h_mm": 179.7,
+   "dead_dfo": 76,
+   "displaced_dfo": 15000,
+   "main_cause": "Monsoonal rain",
+   "composite": "3Day"
+  },
+  {
+   "event_id": "HP_2005_07_DFO2689",
+   "name": "Himachal Pradesh / north-west India monsoon floods, 5 July - 14 August 2005",
+   "state": "Himachal Pradesh",
+   "began": "2005-07-05",
+   "ended": "2005-08-14",
+   "gfd_id": 2689,
+   "archive": "DFO_2689_From_20050705_to_20050814.zip",
+   "rows": 26928,
+   "cells": 528,
+   "raw_positive_rows": 6109,
+   "verified_positive_rows": 861,
+   "raw_positive_cells": 149,
+   "verified_positive_cells": 21,
+   "rain_max_24h_mm": 183.9,
+   "dead_dfo": 40,
+   "displaced_dfo": 452000,
+   "main_cause": "Monsoonal rain",
+   "composite": "3Day"
+  }
+ ],
+ "rows": 35376,
+ "downloads": [
+  {
+   "key": "HP_2007_08_DFO156",
+   "role": "flood extent labels",
+   "url": "https://storage.googleapis.com/gfd_v1_4/DFO_3164_From_20070812_to_20070817.zip",
+   "path": "data/raw/real/gfd/DFO_3164_From_20070812_to_20070817.zip",
+   "bytes": 26140903,
+   "sha256": "175d72f4bf7511e76d1ec06dd7ee6d59791a2d263467a38a4dea63b1cc2460cc",
+   "verified": "file exists, non-empty, hashed",
+   "gfd_event_id": 3164
+  },
+  {
+   "key": "HP_2005_07_DFO2689",
+   "role": "flood extent labels",
+   "url": "https://storage.googleapis.com/gfd_v1_4/DFO_2689_From_20050705_to_20050814.zip",
+   "path": "data/raw/real/gfd/DFO_2689_From_20050705_to_20050814.zip",
+   "bytes": 49324923,
+   "sha256": "1cc63a6ab454677875823bf176031f83c688563c0aa024b40ee6b996a41b4ca1",
+   "verified": "file exists, non-empty, hashed",
+   "gfd_event_id": 2689
+  }
+ ]
+}

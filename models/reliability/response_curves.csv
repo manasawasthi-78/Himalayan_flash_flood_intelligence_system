@@ -1,0 +1,2185 @@
+scenario,model,intensity,probability
+"dry forest, gentle slope",svm_platt,0.0,0.07774240246762584
+"dry forest, gentle slope",svm_platt,1.0,0.06383195987206264
+"dry forest, gentle slope",svm_platt,2.0,0.05646628482602603
+"dry forest, gentle slope",svm_platt,3.0,0.04983951674981062
+"dry forest, gentle slope",svm_platt,4.0,0.04630519609846048
+"dry forest, gentle slope",svm_platt,5.0,0.04551209224399416
+"dry forest, gentle slope",svm_platt,6.0,0.04742976644505916
+"dry forest, gentle slope",svm_platt,7.0,0.0523748627466555
+"dry forest, gentle slope",svm_platt,8.0,0.061056950069793024
+"dry forest, gentle slope",svm_platt,9.0,0.0710523838269629
+"dry forest, gentle slope",svm_platt,10.0,0.08957889263547679
+"dry forest, gentle slope",svm_platt,11.0,0.11579052190453568
+"dry forest, gentle slope",svm_platt,12.0,0.15142914459298135
+"dry forest, gentle slope",svm_platt,13.0,0.19760376897791793
+"dry forest, gentle slope",svm_platt,14.0,0.25397414689838455
+"dry forest, gentle slope",svm_platt,15.0,0.3181554728315964
+"dry forest, gentle slope",svm_platt,16.0,0.38681459228910436
+"dry forest, gentle slope",svm_platt,17.0,0.45212263894309057
+"dry forest, gentle slope",svm_platt,18.0,0.5122946934272283
+"dry forest, gentle slope",svm_platt,19.0,0.5637600097324111
+"dry forest, gentle slope",svm_platt,20.0,0.6059669180867351
+"dry forest, gentle slope",svm_platt,21.0,0.6393201714050657
+"dry forest, gentle slope",svm_platt,22.0,0.6586406344831746
+"dry forest, gentle slope",svm_platt,23.0,0.673241842238442
+"dry forest, gentle slope",svm_platt,24.0,0.6813152639765937
+"dry forest, gentle slope",svm_platt,25.0,0.6840374752668136
+"dry forest, gentle slope",svm_platt,26.0,0.6824785838601856
+"dry forest, gentle slope",svm_platt,27.0,0.6776068518535415
+"dry forest, gentle slope",svm_platt,28.0,0.6702994319337966
+"dry forest, gentle slope",svm_platt,29.0,0.6613462418362251
+"dry forest, gentle slope",svm_platt,30.0,0.6514448850053342
+"dry forest, gentle slope",svm_platt,31.0,0.6447102722679
+"dry forest, gentle slope",svm_platt,32.0,0.6336905416119556
+"dry forest, gentle slope",svm_platt,33.0,0.6233745471132977
+"dry forest, gentle slope",svm_platt,34.0,0.6139835171793128
+"dry forest, gentle slope",svm_platt,35.0,0.6056269171028753
+"dry forest, gentle slope",svm_platt,36.0,0.5983279412119763
+"dry forest, gentle slope",svm_platt,37.0,0.5920466852156867
+"dry forest, gentle slope",svm_platt,38.0,0.5867004905782893
+"dry forest, gentle slope",svm_platt,39.0,0.582181245128404
+"dry forest, gentle slope",svm_platt,40.0,0.5783695022950068
+"dry forest, gentle slope",svm_platt,41.0,0.5751453836919334
+"dry forest, gentle slope",svm_platt,42.0,0.5723963907471058
+"dry forest, gentle slope",svm_platt,43.0,0.5700224220968727
+"dry forest, gentle slope",svm_platt,44.0,0.5679384251818173
+"dry forest, gentle slope",svm_platt,45.0,0.5660751798949826
+"dry forest, gentle slope",svm_platt,46.0,0.5643787198839549
+"dry forest, gentle slope",svm_platt,47.0,0.5628088568146258
+"dry forest, gentle slope",svm_platt,48.0,0.5613372022458097
+"dry forest, gentle slope",svm_platt,49.0,0.5599449972406723
+"dry forest, gentle slope",svm_platt,50.0,0.5586209744306578
+"dry forest, gentle slope",svm_platt,51.0,0.5573593998025638
+"dry forest, gentle slope",svm_platt,52.0,0.5561583770319924
+"dry forest, gentle slope",svm_platt,53.0,0.5550184476650977
+"dry forest, gentle slope",svm_platt,54.0,0.5539414855250023
+"dry forest, gentle slope",svm_platt,55.0,0.5529298616167866
+"dry forest, gentle slope",svm_platt,56.0,0.5519858440110902
+"dry forest, gentle slope",svm_platt,57.0,0.551111192988831
+"dry forest, gentle slope",svm_platt,58.0,0.5503069125961699
+"dry forest, gentle slope",svm_platt,59.0,0.5495731235633201
+"dry forest, gentle slope",svm_platt,60.0,0.5489090276608843
+"dry forest, gentle slope",svm_platt,61.0,0.5483129388890818
+"dry forest, gentle slope",svm_platt,62.0,0.5477823617534268
+"dry forest, gentle slope",svm_platt,63.0,0.5473141009661403
+"dry forest, gentle slope",svm_platt,64.0,0.5469043901688714
+"dry forest, gentle slope",svm_platt,65.0,0.5465490297961502
+"dry forest, gentle slope",svm_platt,66.0,0.5462435261594328
+"dry forest, gentle slope",svm_platt,67.0,0.5459832254090997
+"dry forest, gentle slope",svm_platt,68.0,0.5457634373795109
+"dry forest, gentle slope",svm_platt,69.0,0.5455795455469941
+"dry forest, gentle slope",svm_platt,70.0,0.5454271004889559
+"dry forest, gentle slope",svm_platt,71.0,0.5453018953372342
+"dry forest, gentle slope",svm_platt,72.0,0.5452000227524657
+"dry forest, gentle slope",svm_platt,73.0,0.545117913874201
+"dry forest, gentle slope",svm_platt,74.0,0.5450523604859968
+"dry forest, gentle slope",svm_platt,75.0,0.5450005222448907
+"dry forest, gentle slope",svm_platt,76.0,0.5449599212429682
+"dry forest, gentle slope",svm_platt,77.0,0.5449284263935174
+"dry forest, gentle slope",svm_platt,78.0,0.5449042301792176
+"dry forest, gentle slope",svm_platt,79.0,0.5448858201909405
+"dry forest, gentle slope",svm_platt,80.0,0.5448719476573031
+"dry forest, gentle slope",svm_platt,81.0,0.544861594854923
+"dry forest, gentle slope",svm_platt,82.0,0.5448539429346074
+"dry forest, gentle slope",svm_platt,83.0,0.544848341332776
+"dry forest, gentle slope",svm_platt,84.0,0.5448442795873737
+"dry forest, gentle slope",svm_platt,85.0,0.5448413620632336
+"dry forest, gentle slope",svm_platt,86.0,0.5448392858257496
+"dry forest, gentle slope",svm_platt,87.0,0.544837821689532
+"dry forest, gentle slope",svm_platt,88.0,0.5448367983106543
+"dry forest, gentle slope",svm_platt,89.0,0.5448360890831477
+"dry forest, gentle slope",svm_platt,90.0,0.5448356015359359
+"dry forest, gentle slope",random_forest,0.0,0.12469290279803948
+"dry forest, gentle slope",random_forest,1.0,0.08213860670411076
+"dry forest, gentle slope",random_forest,2.0,0.04300263456058371
+"dry forest, gentle slope",random_forest,3.0,0.043192489483908705
+"dry forest, gentle slope",random_forest,4.0,0.04041314644528993
+"dry forest, gentle slope",random_forest,5.0,0.049292274111903754
+"dry forest, gentle slope",random_forest,6.0,0.04367641884306858
+"dry forest, gentle slope",random_forest,7.0,0.10014285664352905
+"dry forest, gentle slope",random_forest,8.0,0.1793996089232668
+"dry forest, gentle slope",random_forest,9.0,0.2114991698898516
+"dry forest, gentle slope",random_forest,10.0,0.2329339429501405
+"dry forest, gentle slope",random_forest,11.0,0.24422273824162644
+"dry forest, gentle slope",random_forest,12.0,0.2583505207696142
+"dry forest, gentle slope",random_forest,13.0,0.2996541672968077
+"dry forest, gentle slope",random_forest,14.0,0.3989702718555442
+"dry forest, gentle slope",random_forest,15.0,0.43247905520036756
+"dry forest, gentle slope",random_forest,16.0,0.4770594859805049
+"dry forest, gentle slope",random_forest,17.0,0.502163752258613
+"dry forest, gentle slope",random_forest,18.0,0.5374290810241692
+"dry forest, gentle slope",random_forest,19.0,0.5656801373571185
+"dry forest, gentle slope",random_forest,20.0,0.5877654478420713
+"dry forest, gentle slope",random_forest,21.0,0.5951010743806872
+"dry forest, gentle slope",random_forest,22.0,0.6318847796804163
+"dry forest, gentle slope",random_forest,23.0,0.6466343219603494
+"dry forest, gentle slope",random_forest,24.0,0.6473432089875344
+"dry forest, gentle slope",random_forest,25.0,0.6467147367653122
+"dry forest, gentle slope",random_forest,26.0,0.6483789053173484
+"dry forest, gentle slope",random_forest,27.0,0.6523228537300467
+"dry forest, gentle slope",random_forest,28.0,0.6646649665428565
+"dry forest, gentle slope",random_forest,29.0,0.6794641691195729
+"dry forest, gentle slope",random_forest,30.0,0.6861484449132237
+"dry forest, gentle slope",random_forest,31.0,0.689481778246557
+"dry forest, gentle slope",random_forest,32.0,0.6903543511307094
+"dry forest, gentle slope",random_forest,33.0,0.6908395397316549
+"dry forest, gentle slope",random_forest,34.0,0.6975062063983214
+"dry forest, gentle slope",random_forest,35.0,0.7016700208065122
+"dry forest, gentle slope",random_forest,36.0,0.7016700208065122
+"dry forest, gentle slope",random_forest,37.0,0.7050033541398455
+"dry forest, gentle slope",random_forest,38.0,0.7050033541398455
+"dry forest, gentle slope",random_forest,39.0,0.7039359875606679
+"dry forest, gentle slope",random_forest,40.0,0.7033057792273345
+"dry forest, gentle slope",random_forest,41.0,0.7033057792273345
+"dry forest, gentle slope",random_forest,42.0,0.7033057792273345
+"dry forest, gentle slope",random_forest,43.0,0.7033057792273345
+"dry forest, gentle slope",random_forest,44.0,0.7033057792273345
+"dry forest, gentle slope",random_forest,45.0,0.7026740827987631
+"dry forest, gentle slope",random_forest,46.0,0.7026740827987631
+"dry forest, gentle slope",random_forest,47.0,0.7020594994654298
+"dry forest, gentle slope",random_forest,48.0,0.7020594994654298
+"dry forest, gentle slope",random_forest,49.0,0.7020594994654298
+"dry forest, gentle slope",random_forest,50.0,0.7020594994654298
+"dry forest, gentle slope",random_forest,51.0,0.7020594994654298
+"dry forest, gentle slope",random_forest,52.0,0.7020594994654298
+"dry forest, gentle slope",random_forest,53.0,0.7020594994654298
+"dry forest, gentle slope",random_forest,54.0,0.7020594994654298
+"dry forest, gentle slope",random_forest,55.0,0.7020594994654298
+"dry forest, gentle slope",random_forest,56.0,0.7020594994654298
+"dry forest, gentle slope",random_forest,57.0,0.7014263149416203
+"dry forest, gentle slope",random_forest,58.0,0.7014263149416203
+"dry forest, gentle slope",random_forest,59.0,0.7014263149416203
+"dry forest, gentle slope",random_forest,60.0,0.7014263149416203
+"dry forest, gentle slope",random_forest,61.0,0.7014263149416203
+"dry forest, gentle slope",random_forest,62.0,0.7014263149416203
+"dry forest, gentle slope",random_forest,63.0,0.7014263149416203
+"dry forest, gentle slope",random_forest,64.0,0.7014263149416203
+"dry forest, gentle slope",random_forest,65.0,0.7014263149416203
+"dry forest, gentle slope",random_forest,66.0,0.7014263149416203
+"dry forest, gentle slope",random_forest,67.0,0.7014263149416203
+"dry forest, gentle slope",random_forest,68.0,0.7014263149416203
+"dry forest, gentle slope",random_forest,69.0,0.7014263149416203
+"dry forest, gentle slope",random_forest,70.0,0.7014263149416203
+"dry forest, gentle slope",random_forest,71.0,0.7014263149416203
+"dry forest, gentle slope",random_forest,72.0,0.7014263149416203
+"dry forest, gentle slope",random_forest,73.0,0.7014263149416203
+"dry forest, gentle slope",random_forest,74.0,0.7014263149416203
+"dry forest, gentle slope",random_forest,75.0,0.7014263149416203
+"dry forest, gentle slope",random_forest,76.0,0.7014263149416203
+"dry forest, gentle slope",random_forest,77.0,0.7014263149416203
+"dry forest, gentle slope",random_forest,78.0,0.7014263149416203
+"dry forest, gentle slope",random_forest,79.0,0.7014263149416203
+"dry forest, gentle slope",random_forest,80.0,0.7014263149416203
+"dry forest, gentle slope",random_forest,81.0,0.7014263149416203
+"dry forest, gentle slope",random_forest,82.0,0.7014263149416203
+"dry forest, gentle slope",random_forest,83.0,0.7014263149416203
+"dry forest, gentle slope",random_forest,84.0,0.7014263149416203
+"dry forest, gentle slope",random_forest,85.0,0.7014263149416203
+"dry forest, gentle slope",random_forest,86.0,0.7014263149416203
+"dry forest, gentle slope",random_forest,87.0,0.7014263149416203
+"dry forest, gentle slope",random_forest,88.0,0.7014263149416203
+"dry forest, gentle slope",random_forest,89.0,0.7014263149416203
+"dry forest, gentle slope",random_forest,90.0,0.7014263149416203
+"dry forest, gentle slope",gradient_boosting,0.0,0.16389602000548575
+"dry forest, gentle slope",gradient_boosting,1.0,0.16389602000548575
+"dry forest, gentle slope",gradient_boosting,2.0,0.08974045438940156
+"dry forest, gentle slope",gradient_boosting,3.0,0.07707985498800689
+"dry forest, gentle slope",gradient_boosting,4.0,0.04553730989666187
+"dry forest, gentle slope",gradient_boosting,5.0,0.03190911838589583
+"dry forest, gentle slope",gradient_boosting,6.0,0.035561494980466186
+"dry forest, gentle slope",gradient_boosting,7.0,0.12917722909355878
+"dry forest, gentle slope",gradient_boosting,8.0,0.23892184922803025
+"dry forest, gentle slope",gradient_boosting,9.0,0.16062782139871878
+"dry forest, gentle slope",gradient_boosting,10.0,0.20353863645112394
+"dry forest, gentle slope",gradient_boosting,11.0,0.21106754411497516
+"dry forest, gentle slope",gradient_boosting,12.0,0.26329653320842383
+"dry forest, gentle slope",gradient_boosting,13.0,0.37128832622229835
+"dry forest, gentle slope",gradient_boosting,14.0,0.3884035136450065
+"dry forest, gentle slope",gradient_boosting,15.0,0.43904306006534266
+"dry forest, gentle slope",gradient_boosting,16.0,0.5025566793841221
+"dry forest, gentle slope",gradient_boosting,17.0,0.5346687836436623
+"dry forest, gentle slope",gradient_boosting,18.0,0.5721810509881633
+"dry forest, gentle slope",gradient_boosting,19.0,0.6258313521335862
+"dry forest, gentle slope",gradient_boosting,20.0,0.6371408881034398
+"dry forest, gentle slope",gradient_boosting,21.0,0.7709042359997422
+"dry forest, gentle slope",gradient_boosting,22.0,0.8018793840800964
+"dry forest, gentle slope",gradient_boosting,23.0,0.7074207566649507
+"dry forest, gentle slope",gradient_boosting,24.0,0.7074207566649507
+"dry forest, gentle slope",gradient_boosting,25.0,0.7123287085287647
+"dry forest, gentle slope",gradient_boosting,26.0,0.7123287085287647
+"dry forest, gentle slope",gradient_boosting,27.0,0.7123287085287647
+"dry forest, gentle slope",gradient_boosting,28.0,0.7123287085287647
+"dry forest, gentle slope",gradient_boosting,29.0,0.7298415349908344
+"dry forest, gentle slope",gradient_boosting,30.0,0.7298415349908344
+"dry forest, gentle slope",gradient_boosting,31.0,0.7298415349908344
+"dry forest, gentle slope",gradient_boosting,32.0,0.7298415349908344
+"dry forest, gentle slope",gradient_boosting,33.0,0.8000690104340462
+"dry forest, gentle slope",gradient_boosting,34.0,0.8358458179537427
+"dry forest, gentle slope",gradient_boosting,35.0,0.7135456567462253
+"dry forest, gentle slope",gradient_boosting,36.0,0.7135456567462253
+"dry forest, gentle slope",gradient_boosting,37.0,0.7135456567462253
+"dry forest, gentle slope",gradient_boosting,38.0,0.7135456567462253
+"dry forest, gentle slope",gradient_boosting,39.0,0.7135456567462253
+"dry forest, gentle slope",gradient_boosting,40.0,0.7135456567462253
+"dry forest, gentle slope",gradient_boosting,41.0,0.7369678479454261
+"dry forest, gentle slope",gradient_boosting,42.0,0.7369678479454261
+"dry forest, gentle slope",gradient_boosting,43.0,0.7369678479454261
+"dry forest, gentle slope",gradient_boosting,44.0,0.7369678479454261
+"dry forest, gentle slope",gradient_boosting,45.0,0.7369678479454261
+"dry forest, gentle slope",gradient_boosting,46.0,0.7369678479454261
+"dry forest, gentle slope",gradient_boosting,47.0,0.7369678479454261
+"dry forest, gentle slope",gradient_boosting,48.0,0.7369678479454261
+"dry forest, gentle slope",gradient_boosting,49.0,0.7369678479454261
+"dry forest, gentle slope",gradient_boosting,50.0,0.7369678479454261
+"dry forest, gentle slope",gradient_boosting,51.0,0.7369678479454261
+"dry forest, gentle slope",gradient_boosting,52.0,0.7369678479454261
+"dry forest, gentle slope",gradient_boosting,53.0,0.7369678479454261
+"dry forest, gentle slope",gradient_boosting,54.0,0.7369678479454261
+"dry forest, gentle slope",gradient_boosting,55.0,0.7369678479454261
+"dry forest, gentle slope",gradient_boosting,56.0,0.7369678479454261
+"dry forest, gentle slope",gradient_boosting,57.0,0.7369678479454261
+"dry forest, gentle slope",gradient_boosting,58.0,0.7369678479454261
+"dry forest, gentle slope",gradient_boosting,59.0,0.7369678479454261
+"dry forest, gentle slope",gradient_boosting,60.0,0.7369678479454261
+"dry forest, gentle slope",gradient_boosting,61.0,0.7369678479454261
+"dry forest, gentle slope",gradient_boosting,62.0,0.7369678479454261
+"dry forest, gentle slope",gradient_boosting,63.0,0.7369678479454261
+"dry forest, gentle slope",gradient_boosting,64.0,0.7369678479454261
+"dry forest, gentle slope",gradient_boosting,65.0,0.7369678479454261
+"dry forest, gentle slope",gradient_boosting,66.0,0.7369678479454261
+"dry forest, gentle slope",gradient_boosting,67.0,0.7369678479454261
+"dry forest, gentle slope",gradient_boosting,68.0,0.7369678479454261
+"dry forest, gentle slope",gradient_boosting,69.0,0.7369678479454261
+"dry forest, gentle slope",gradient_boosting,70.0,0.7369678479454261
+"dry forest, gentle slope",gradient_boosting,71.0,0.7369678479454261
+"dry forest, gentle slope",gradient_boosting,72.0,0.7369678479454261
+"dry forest, gentle slope",gradient_boosting,73.0,0.7369678479454261
+"dry forest, gentle slope",gradient_boosting,74.0,0.7369678479454261
+"dry forest, gentle slope",gradient_boosting,75.0,0.7369678479454261
+"dry forest, gentle slope",gradient_boosting,76.0,0.7369678479454261
+"dry forest, gentle slope",gradient_boosting,77.0,0.7369678479454261
+"dry forest, gentle slope",gradient_boosting,78.0,0.7369678479454261
+"dry forest, gentle slope",gradient_boosting,79.0,0.7369678479454261
+"dry forest, gentle slope",gradient_boosting,80.0,0.7369678479454261
+"dry forest, gentle slope",gradient_boosting,81.0,0.7369678479454261
+"dry forest, gentle slope",gradient_boosting,82.0,0.7369678479454261
+"dry forest, gentle slope",gradient_boosting,83.0,0.7369678479454261
+"dry forest, gentle slope",gradient_boosting,84.0,0.7369678479454261
+"dry forest, gentle slope",gradient_boosting,85.0,0.7369678479454261
+"dry forest, gentle slope",gradient_boosting,86.0,0.7369678479454261
+"dry forest, gentle slope",gradient_boosting,87.0,0.7369678479454261
+"dry forest, gentle slope",gradient_boosting,88.0,0.7369678479454261
+"dry forest, gentle slope",gradient_boosting,89.0,0.7369678479454261
+"dry forest, gentle slope",gradient_boosting,90.0,0.7369678479454261
+"dry forest, gentle slope",hgb_monotone,0.0,0.0005143639975579911
+"dry forest, gentle slope",hgb_monotone,1.0,0.0005143639975579911
+"dry forest, gentle slope",hgb_monotone,2.0,0.0005143639975579911
+"dry forest, gentle slope",hgb_monotone,3.0,0.0005143639975579911
+"dry forest, gentle slope",hgb_monotone,4.0,0.0006424960582393632
+"dry forest, gentle slope",hgb_monotone,5.0,0.0007228523594391915
+"dry forest, gentle slope",hgb_monotone,6.0,0.0019126091929855603
+"dry forest, gentle slope",hgb_monotone,7.0,0.003275015548369072
+"dry forest, gentle slope",hgb_monotone,8.0,0.010137733573294316
+"dry forest, gentle slope",hgb_monotone,9.0,0.01629542771845351
+"dry forest, gentle slope",hgb_monotone,10.0,0.05042106198700816
+"dry forest, gentle slope",hgb_monotone,11.0,0.14705152128857332
+"dry forest, gentle slope",hgb_monotone,12.0,0.32825578320601956
+"dry forest, gentle slope",hgb_monotone,13.0,0.4972466066604563
+"dry forest, gentle slope",hgb_monotone,14.0,0.609682104618042
+"dry forest, gentle slope",hgb_monotone,15.0,0.6751052233332415
+"dry forest, gentle slope",hgb_monotone,16.0,0.683160931992574
+"dry forest, gentle slope",hgb_monotone,17.0,0.7175462766028325
+"dry forest, gentle slope",hgb_monotone,18.0,0.7515585043830263
+"dry forest, gentle slope",hgb_monotone,19.0,0.7911469598825517
+"dry forest, gentle slope",hgb_monotone,20.0,0.8127392138693644
+"dry forest, gentle slope",hgb_monotone,21.0,0.8689664309485581
+"dry forest, gentle slope",hgb_monotone,22.0,0.8725170290352204
+"dry forest, gentle slope",hgb_monotone,23.0,0.8764315415012163
+"dry forest, gentle slope",hgb_monotone,24.0,0.8764315415012163
+"dry forest, gentle slope",hgb_monotone,25.0,0.8764315415012163
+"dry forest, gentle slope",hgb_monotone,26.0,0.8764315415012163
+"dry forest, gentle slope",hgb_monotone,27.0,0.8787229319448022
+"dry forest, gentle slope",hgb_monotone,28.0,0.881852255604546
+"dry forest, gentle slope",hgb_monotone,29.0,0.8866188694075647
+"dry forest, gentle slope",hgb_monotone,30.0,0.8866188694075647
+"dry forest, gentle slope",hgb_monotone,31.0,0.887959265164059
+"dry forest, gentle slope",hgb_monotone,32.0,0.8893314691685084
+"dry forest, gentle slope",hgb_monotone,33.0,0.912898084289676
+"dry forest, gentle slope",hgb_monotone,34.0,0.912898084289676
+"dry forest, gentle slope",hgb_monotone,35.0,0.9143467674677956
+"dry forest, gentle slope",hgb_monotone,36.0,0.9143467674677956
+"dry forest, gentle slope",hgb_monotone,37.0,0.9143467674677956
+"dry forest, gentle slope",hgb_monotone,38.0,0.9143467674677956
+"dry forest, gentle slope",hgb_monotone,39.0,0.9143467674677956
+"dry forest, gentle slope",hgb_monotone,40.0,0.9143467674677956
+"dry forest, gentle slope",hgb_monotone,41.0,0.9411440400698508
+"dry forest, gentle slope",hgb_monotone,42.0,0.9411440400698508
+"dry forest, gentle slope",hgb_monotone,43.0,0.9411440400698508
+"dry forest, gentle slope",hgb_monotone,44.0,0.9411440400698508
+"dry forest, gentle slope",hgb_monotone,45.0,0.9411440400698508
+"dry forest, gentle slope",hgb_monotone,46.0,0.9411440400698508
+"dry forest, gentle slope",hgb_monotone,47.0,0.9411440400698508
+"dry forest, gentle slope",hgb_monotone,48.0,0.9411440400698508
+"dry forest, gentle slope",hgb_monotone,49.0,0.9411440400698508
+"dry forest, gentle slope",hgb_monotone,50.0,0.9411440400698508
+"dry forest, gentle slope",hgb_monotone,51.0,0.9411440400698508
+"dry forest, gentle slope",hgb_monotone,52.0,0.9411440400698508
+"dry forest, gentle slope",hgb_monotone,53.0,0.9411440400698508
+"dry forest, gentle slope",hgb_monotone,54.0,0.9411440400698508
+"dry forest, gentle slope",hgb_monotone,55.0,0.9411440400698508
+"dry forest, gentle slope",hgb_monotone,56.0,0.9411440400698508
+"dry forest, gentle slope",hgb_monotone,57.0,0.9411440400698508
+"dry forest, gentle slope",hgb_monotone,58.0,0.9411440400698508
+"dry forest, gentle slope",hgb_monotone,59.0,0.9411440400698508
+"dry forest, gentle slope",hgb_monotone,60.0,0.9411440400698508
+"dry forest, gentle slope",hgb_monotone,61.0,0.9411440400698508
+"dry forest, gentle slope",hgb_monotone,62.0,0.9411440400698508
+"dry forest, gentle slope",hgb_monotone,63.0,0.9411440400698508
+"dry forest, gentle slope",hgb_monotone,64.0,0.9411440400698508
+"dry forest, gentle slope",hgb_monotone,65.0,0.9411440400698508
+"dry forest, gentle slope",hgb_monotone,66.0,0.9411440400698508
+"dry forest, gentle slope",hgb_monotone,67.0,0.9411440400698508
+"dry forest, gentle slope",hgb_monotone,68.0,0.9411440400698508
+"dry forest, gentle slope",hgb_monotone,69.0,0.9411440400698508
+"dry forest, gentle slope",hgb_monotone,70.0,0.9411440400698508
+"dry forest, gentle slope",hgb_monotone,71.0,0.9411440400698508
+"dry forest, gentle slope",hgb_monotone,72.0,0.9411440400698508
+"dry forest, gentle slope",hgb_monotone,73.0,0.9411440400698508
+"dry forest, gentle slope",hgb_monotone,74.0,0.9411440400698508
+"dry forest, gentle slope",hgb_monotone,75.0,0.9411440400698508
+"dry forest, gentle slope",hgb_monotone,76.0,0.9411440400698508
+"dry forest, gentle slope",hgb_monotone,77.0,0.9411440400698508
+"dry forest, gentle slope",hgb_monotone,78.0,0.9411440400698508
+"dry forest, gentle slope",hgb_monotone,79.0,0.9411440400698508
+"dry forest, gentle slope",hgb_monotone,80.0,0.9411440400698508
+"dry forest, gentle slope",hgb_monotone,81.0,0.9411440400698508
+"dry forest, gentle slope",hgb_monotone,82.0,0.9411440400698508
+"dry forest, gentle slope",hgb_monotone,83.0,0.9411440400698508
+"dry forest, gentle slope",hgb_monotone,84.0,0.9411440400698508
+"dry forest, gentle slope",hgb_monotone,85.0,0.9411440400698508
+"dry forest, gentle slope",hgb_monotone,86.0,0.9411440400698508
+"dry forest, gentle slope",hgb_monotone,87.0,0.9411440400698508
+"dry forest, gentle slope",hgb_monotone,88.0,0.9411440400698508
+"dry forest, gentle slope",hgb_monotone,89.0,0.9411440400698508
+"dry forest, gentle slope",hgb_monotone,90.0,0.9411440400698508
+moderate agriculture,svm_platt,0.0,0.003883820930089139
+moderate agriculture,svm_platt,1.0,0.002426707428783076
+moderate agriculture,svm_platt,2.0,0.002227975618441383
+moderate agriculture,svm_platt,3.0,0.003146357513795176
+moderate agriculture,svm_platt,4.0,0.006908932901674877
+moderate agriculture,svm_platt,5.0,0.022916362402360068
+moderate agriculture,svm_platt,6.0,0.0978456513132461
+moderate agriculture,svm_platt,7.0,0.39860453562932086
+moderate agriculture,svm_platt,8.0,0.8223244469836815
+moderate agriculture,svm_platt,9.0,0.9703534337692573
+moderate agriculture,svm_platt,10.0,0.995172485814082
+moderate agriculture,svm_platt,11.0,0.9999972013688284
+moderate agriculture,svm_platt,12.0,0.9999997926130471
+moderate agriculture,svm_platt,13.0,0.9999999677621341
+moderate agriculture,svm_platt,14.0,0.9999999889928972
+moderate agriculture,svm_platt,15.0,0.9999999918931605
+moderate agriculture,svm_platt,16.0,0.9999999880332878
+moderate agriculture,svm_platt,17.0,0.9999999684529665
+moderate agriculture,svm_platt,18.0,0.9999998709980975
+moderate agriculture,svm_platt,19.0,0.9999992957726228
+moderate agriculture,svm_platt,20.0,0.9999955578086829
+moderate agriculture,svm_platt,21.0,0.9969309793001895
+moderate agriculture,svm_platt,22.0,0.9925921910169012
+moderate agriculture,svm_platt,23.0,0.9835817476855666
+moderate agriculture,svm_platt,24.0,0.9674395743408305
+moderate agriculture,svm_platt,25.0,0.9428977770068155
+moderate agriculture,svm_platt,26.0,0.9112868693368896
+moderate agriculture,svm_platt,27.0,0.8764111399095741
+moderate agriculture,svm_platt,28.0,0.8428417024655754
+moderate agriculture,svm_platt,29.0,0.8139661510939205
+moderate agriculture,svm_platt,30.0,0.7911505581879195
+moderate agriculture,svm_platt,31.0,0.7741028517594045
+moderate agriculture,svm_platt,32.0,0.7616330509681236
+moderate agriculture,svm_platt,33.0,0.7522807975966745
+moderate agriculture,svm_platt,34.0,0.7446890618674382
+moderate agriculture,svm_platt,35.0,0.7377700412001534
+moderate agriculture,svm_platt,36.0,0.7307424606928108
+moderate agriculture,svm_platt,37.0,0.7231049353959906
+moderate agriculture,svm_platt,38.0,0.7145861773338625
+moderate agriculture,svm_platt,39.0,0.7050932077148626
+moderate agriculture,svm_platt,40.0,0.6946660538933923
+moderate agriculture,svm_platt,41.0,0.6834405815208376
+moderate agriculture,svm_platt,42.0,0.6716182133674483
+moderate agriculture,svm_platt,43.0,0.6594406334073633
+moderate agriculture,svm_platt,44.0,0.6471679880593737
+moderate agriculture,svm_platt,45.0,0.6380155713382462
+moderate agriculture,svm_platt,46.0,0.6254232515959002
+moderate agriculture,svm_platt,47.0,0.6136958562104375
+moderate agriculture,svm_platt,48.0,0.6029533517923227
+moderate agriculture,svm_platt,49.0,0.5932735660768773
+moderate agriculture,svm_platt,50.0,0.5846947288927015
+moderate agriculture,svm_platt,51.0,0.5772184633833269
+moderate agriculture,svm_platt,52.0,0.5708136781312865
+moderate agriculture,svm_platt,53.0,0.5654215910492566
+moderate agriculture,svm_platt,54.0,0.5609617485366287
+moderate agriculture,svm_platt,55.0,0.5573386113062636
+moderate agriculture,svm_platt,56.0,0.5544481513755033
+moderate agriculture,svm_platt,57.0,0.5521839323962213
+moderate agriculture,svm_platt,58.0,0.5504422723391923
+moderate agriculture,svm_platt,59.0,0.5491262544200987
+moderate agriculture,svm_platt,60.0,0.5481485149010042
+moderate agriculture,svm_platt,61.0,0.5474328691226703
+moderate agriculture,svm_platt,62.0,0.5469149289013031
+moderate agriculture,svm_platt,63.0,0.546541914729966
+moderate agriculture,svm_platt,64.0,0.5462718809052496
+moderate agriculture,svm_platt,65.0,0.546072559802455
+moderate agriculture,svm_platt,66.0,0.5459200028735982
+moderate agriculture,svm_platt,67.0,0.5457971594152643
+moderate agriculture,svm_platt,68.0,0.5456924966362592
+moderate agriculture,svm_platt,69.0,0.5455987305741677
+moderate agriculture,svm_platt,70.0,0.5455117092769649
+moderate agriculture,svm_platt,71.0,0.5454294679610828
+moderate agriculture,svm_platt,72.0,0.5453514600469268
+moderate agriculture,svm_platt,73.0,0.5452779569929085
+moderate agriculture,svm_platt,74.0,0.5452096025511821
+moderate agriculture,svm_platt,75.0,0.5451471024850963
+moderate agriculture,svm_platt,76.0,0.5450910282314495
+moderate agriculture,svm_platt,77.0,0.5450417120267452
+moderate agriculture,svm_platt,78.0,0.5449992113792863
+moderate agriculture,svm_platt,79.0,0.5449633222579087
+moderate agriculture,svm_platt,80.0,0.5449336227726317
+moderate agriculture,svm_platt,81.0,0.5449095321843339
+moderate agriculture,svm_platt,82.0,0.5448903734972207
+moderate agriculture,svm_platt,83.0,0.54487543134272
+moderate agriculture,svm_platt,84.0,0.5448640000673372
+moderate agriculture,svm_platt,85.0,0.5448554196656731
+moderate agriculture,svm_platt,86.0,0.5448490993169457
+moderate agriculture,svm_platt,87.0,0.5448445297458798
+moderate agriculture,svm_platt,88.0,0.5448412864754852
+moderate agriculture,svm_platt,89.0,0.5448390263680071
+moderate agriculture,svm_platt,90.0,0.5448374797915727
+moderate agriculture,random_forest,0.0,0.042147370207037446
+moderate agriculture,random_forest,1.0,0.02258351713083837
+moderate agriculture,random_forest,2.0,0.01714838256220542
+moderate agriculture,random_forest,3.0,0.012040544287848079
+moderate agriculture,random_forest,4.0,0.02298048573113369
+moderate agriculture,random_forest,5.0,0.1277794704733657
+moderate agriculture,random_forest,6.0,0.340098290400323
+moderate agriculture,random_forest,7.0,0.6654002923943277
+moderate agriculture,random_forest,8.0,0.842914180660223
+moderate agriculture,random_forest,9.0,0.9095101543126869
+moderate agriculture,random_forest,10.0,0.9403768584739994
+moderate agriculture,random_forest,11.0,0.9676965792327454
+moderate agriculture,random_forest,12.0,0.9758515747091083
+moderate agriculture,random_forest,13.0,0.9812590772350775
+moderate agriculture,random_forest,14.0,0.9823078368229304
+moderate agriculture,random_forest,15.0,0.9866913383586918
+moderate agriculture,random_forest,16.0,0.985071427972823
+moderate agriculture,random_forest,17.0,0.9873270030412317
+moderate agriculture,random_forest,18.0,0.9873270030412317
+moderate agriculture,random_forest,19.0,0.9873270030412317
+moderate agriculture,random_forest,20.0,0.9873270030412317
+moderate agriculture,random_forest,21.0,0.9873270030412317
+moderate agriculture,random_forest,22.0,0.9873270030412317
+moderate agriculture,random_forest,23.0,0.9873270030412317
+moderate agriculture,random_forest,24.0,0.9873270030412317
+moderate agriculture,random_forest,25.0,0.9873270030412317
+moderate agriculture,random_forest,26.0,0.9873270030412317
+moderate agriculture,random_forest,27.0,0.9873270030412317
+moderate agriculture,random_forest,28.0,0.9873270030412317
+moderate agriculture,random_forest,29.0,0.9873270030412317
+moderate agriculture,random_forest,30.0,0.9869670140332625
+moderate agriculture,random_forest,31.0,0.9873270030412317
+moderate agriculture,random_forest,32.0,0.9873270030412317
+moderate agriculture,random_forest,33.0,0.9873270030412317
+moderate agriculture,random_forest,34.0,0.9873270030412317
+moderate agriculture,random_forest,35.0,0.9873270030412317
+moderate agriculture,random_forest,36.0,0.9873270030412317
+moderate agriculture,random_forest,37.0,0.9873270030412317
+moderate agriculture,random_forest,38.0,0.9873270030412317
+moderate agriculture,random_forest,39.0,0.9873270030412317
+moderate agriculture,random_forest,40.0,0.9873270030412317
+moderate agriculture,random_forest,41.0,0.9873270030412317
+moderate agriculture,random_forest,42.0,0.9873270030412317
+moderate agriculture,random_forest,43.0,0.9873270030412317
+moderate agriculture,random_forest,44.0,0.9873270030412317
+moderate agriculture,random_forest,45.0,0.9873270030412317
+moderate agriculture,random_forest,46.0,0.9873270030412317
+moderate agriculture,random_forest,47.0,0.9873270030412317
+moderate agriculture,random_forest,48.0,0.9873270030412317
+moderate agriculture,random_forest,49.0,0.9873270030412317
+moderate agriculture,random_forest,50.0,0.9873270030412317
+moderate agriculture,random_forest,51.0,0.9873270030412317
+moderate agriculture,random_forest,52.0,0.9873270030412317
+moderate agriculture,random_forest,53.0,0.9873270030412317
+moderate agriculture,random_forest,54.0,0.9873270030412317
+moderate agriculture,random_forest,55.0,0.9873270030412317
+moderate agriculture,random_forest,56.0,0.9873270030412317
+moderate agriculture,random_forest,57.0,0.9873270030412317
+moderate agriculture,random_forest,58.0,0.9873270030412317
+moderate agriculture,random_forest,59.0,0.9873270030412317
+moderate agriculture,random_forest,60.0,0.9873270030412317
+moderate agriculture,random_forest,61.0,0.9873270030412317
+moderate agriculture,random_forest,62.0,0.9873270030412317
+moderate agriculture,random_forest,63.0,0.9873270030412317
+moderate agriculture,random_forest,64.0,0.9873270030412317
+moderate agriculture,random_forest,65.0,0.9873270030412317
+moderate agriculture,random_forest,66.0,0.9873270030412317
+moderate agriculture,random_forest,67.0,0.9873270030412317
+moderate agriculture,random_forest,68.0,0.9873270030412317
+moderate agriculture,random_forest,69.0,0.9873270030412317
+moderate agriculture,random_forest,70.0,0.9873270030412317
+moderate agriculture,random_forest,71.0,0.9873270030412317
+moderate agriculture,random_forest,72.0,0.9873270030412317
+moderate agriculture,random_forest,73.0,0.9873270030412317
+moderate agriculture,random_forest,74.0,0.9873270030412317
+moderate agriculture,random_forest,75.0,0.9873270030412317
+moderate agriculture,random_forest,76.0,0.9873270030412317
+moderate agriculture,random_forest,77.0,0.9873270030412317
+moderate agriculture,random_forest,78.0,0.9873270030412317
+moderate agriculture,random_forest,79.0,0.9873270030412317
+moderate agriculture,random_forest,80.0,0.9873270030412317
+moderate agriculture,random_forest,81.0,0.9873270030412317
+moderate agriculture,random_forest,82.0,0.9873270030412317
+moderate agriculture,random_forest,83.0,0.9873270030412317
+moderate agriculture,random_forest,84.0,0.9873270030412317
+moderate agriculture,random_forest,85.0,0.9873270030412317
+moderate agriculture,random_forest,86.0,0.9873270030412317
+moderate agriculture,random_forest,87.0,0.9873270030412317
+moderate agriculture,random_forest,88.0,0.9873270030412317
+moderate agriculture,random_forest,89.0,0.9873270030412317
+moderate agriculture,random_forest,90.0,0.9873270030412317
+moderate agriculture,gradient_boosting,0.0,0.04558657996946919
+moderate agriculture,gradient_boosting,1.0,0.04286066374440574
+moderate agriculture,gradient_boosting,2.0,0.016349758424686733
+moderate agriculture,gradient_boosting,3.0,0.014800710153064582
+moderate agriculture,gradient_boosting,4.0,0.01742801782869661
+moderate agriculture,gradient_boosting,5.0,0.04290081249900647
+moderate agriculture,gradient_boosting,6.0,0.15635893675799792
+moderate agriculture,gradient_boosting,7.0,0.47044987184176784
+moderate agriculture,gradient_boosting,8.0,0.8328637613442151
+moderate agriculture,gradient_boosting,9.0,0.922384093832083
+moderate agriculture,gradient_boosting,10.0,0.9742104658817834
+moderate agriculture,gradient_boosting,11.0,0.991724067591364
+moderate agriculture,gradient_boosting,12.0,0.9958455532807511
+moderate agriculture,gradient_boosting,13.0,0.9970766941552691
+moderate agriculture,gradient_boosting,14.0,0.9970766941552691
+moderate agriculture,gradient_boosting,15.0,0.9974567893625224
+moderate agriculture,gradient_boosting,16.0,0.9974567893625224
+moderate agriculture,gradient_boosting,17.0,0.9976737092602155
+moderate agriculture,gradient_boosting,18.0,0.9978558103565407
+moderate agriculture,gradient_boosting,19.0,0.9978558103565407
+moderate agriculture,gradient_boosting,20.0,0.9978558103565407
+moderate agriculture,gradient_boosting,21.0,0.9978558103565407
+moderate agriculture,gradient_boosting,22.0,0.9978558103565407
+moderate agriculture,gradient_boosting,23.0,0.9978558103565407
+moderate agriculture,gradient_boosting,24.0,0.9978558103565407
+moderate agriculture,gradient_boosting,25.0,0.9978558103565407
+moderate agriculture,gradient_boosting,26.0,0.9978558103565407
+moderate agriculture,gradient_boosting,27.0,0.9978558103565407
+moderate agriculture,gradient_boosting,28.0,0.9978558103565407
+moderate agriculture,gradient_boosting,29.0,0.9978558103565407
+moderate agriculture,gradient_boosting,30.0,0.9978558103565407
+moderate agriculture,gradient_boosting,31.0,0.9978558103565407
+moderate agriculture,gradient_boosting,32.0,0.9978558103565407
+moderate agriculture,gradient_boosting,33.0,0.9978558103565407
+moderate agriculture,gradient_boosting,34.0,0.9978558103565407
+moderate agriculture,gradient_boosting,35.0,0.9978558103565407
+moderate agriculture,gradient_boosting,36.0,0.9978558103565407
+moderate agriculture,gradient_boosting,37.0,0.9978558103565407
+moderate agriculture,gradient_boosting,38.0,0.9978558103565407
+moderate agriculture,gradient_boosting,39.0,0.9978558103565407
+moderate agriculture,gradient_boosting,40.0,0.9978558103565407
+moderate agriculture,gradient_boosting,41.0,0.9978558103565407
+moderate agriculture,gradient_boosting,42.0,0.9978558103565407
+moderate agriculture,gradient_boosting,43.0,0.9978558103565407
+moderate agriculture,gradient_boosting,44.0,0.9978558103565407
+moderate agriculture,gradient_boosting,45.0,0.9978558103565407
+moderate agriculture,gradient_boosting,46.0,0.9978558103565407
+moderate agriculture,gradient_boosting,47.0,0.9978558103565407
+moderate agriculture,gradient_boosting,48.0,0.9978558103565407
+moderate agriculture,gradient_boosting,49.0,0.9978558103565407
+moderate agriculture,gradient_boosting,50.0,0.9978558103565407
+moderate agriculture,gradient_boosting,51.0,0.9978558103565407
+moderate agriculture,gradient_boosting,52.0,0.9978558103565407
+moderate agriculture,gradient_boosting,53.0,0.9978558103565407
+moderate agriculture,gradient_boosting,54.0,0.9978558103565407
+moderate agriculture,gradient_boosting,55.0,0.9978558103565407
+moderate agriculture,gradient_boosting,56.0,0.9978558103565407
+moderate agriculture,gradient_boosting,57.0,0.9978558103565407
+moderate agriculture,gradient_boosting,58.0,0.9978558103565407
+moderate agriculture,gradient_boosting,59.0,0.9978558103565407
+moderate agriculture,gradient_boosting,60.0,0.9978558103565407
+moderate agriculture,gradient_boosting,61.0,0.9978558103565407
+moderate agriculture,gradient_boosting,62.0,0.9978558103565407
+moderate agriculture,gradient_boosting,63.0,0.9978558103565407
+moderate agriculture,gradient_boosting,64.0,0.9978558103565407
+moderate agriculture,gradient_boosting,65.0,0.9978558103565407
+moderate agriculture,gradient_boosting,66.0,0.9978558103565407
+moderate agriculture,gradient_boosting,67.0,0.9978558103565407
+moderate agriculture,gradient_boosting,68.0,0.9978558103565407
+moderate agriculture,gradient_boosting,69.0,0.9978558103565407
+moderate agriculture,gradient_boosting,70.0,0.9978558103565407
+moderate agriculture,gradient_boosting,71.0,0.9978558103565407
+moderate agriculture,gradient_boosting,72.0,0.9978558103565407
+moderate agriculture,gradient_boosting,73.0,0.9978558103565407
+moderate agriculture,gradient_boosting,74.0,0.9978558103565407
+moderate agriculture,gradient_boosting,75.0,0.9978558103565407
+moderate agriculture,gradient_boosting,76.0,0.9978558103565407
+moderate agriculture,gradient_boosting,77.0,0.9978558103565407
+moderate agriculture,gradient_boosting,78.0,0.9978558103565407
+moderate agriculture,gradient_boosting,79.0,0.9978558103565407
+moderate agriculture,gradient_boosting,80.0,0.9978558103565407
+moderate agriculture,gradient_boosting,81.0,0.9978558103565407
+moderate agriculture,gradient_boosting,82.0,0.9978558103565407
+moderate agriculture,gradient_boosting,83.0,0.9978558103565407
+moderate agriculture,gradient_boosting,84.0,0.9978558103565407
+moderate agriculture,gradient_boosting,85.0,0.9978558103565407
+moderate agriculture,gradient_boosting,86.0,0.9978558103565407
+moderate agriculture,gradient_boosting,87.0,0.9978558103565407
+moderate agriculture,gradient_boosting,88.0,0.9978558103565407
+moderate agriculture,gradient_boosting,89.0,0.9978558103565407
+moderate agriculture,gradient_boosting,90.0,0.9978558103565407
+moderate agriculture,hgb_monotone,0.0,0.010326696769494924
+moderate agriculture,hgb_monotone,1.0,0.010326696769494924
+moderate agriculture,hgb_monotone,2.0,0.01078217214539178
+moderate agriculture,hgb_monotone,3.0,0.01169652366936361
+moderate agriculture,hgb_monotone,4.0,0.017004294452933888
+moderate agriculture,hgb_monotone,5.0,0.07161562097092648
+moderate agriculture,hgb_monotone,6.0,0.3223930584247747
+moderate agriculture,hgb_monotone,7.0,0.5325046881300136
+moderate agriculture,hgb_monotone,8.0,0.7874854030413845
+moderate agriculture,hgb_monotone,9.0,0.884449787621922
+moderate agriculture,hgb_monotone,10.0,0.9673061062654718
+moderate agriculture,hgb_monotone,11.0,0.9896169761652974
+moderate agriculture,hgb_monotone,12.0,0.9963524291875079
+moderate agriculture,hgb_monotone,13.0,0.9973272492658577
+moderate agriculture,hgb_monotone,14.0,0.9976650151007348
+moderate agriculture,hgb_monotone,15.0,0.9982802703465046
+moderate agriculture,hgb_monotone,16.0,0.9982802703465046
+moderate agriculture,hgb_monotone,17.0,0.9982802703465046
+moderate agriculture,hgb_monotone,18.0,0.9982802703465046
+moderate agriculture,hgb_monotone,19.0,0.9982802703465046
+moderate agriculture,hgb_monotone,20.0,0.9982802703465046
+moderate agriculture,hgb_monotone,21.0,0.9986719562362502
+moderate agriculture,hgb_monotone,22.0,0.9986719562362502
+moderate agriculture,hgb_monotone,23.0,0.9986719562362502
+moderate agriculture,hgb_monotone,24.0,0.9986719562362502
+moderate agriculture,hgb_monotone,25.0,0.9986719562362502
+moderate agriculture,hgb_monotone,26.0,0.9986719562362502
+moderate agriculture,hgb_monotone,27.0,0.9986719562362502
+moderate agriculture,hgb_monotone,28.0,0.9986719562362502
+moderate agriculture,hgb_monotone,29.0,0.9986719562362502
+moderate agriculture,hgb_monotone,30.0,0.9986719562362502
+moderate agriculture,hgb_monotone,31.0,0.9986719562362502
+moderate agriculture,hgb_monotone,32.0,0.9986719562362502
+moderate agriculture,hgb_monotone,33.0,0.9986719562362502
+moderate agriculture,hgb_monotone,34.0,0.9986719562362502
+moderate agriculture,hgb_monotone,35.0,0.9986719562362502
+moderate agriculture,hgb_monotone,36.0,0.9986719562362502
+moderate agriculture,hgb_monotone,37.0,0.9986719562362502
+moderate agriculture,hgb_monotone,38.0,0.9986719562362502
+moderate agriculture,hgb_monotone,39.0,0.9986719562362502
+moderate agriculture,hgb_monotone,40.0,0.9986719562362502
+moderate agriculture,hgb_monotone,41.0,0.9986719562362502
+moderate agriculture,hgb_monotone,42.0,0.9986719562362502
+moderate agriculture,hgb_monotone,43.0,0.9986719562362502
+moderate agriculture,hgb_monotone,44.0,0.9986719562362502
+moderate agriculture,hgb_monotone,45.0,0.9986719562362502
+moderate agriculture,hgb_monotone,46.0,0.9986719562362502
+moderate agriculture,hgb_monotone,47.0,0.9986719562362502
+moderate agriculture,hgb_monotone,48.0,0.9986719562362502
+moderate agriculture,hgb_monotone,49.0,0.9986719562362502
+moderate agriculture,hgb_monotone,50.0,0.9986719562362502
+moderate agriculture,hgb_monotone,51.0,0.9986719562362502
+moderate agriculture,hgb_monotone,52.0,0.9986719562362502
+moderate agriculture,hgb_monotone,53.0,0.9986719562362502
+moderate agriculture,hgb_monotone,54.0,0.9986719562362502
+moderate agriculture,hgb_monotone,55.0,0.9986719562362502
+moderate agriculture,hgb_monotone,56.0,0.9986719562362502
+moderate agriculture,hgb_monotone,57.0,0.9986719562362502
+moderate agriculture,hgb_monotone,58.0,0.9986719562362502
+moderate agriculture,hgb_monotone,59.0,0.9986719562362502
+moderate agriculture,hgb_monotone,60.0,0.9986719562362502
+moderate agriculture,hgb_monotone,61.0,0.9986719562362502
+moderate agriculture,hgb_monotone,62.0,0.9986719562362502
+moderate agriculture,hgb_monotone,63.0,0.9986719562362502
+moderate agriculture,hgb_monotone,64.0,0.9986719562362502
+moderate agriculture,hgb_monotone,65.0,0.9986719562362502
+moderate agriculture,hgb_monotone,66.0,0.9986719562362502
+moderate agriculture,hgb_monotone,67.0,0.9986719562362502
+moderate agriculture,hgb_monotone,68.0,0.9986719562362502
+moderate agriculture,hgb_monotone,69.0,0.9986719562362502
+moderate agriculture,hgb_monotone,70.0,0.9986719562362502
+moderate agriculture,hgb_monotone,71.0,0.9986719562362502
+moderate agriculture,hgb_monotone,72.0,0.9986719562362502
+moderate agriculture,hgb_monotone,73.0,0.9986719562362502
+moderate agriculture,hgb_monotone,74.0,0.9986719562362502
+moderate agriculture,hgb_monotone,75.0,0.9986719562362502
+moderate agriculture,hgb_monotone,76.0,0.9986719562362502
+moderate agriculture,hgb_monotone,77.0,0.9986719562362502
+moderate agriculture,hgb_monotone,78.0,0.9986719562362502
+moderate agriculture,hgb_monotone,79.0,0.9986719562362502
+moderate agriculture,hgb_monotone,80.0,0.9986719562362502
+moderate agriculture,hgb_monotone,81.0,0.9986719562362502
+moderate agriculture,hgb_monotone,82.0,0.9986719562362502
+moderate agriculture,hgb_monotone,83.0,0.9986719562362502
+moderate agriculture,hgb_monotone,84.0,0.9986719562362502
+moderate agriculture,hgb_monotone,85.0,0.9986719562362502
+moderate agriculture,hgb_monotone,86.0,0.9986719562362502
+moderate agriculture,hgb_monotone,87.0,0.9986719562362502
+moderate agriculture,hgb_monotone,88.0,0.9986719562362502
+moderate agriculture,hgb_monotone,89.0,0.9986719562362502
+moderate agriculture,hgb_monotone,90.0,0.9986719562362502
+wet steep urban,svm_platt,0.0,0.030206972165964636
+wet steep urban,svm_platt,1.0,0.05902454974015877
+wet steep urban,svm_platt,2.0,0.17154573770705134
+wet steep urban,svm_platt,3.0,0.5424855630841714
+wet steep urban,svm_platt,4.0,0.9079545447809522
+wet steep urban,svm_platt,5.0,0.9898243424012798
+wet steep urban,svm_platt,6.0,0.9999963325350416
+wet steep urban,svm_platt,7.0,0.9999999244028619
+wet steep urban,svm_platt,8.0,0.9999999959302922
+wet steep urban,svm_platt,9.0,0.9999999992724153
+wet steep urban,svm_platt,10.0,0.9999999995348243
+wet steep urban,svm_platt,11.0,0.9999999990268466
+wet steep urban,svm_platt,12.0,0.9999999946505422
+wet steep urban,svm_platt,13.0,0.9999999427054224
+wet steep urban,svm_platt,14.0,0.9999991338038998
+wet steep urban,svm_platt,15.0,0.9999862382366749
+wet steep urban,svm_platt,16.0,0.992293892878362
+wet steep urban,svm_platt,17.0,0.9767814539792632
+wet steep urban,svm_platt,18.0,0.9442280677811318
+wet steep urban,svm_platt,19.0,0.8938014915435761
+wet steep urban,svm_platt,20.0,0.835067850345668
+wet steep urban,svm_platt,21.0,0.7812103252442223
+wet steep urban,svm_platt,22.0,0.7396380333806654
+wet steep urban,svm_platt,23.0,0.7107998379518489
+wet steep urban,svm_platt,24.0,0.6916101453284123
+wet steep urban,svm_platt,25.0,0.6783357442117229
+wet steep urban,svm_platt,26.0,0.6679557366514346
+wet steep urban,svm_platt,27.0,0.6585001240866948
+wet steep urban,svm_platt,28.0,0.6489304645925807
+wet steep urban,svm_platt,29.0,0.6421820272647507
+wet steep urban,svm_platt,30.0,0.6308348208171093
+wet steep urban,svm_platt,31.0,0.619515018674321
+wet steep urban,svm_platt,32.0,0.6085674350679201
+wet steep urban,svm_platt,33.0,0.5983025785529308
+wet steep urban,svm_platt,34.0,0.5889572970742534
+wet steep urban,svm_platt,35.0,0.5806855422052795
+wet steep urban,svm_platt,36.0,0.5735644201973977
+wet steep urban,svm_platt,37.0,0.5676064905058689
+wet steep urban,svm_platt,38.0,0.5627734105517435
+wet steep urban,svm_platt,39.0,0.5589885697304937
+wet steep urban,svm_platt,40.0,0.5561478298711617
+wet steep urban,svm_platt,41.0,0.5541283174470495
+wet steep urban,svm_platt,42.0,0.5527956401610541
+wet steep urban,svm_platt,43.0,0.5520100624836578
+wet steep urban,svm_platt,44.0,0.5516321512202578
+wet steep urban,svm_platt,45.0,0.5515282450477211
+wet steep urban,svm_platt,46.0,0.5515758550008475
+wet steep urban,svm_platt,47.0,0.5516688188648542
+wet steep urban,svm_platt,48.0,0.5517217793292597
+wet steep urban,svm_platt,49.0,0.5516734071014293
+wet steep urban,svm_platt,50.0,0.5514878028615823
+wet steep urban,svm_platt,51.0,0.551153702548701
+wet steep urban,svm_platt,52.0,0.5506814425916234
+wet steep urban,svm_platt,53.0,0.5500980322152005
+wet steep urban,svm_platt,54.0,0.5494410235922267
+wet steep urban,svm_platt,55.0,0.5487520738098985
+wet steep urban,svm_platt,56.0,0.5480711034118622
+wet steep urban,svm_platt,57.0,0.5474317790829676
+wet steep urban,svm_platt,58.0,0.5468587387726838
+wet steep urban,svm_platt,59.0,0.5463666223476612
+wet steep urban,svm_platt,60.0,0.5459606574669755
+wet steep urban,svm_platt,61.0,0.5456383427213239
+wet steep urban,svm_platt,62.0,0.5453916941804438
+wet steep urban,svm_platt,63.0,0.5452095654216365
+wet steep urban,svm_platt,64.0,0.5450796764015388
+wet steep urban,svm_platt,65.0,0.544990144846036
+wet steep urban,svm_platt,66.0,0.5449304623019987
+wet steep urban,svm_platt,67.0,0.5448919677843191
+wet steep urban,svm_platt,68.0,0.544867934757188
+wet steep urban,svm_platt,69.0,0.5448534060866931
+wet steep urban,svm_platt,70.0,0.544844899047723
+wet steep urban,svm_platt,71.0,0.5448400731815078
+wet steep urban,svm_platt,72.0,0.5448374203437144
+wet steep urban,svm_platt,73.0,0.5448360069387498
+wet steep urban,svm_platt,74.0,0.5448352769524704
+wet steep urban,svm_platt,75.0,0.5448349114267026
+wet steep urban,svm_platt,76.0,0.5448347339537121
+wet steep urban,svm_platt,77.0,0.5448346503920543
+wet steep urban,svm_platt,78.0,0.5448346122339703
+wet steep urban,svm_platt,79.0,0.544834595333047
+wet steep urban,svm_platt,80.0,0.5448345880717481
+wet steep urban,svm_platt,81.0,0.5448345850453196
+wet steep urban,svm_platt,82.0,0.544834583821583
+wet steep urban,svm_platt,83.0,0.5448345833415036
+wet steep urban,svm_platt,84.0,0.5448345831587649
+wet steep urban,svm_platt,85.0,0.5448345830912712
+wet steep urban,svm_platt,86.0,0.5448345830670815
+wet steep urban,svm_platt,87.0,0.5448345830586687
+wet steep urban,svm_platt,88.0,0.5448345830558292
+wet steep urban,svm_platt,89.0,0.5448345830548991
+wet steep urban,svm_platt,90.0,0.5448345830546034
+wet steep urban,random_forest,0.0,0.09711198594844092
+wet steep urban,random_forest,1.0,0.06890884248174456
+wet steep urban,random_forest,2.0,0.0806135740830149
+wet steep urban,random_forest,3.0,0.1296777260136226
+wet steep urban,random_forest,4.0,0.5053028656878369
+wet steep urban,random_forest,5.0,0.6816802796142563
+wet steep urban,random_forest,6.0,0.8411860459559211
+wet steep urban,random_forest,7.0,0.9356588830672334
+wet steep urban,random_forest,8.0,0.9703595730845793
+wet steep urban,random_forest,9.0,0.9808062051371546
+wet steep urban,random_forest,10.0,0.9773778998937053
+wet steep urban,random_forest,11.0,0.9861154612051609
+wet steep urban,random_forest,12.0,0.9880300689598563
+wet steep urban,random_forest,13.0,0.9883859520797698
+wet steep urban,random_forest,14.0,0.987570495667228
+wet steep urban,random_forest,15.0,0.987570495667228
+wet steep urban,random_forest,16.0,0.9886343609331942
+wet steep urban,random_forest,17.0,0.9886343609331942
+wet steep urban,random_forest,18.0,0.9886343609331942
+wet steep urban,random_forest,19.0,0.9886343609331942
+wet steep urban,random_forest,20.0,0.9886343609331942
+wet steep urban,random_forest,21.0,0.9886343609331942
+wet steep urban,random_forest,22.0,0.9886343609331942
+wet steep urban,random_forest,23.0,0.9886343609331942
+wet steep urban,random_forest,24.0,0.9886343609331942
+wet steep urban,random_forest,25.0,0.9886343609331942
+wet steep urban,random_forest,26.0,0.9886343609331942
+wet steep urban,random_forest,27.0,0.9886343609331942
+wet steep urban,random_forest,28.0,0.9886343609331942
+wet steep urban,random_forest,29.0,0.9886343609331942
+wet steep urban,random_forest,30.0,0.9886343609331942
+wet steep urban,random_forest,31.0,0.9886343609331942
+wet steep urban,random_forest,32.0,0.9886343609331942
+wet steep urban,random_forest,33.0,0.9886343609331942
+wet steep urban,random_forest,34.0,0.9886343609331942
+wet steep urban,random_forest,35.0,0.9886343609331942
+wet steep urban,random_forest,36.0,0.9886343609331942
+wet steep urban,random_forest,37.0,0.9886343609331942
+wet steep urban,random_forest,38.0,0.9886343609331942
+wet steep urban,random_forest,39.0,0.9886343609331942
+wet steep urban,random_forest,40.0,0.9886343609331942
+wet steep urban,random_forest,41.0,0.9886343609331942
+wet steep urban,random_forest,42.0,0.9886343609331942
+wet steep urban,random_forest,43.0,0.9886343609331942
+wet steep urban,random_forest,44.0,0.9886343609331942
+wet steep urban,random_forest,45.0,0.9886343609331942
+wet steep urban,random_forest,46.0,0.9886343609331942
+wet steep urban,random_forest,47.0,0.9886343609331942
+wet steep urban,random_forest,48.0,0.9886343609331942
+wet steep urban,random_forest,49.0,0.9886343609331942
+wet steep urban,random_forest,50.0,0.9886343609331942
+wet steep urban,random_forest,51.0,0.9886343609331942
+wet steep urban,random_forest,52.0,0.9886343609331942
+wet steep urban,random_forest,53.0,0.9886343609331942
+wet steep urban,random_forest,54.0,0.9886343609331942
+wet steep urban,random_forest,55.0,0.9886343609331942
+wet steep urban,random_forest,56.0,0.9886343609331942
+wet steep urban,random_forest,57.0,0.9886343609331942
+wet steep urban,random_forest,58.0,0.9886343609331942
+wet steep urban,random_forest,59.0,0.9886343609331942
+wet steep urban,random_forest,60.0,0.9886343609331942
+wet steep urban,random_forest,61.0,0.9886343609331942
+wet steep urban,random_forest,62.0,0.9886343609331942
+wet steep urban,random_forest,63.0,0.9886343609331942
+wet steep urban,random_forest,64.0,0.9886343609331942
+wet steep urban,random_forest,65.0,0.9886343609331942
+wet steep urban,random_forest,66.0,0.9886343609331942
+wet steep urban,random_forest,67.0,0.9886343609331942
+wet steep urban,random_forest,68.0,0.9886343609331942
+wet steep urban,random_forest,69.0,0.9886343609331942
+wet steep urban,random_forest,70.0,0.9886343609331942
+wet steep urban,random_forest,71.0,0.9886343609331942
+wet steep urban,random_forest,72.0,0.9886343609331942
+wet steep urban,random_forest,73.0,0.9886343609331942
+wet steep urban,random_forest,74.0,0.9886343609331942
+wet steep urban,random_forest,75.0,0.9886343609331942
+wet steep urban,random_forest,76.0,0.9886343609331942
+wet steep urban,random_forest,77.0,0.9886343609331942
+wet steep urban,random_forest,78.0,0.9886343609331942
+wet steep urban,random_forest,79.0,0.9886343609331942
+wet steep urban,random_forest,80.0,0.9886343609331942
+wet steep urban,random_forest,81.0,0.9886343609331942
+wet steep urban,random_forest,82.0,0.9886343609331942
+wet steep urban,random_forest,83.0,0.9886343609331942
+wet steep urban,random_forest,84.0,0.9886343609331942
+wet steep urban,random_forest,85.0,0.9886343609331942
+wet steep urban,random_forest,86.0,0.9886343609331942
+wet steep urban,random_forest,87.0,0.9886343609331942
+wet steep urban,random_forest,88.0,0.9886343609331942
+wet steep urban,random_forest,89.0,0.9886343609331942
+wet steep urban,random_forest,90.0,0.9886343609331942
+wet steep urban,gradient_boosting,0.0,0.6954390376634808
+wet steep urban,gradient_boosting,1.0,0.24715280272732834
+wet steep urban,gradient_boosting,2.0,0.9251914786644474
+wet steep urban,gradient_boosting,3.0,0.3721420728283098
+wet steep urban,gradient_boosting,4.0,0.8646773747366114
+wet steep urban,gradient_boosting,5.0,0.955480549899543
+wet steep urban,gradient_boosting,6.0,0.9954180200277611
+wet steep urban,gradient_boosting,7.0,0.9981889205310873
+wet steep urban,gradient_boosting,8.0,0.9990242974693597
+wet steep urban,gradient_boosting,9.0,0.9993628624065022
+wet steep urban,gradient_boosting,10.0,0.9994936290680864
+wet steep urban,gradient_boosting,11.0,0.9995876951762027
+wet steep urban,gradient_boosting,12.0,0.9996913389533022
+wet steep urban,gradient_boosting,13.0,0.9997346203217493
+wet steep urban,gradient_boosting,14.0,0.9997346203217493
+wet steep urban,gradient_boosting,15.0,0.9997346203217493
+wet steep urban,gradient_boosting,16.0,0.9997346203217493
+wet steep urban,gradient_boosting,17.0,0.9997346203217493
+wet steep urban,gradient_boosting,18.0,0.9997346203217493
+wet steep urban,gradient_boosting,19.0,0.9997346203217493
+wet steep urban,gradient_boosting,20.0,0.9997346203217493
+wet steep urban,gradient_boosting,21.0,0.9997346203217493
+wet steep urban,gradient_boosting,22.0,0.9997346203217493
+wet steep urban,gradient_boosting,23.0,0.9997346203217493
+wet steep urban,gradient_boosting,24.0,0.9997346203217493
+wet steep urban,gradient_boosting,25.0,0.9997346203217493
+wet steep urban,gradient_boosting,26.0,0.9997346203217493
+wet steep urban,gradient_boosting,27.0,0.9997346203217493
+wet steep urban,gradient_boosting,28.0,0.9997346203217493
+wet steep urban,gradient_boosting,29.0,0.9997346203217493
+wet steep urban,gradient_boosting,30.0,0.9997346203217493
+wet steep urban,gradient_boosting,31.0,0.9997346203217493
+wet steep urban,gradient_boosting,32.0,0.9997346203217493
+wet steep urban,gradient_boosting,33.0,0.9997346203217493
+wet steep urban,gradient_boosting,34.0,0.9997346203217493
+wet steep urban,gradient_boosting,35.0,0.9997346203217493
+wet steep urban,gradient_boosting,36.0,0.9997346203217493
+wet steep urban,gradient_boosting,37.0,0.9997346203217493
+wet steep urban,gradient_boosting,38.0,0.9997346203217493
+wet steep urban,gradient_boosting,39.0,0.9997346203217493
+wet steep urban,gradient_boosting,40.0,0.9997346203217493
+wet steep urban,gradient_boosting,41.0,0.9997346203217493
+wet steep urban,gradient_boosting,42.0,0.9997346203217493
+wet steep urban,gradient_boosting,43.0,0.9997346203217493
+wet steep urban,gradient_boosting,44.0,0.9997346203217493
+wet steep urban,gradient_boosting,45.0,0.9997346203217493
+wet steep urban,gradient_boosting,46.0,0.9997346203217493
+wet steep urban,gradient_boosting,47.0,0.9997346203217493
+wet steep urban,gradient_boosting,48.0,0.9997346203217493
+wet steep urban,gradient_boosting,49.0,0.9997346203217493
+wet steep urban,gradient_boosting,50.0,0.9997346203217493
+wet steep urban,gradient_boosting,51.0,0.9997346203217493
+wet steep urban,gradient_boosting,52.0,0.9997346203217493
+wet steep urban,gradient_boosting,53.0,0.9997346203217493
+wet steep urban,gradient_boosting,54.0,0.9997346203217493
+wet steep urban,gradient_boosting,55.0,0.9997346203217493
+wet steep urban,gradient_boosting,56.0,0.9997346203217493
+wet steep urban,gradient_boosting,57.0,0.9997346203217493
+wet steep urban,gradient_boosting,58.0,0.9997346203217493
+wet steep urban,gradient_boosting,59.0,0.9997346203217493
+wet steep urban,gradient_boosting,60.0,0.9997346203217493
+wet steep urban,gradient_boosting,61.0,0.9997346203217493
+wet steep urban,gradient_boosting,62.0,0.9997346203217493
+wet steep urban,gradient_boosting,63.0,0.9997346203217493
+wet steep urban,gradient_boosting,64.0,0.9997346203217493
+wet steep urban,gradient_boosting,65.0,0.9997346203217493
+wet steep urban,gradient_boosting,66.0,0.9997346203217493
+wet steep urban,gradient_boosting,67.0,0.9997346203217493
+wet steep urban,gradient_boosting,68.0,0.9997346203217493
+wet steep urban,gradient_boosting,69.0,0.9997346203217493
+wet steep urban,gradient_boosting,70.0,0.9997346203217493
+wet steep urban,gradient_boosting,71.0,0.9997346203217493
+wet steep urban,gradient_boosting,72.0,0.9997346203217493
+wet steep urban,gradient_boosting,73.0,0.9997346203217493
+wet steep urban,gradient_boosting,74.0,0.9997346203217493
+wet steep urban,gradient_boosting,75.0,0.9997346203217493
+wet steep urban,gradient_boosting,76.0,0.9997346203217493
+wet steep urban,gradient_boosting,77.0,0.9997346203217493
+wet steep urban,gradient_boosting,78.0,0.9997346203217493
+wet steep urban,gradient_boosting,79.0,0.9997346203217493
+wet steep urban,gradient_boosting,80.0,0.9997346203217493
+wet steep urban,gradient_boosting,81.0,0.9997346203217493
+wet steep urban,gradient_boosting,82.0,0.9997346203217493
+wet steep urban,gradient_boosting,83.0,0.9997346203217493
+wet steep urban,gradient_boosting,84.0,0.9997346203217493
+wet steep urban,gradient_boosting,85.0,0.9997346203217493
+wet steep urban,gradient_boosting,86.0,0.9997346203217493
+wet steep urban,gradient_boosting,87.0,0.9997346203217493
+wet steep urban,gradient_boosting,88.0,0.9997346203217493
+wet steep urban,gradient_boosting,89.0,0.9997346203217493
+wet steep urban,gradient_boosting,90.0,0.9997346203217493
+wet steep urban,hgb_monotone,0.0,0.09391736101797978
+wet steep urban,hgb_monotone,1.0,0.09391736101797978
+wet steep urban,hgb_monotone,2.0,0.10953947220732929
+wet steep urban,hgb_monotone,3.0,0.14642441583146268
+wet steep urban,hgb_monotone,4.0,0.5665075365448934
+wet steep urban,hgb_monotone,5.0,0.8282397633996104
+wet steep urban,hgb_monotone,6.0,0.9620151319020108
+wet steep urban,hgb_monotone,7.0,0.9877713066030672
+wet steep urban,hgb_monotone,8.0,0.9948783915610713
+wet steep urban,hgb_monotone,9.0,0.9959538165277558
+wet steep urban,hgb_monotone,10.0,0.9971543698771983
+wet steep urban,hgb_monotone,11.0,0.9983989009219685
+wet steep urban,hgb_monotone,12.0,0.9992813784990116
+wet steep urban,hgb_monotone,13.0,0.9994630263453187
+wet steep urban,hgb_monotone,14.0,0.9995990983349581
+wet steep urban,hgb_monotone,15.0,0.9996852665939391
+wet steep urban,hgb_monotone,16.0,0.9996852665939391
+wet steep urban,hgb_monotone,17.0,0.9996852665939391
+wet steep urban,hgb_monotone,18.0,0.9996852665939391
+wet steep urban,hgb_monotone,19.0,0.9996852665939391
+wet steep urban,hgb_monotone,20.0,0.9996852665939391
+wet steep urban,hgb_monotone,21.0,0.9996852665939391
+wet steep urban,hgb_monotone,22.0,0.9996852665939391
+wet steep urban,hgb_monotone,23.0,0.9996852665939391
+wet steep urban,hgb_monotone,24.0,0.9996852665939391
+wet steep urban,hgb_monotone,25.0,0.9996852665939391
+wet steep urban,hgb_monotone,26.0,0.9996852665939391
+wet steep urban,hgb_monotone,27.0,0.9996852665939391
+wet steep urban,hgb_monotone,28.0,0.9996852665939391
+wet steep urban,hgb_monotone,29.0,0.9996852665939391
+wet steep urban,hgb_monotone,30.0,0.9996852665939391
+wet steep urban,hgb_monotone,31.0,0.9996852665939391
+wet steep urban,hgb_monotone,32.0,0.9996852665939391
+wet steep urban,hgb_monotone,33.0,0.9996852665939391
+wet steep urban,hgb_monotone,34.0,0.9996852665939391
+wet steep urban,hgb_monotone,35.0,0.9996852665939391
+wet steep urban,hgb_monotone,36.0,0.9996852665939391
+wet steep urban,hgb_monotone,37.0,0.9996852665939391
+wet steep urban,hgb_monotone,38.0,0.9996852665939391
+wet steep urban,hgb_monotone,39.0,0.9996852665939391
+wet steep urban,hgb_monotone,40.0,0.9996852665939391
+wet steep urban,hgb_monotone,41.0,0.9996852665939391
+wet steep urban,hgb_monotone,42.0,0.9996852665939391
+wet steep urban,hgb_monotone,43.0,0.9996852665939391
+wet steep urban,hgb_monotone,44.0,0.9996852665939391
+wet steep urban,hgb_monotone,45.0,0.9996852665939391
+wet steep urban,hgb_monotone,46.0,0.9996852665939391
+wet steep urban,hgb_monotone,47.0,0.9996852665939391
+wet steep urban,hgb_monotone,48.0,0.9996852665939391
+wet steep urban,hgb_monotone,49.0,0.9996852665939391
+wet steep urban,hgb_monotone,50.0,0.9996852665939391
+wet steep urban,hgb_monotone,51.0,0.9996852665939391
+wet steep urban,hgb_monotone,52.0,0.9996852665939391
+wet steep urban,hgb_monotone,53.0,0.9996852665939391
+wet steep urban,hgb_monotone,54.0,0.9996852665939391
+wet steep urban,hgb_monotone,55.0,0.9996852665939391
+wet steep urban,hgb_monotone,56.0,0.9996852665939391
+wet steep urban,hgb_monotone,57.0,0.9996852665939391
+wet steep urban,hgb_monotone,58.0,0.9996852665939391
+wet steep urban,hgb_monotone,59.0,0.9996852665939391
+wet steep urban,hgb_monotone,60.0,0.9996852665939391
+wet steep urban,hgb_monotone,61.0,0.9996852665939391
+wet steep urban,hgb_monotone,62.0,0.9996852665939391
+wet steep urban,hgb_monotone,63.0,0.9996852665939391
+wet steep urban,hgb_monotone,64.0,0.9996852665939391
+wet steep urban,hgb_monotone,65.0,0.9996852665939391
+wet steep urban,hgb_monotone,66.0,0.9996852665939391
+wet steep urban,hgb_monotone,67.0,0.9996852665939391
+wet steep urban,hgb_monotone,68.0,0.9996852665939391
+wet steep urban,hgb_monotone,69.0,0.9996852665939391
+wet steep urban,hgb_monotone,70.0,0.9996852665939391
+wet steep urban,hgb_monotone,71.0,0.9996852665939391
+wet steep urban,hgb_monotone,72.0,0.9996852665939391
+wet steep urban,hgb_monotone,73.0,0.9996852665939391
+wet steep urban,hgb_monotone,74.0,0.9996852665939391
+wet steep urban,hgb_monotone,75.0,0.9996852665939391
+wet steep urban,hgb_monotone,76.0,0.9996852665939391
+wet steep urban,hgb_monotone,77.0,0.9996852665939391
+wet steep urban,hgb_monotone,78.0,0.9996852665939391
+wet steep urban,hgb_monotone,79.0,0.9996852665939391
+wet steep urban,hgb_monotone,80.0,0.9996852665939391
+wet steep urban,hgb_monotone,81.0,0.9996852665939391
+wet steep urban,hgb_monotone,82.0,0.9996852665939391
+wet steep urban,hgb_monotone,83.0,0.9996852665939391
+wet steep urban,hgb_monotone,84.0,0.9996852665939391
+wet steep urban,hgb_monotone,85.0,0.9996852665939391
+wet steep urban,hgb_monotone,86.0,0.9996852665939391
+wet steep urban,hgb_monotone,87.0,0.9996852665939391
+wet steep urban,hgb_monotone,88.0,0.9996852665939391
+wet steep urban,hgb_monotone,89.0,0.9996852665939391
+wet steep urban,hgb_monotone,90.0,0.9996852665939391
+"wet steep urban, 1 h window",svm_platt,0.0,0.026151402964847595
+"wet steep urban, 1 h window",svm_platt,1.0,0.040233868119424775
+"wet steep urban, 1 h window",svm_platt,2.0,0.09523995376477475
+"wet steep urban, 1 h window",svm_platt,3.0,0.3078461970487704
+"wet steep urban, 1 h window",svm_platt,4.0,0.7327736506610432
+"wet steep urban, 1 h window",svm_platt,5.0,0.9540924454279699
+"wet steep urban, 1 h window",svm_platt,6.0,0.9936508186094669
+"wet steep urban, 1 h window",svm_platt,7.0,0.9999966715989197
+"wet steep urban, 1 h window",svm_platt,8.0,0.99999980035447
+"wet steep urban, 1 h window",svm_platt,9.0,0.9999999662884123
+"wet steep urban, 1 h window",svm_platt,10.0,0.9999999824551683
+"wet steep urban, 1 h window",svm_platt,11.0,0.9999999734540282
+"wet steep urban, 1 h window",svm_platt,12.0,0.9999999025599755
+"wet steep urban, 1 h window",svm_platt,13.0,0.999999330106846
+"wet steep urban, 1 h window",svm_platt,14.0,0.9999935145447642
+"wet steep urban, 1 h window",svm_platt,15.0,0.9952779333690316
+"wet steep urban, 1 h window",svm_platt,16.0,0.9859060984918654
+"wet steep urban, 1 h window",svm_platt,17.0,0.9639588685223123
+"wet steep urban, 1 h window",svm_platt,18.0,0.9243197334594158
+"wet steep urban, 1 h window",svm_platt,19.0,0.8699356470732398
+"wet steep urban, 1 h window",svm_platt,20.0,0.8122123453393477
+"wet steep urban, 1 h window",svm_platt,21.0,0.762575801015109
+"wet steep urban, 1 h window",svm_platt,22.0,0.7258182733839008
+"wet steep urban, 1 h window",svm_platt,23.0,0.7009905192642262
+"wet steep urban, 1 h window",svm_platt,24.0,0.6846709096160142
+"wet steep urban, 1 h window",svm_platt,25.0,0.673279334120646
+"wet steep urban, 1 h window",svm_platt,26.0,0.664071311373766
+"wet steep urban, 1 h window",svm_platt,27.0,0.6553272119687698
+"wet steep urban, 1 h window",svm_platt,28.0,0.6461945709353132
+"wet steep urban, 1 h window",svm_platt,29.0,0.6395106150539921
+"wet steep urban, 1 h window",svm_platt,30.0,0.628440361206853
+"wet steep urban, 1 h window",svm_platt,31.0,0.6173582648385538
+"wet steep urban, 1 h window",svm_platt,32.0,0.6066347680292513
+"wet steep urban, 1 h window",svm_platt,33.0,0.5965905675330816
+"wet steep urban, 1 h window",svm_platt,34.0,0.587463617538143
+"wet steep urban, 1 h window",svm_platt,35.0,0.5794039371572212
+"wet steep urban, 1 h window",svm_platt,36.0,0.5724823797721187
+"wet steep urban, 1 h window",svm_platt,37.0,0.5667048610757637
+"wet steep urban, 1 h window",svm_platt,38.0,0.5620273628087199
+"wet steep urban, 1 h window",svm_platt,39.0,0.5583694303608855
+"wet steep urban, 1 h window",svm_platt,40.0,0.5556253320299368
+"wet steep urban, 1 h window",svm_platt,41.0,0.5536728969386522
+"wet steep urban, 1 h window",svm_platt,42.0,0.5523804960325791
+"wet steep urban, 1 h window",svm_platt,43.0,0.5516127951393522
+"wet steep urban, 1 h window",svm_platt,44.0,0.5512358730403129
+"wet steep urban, 1 h window",svm_platt,45.0,0.5511221220638948
+"wet steep urban, 1 h window",svm_platt,46.0,0.5511550862601888
+"wet steep urban, 1 h window",svm_platt,47.0,0.5512340995928432
+"wet steep urban, 1 h window",svm_platt,48.0,0.5512783307382336
+"wet steep urban, 1 h window",svm_platt,49.0,0.5512296909638026
+"wet steep urban, 1 h window",svm_platt,50.0,0.5510540687051058
+"wet steep urban, 1 h window",svm_platt,51.0,0.5507405320467724
+"wet steep urban, 1 h window",svm_platt,52.0,0.5502984521659456
+"wet steep urban, 1 h window",svm_platt,53.0,0.5497528677219679
+"wet steep urban, 1 h window",svm_platt,54.0,0.5491387329934866
+"wet steep urban, 1 h window",svm_platt,55.0,0.5484948835616604
+"wet steep urban, 1 h window",svm_platt,56.0,0.5478585639937169
+"wet steep urban, 1 h window",svm_platt,57.0,0.5472611965996491
+"wet steep urban, 1 h window",svm_platt,58.0,0.5467257813659381
+"wet steep urban, 1 h window",svm_platt,59.0,0.5462659852709167
+"wet steep urban, 1 h window",svm_platt,60.0,0.5458866864230629
+"wet steep urban, 1 h window",svm_platt,61.0,0.5455855445746326
+"wet steep urban, 1 h window",svm_platt,62.0,0.545355098806186
+"wet steep urban, 1 h window",svm_platt,63.0,0.5451849343604012
+"wet steep urban, 1 h window",svm_platt,64.0,0.5450635777643539
+"wet steep urban, 1 h window",svm_platt,65.0,0.5449799273561823
+"wet steep urban, 1 h window",svm_platt,66.0,0.5449241650849674
+"wet steep urban, 1 h window",svm_platt,67.0,0.544888198987524
+"wet steep urban, 1 h window",svm_platt,68.0,0.5448657444418761
+"wet steep urban, 1 h window",svm_platt,69.0,0.5448521699667851
+"wet steep urban, 1 h window",svm_platt,70.0,0.5448442216172374
+"wet steep urban, 1 h window",svm_platt,71.0,0.5448397126700056
+"wet steep urban, 1 h window",svm_platt,72.0,0.5448372340390161
+"wet steep urban, 1 h window",svm_platt,73.0,0.5448359134458146
+"wet steep urban, 1 h window",svm_platt,74.0,0.544835231392432
+"wet steep urban, 1 h window",svm_platt,75.0,0.5448348898671547
+"wet steep urban, 1 h window",svm_platt,76.0,0.5448347240466365
+"wet steep urban, 1 h window",svm_platt,77.0,0.5448346459712473
+"wet steep urban, 1 h window",svm_platt,78.0,0.5448346103183573
+"wet steep urban, 1 h window",svm_platt,79.0,0.5448345945269928
+"wet steep urban, 1 h window",svm_platt,80.0,0.544834587742388
+"wet steep urban, 1 h window",svm_platt,81.0,0.5448345849146341
+"wet steep urban, 1 h window",svm_platt,82.0,0.5448345837712291
+"wet steep urban, 1 h window",svm_platt,83.0,0.544834583322663
+"wet steep urban, 1 h window",svm_platt,84.0,0.5448345831519195
+"wet steep urban, 1 h window",svm_platt,85.0,0.5448345830888559
+"wet steep urban, 1 h window",svm_platt,86.0,0.5448345830662542
+"wet steep urban, 1 h window",svm_platt,87.0,0.5448345830583934
+"wet steep urban, 1 h window",svm_platt,88.0,0.5448345830557403
+"wet steep urban, 1 h window",svm_platt,89.0,0.5448345830548712
+"wet steep urban, 1 h window",svm_platt,90.0,0.544834583054595
+"wet steep urban, 1 h window",random_forest,0.0,0.08834662701451024
+"wet steep urban, 1 h window",random_forest,1.0,0.06847952772156317
+"wet steep urban, 1 h window",random_forest,2.0,0.0836608366141803
+"wet steep urban, 1 h window",random_forest,3.0,0.11967350974378133
+"wet steep urban, 1 h window",random_forest,4.0,0.3377315355125902
+"wet steep urban, 1 h window",random_forest,5.0,0.49055907327990883
+"wet steep urban, 1 h window",random_forest,6.0,0.6422200161666212
+"wet steep urban, 1 h window",random_forest,7.0,0.7800036031842463
+"wet steep urban, 1 h window",random_forest,8.0,0.861750924372141
+"wet steep urban, 1 h window",random_forest,9.0,0.9324907793760498
+"wet steep urban, 1 h window",random_forest,10.0,0.9325129027692244
+"wet steep urban, 1 h window",random_forest,11.0,0.9584070545528314
+"wet steep urban, 1 h window",random_forest,12.0,0.9658334178560785
+"wet steep urban, 1 h window",random_forest,13.0,0.9665424519051558
+"wet steep urban, 1 h window",random_forest,14.0,0.965726995492614
+"wet steep urban, 1 h window",random_forest,15.0,0.965726995492614
+"wet steep urban, 1 h window",random_forest,16.0,0.9667908607585803
+"wet steep urban, 1 h window",random_forest,17.0,0.9667908607585803
+"wet steep urban, 1 h window",random_forest,18.0,0.9641414821944845
+"wet steep urban, 1 h window",random_forest,19.0,0.9641414821944845
+"wet steep urban, 1 h window",random_forest,20.0,0.9641414821944845
+"wet steep urban, 1 h window",random_forest,21.0,0.9647875635436909
+"wet steep urban, 1 h window",random_forest,22.0,0.9639195492749631
+"wet steep urban, 1 h window",random_forest,23.0,0.9639195492749631
+"wet steep urban, 1 h window",random_forest,24.0,0.9639195492749631
+"wet steep urban, 1 h window",random_forest,25.0,0.9639195492749631
+"wet steep urban, 1 h window",random_forest,26.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,27.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,28.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,29.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,30.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,31.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,32.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,33.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,34.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,35.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,36.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,37.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,38.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,39.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,40.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,41.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,42.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,43.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,44.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,45.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,46.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,47.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,48.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,49.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,50.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,51.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,52.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,53.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,54.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,55.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,56.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,57.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,58.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,59.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,60.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,61.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,62.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,63.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,64.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,65.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,66.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,67.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,68.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,69.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,70.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,71.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,72.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,73.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,74.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,75.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,76.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,77.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,78.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,79.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,80.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,81.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,82.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,83.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,84.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,85.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,86.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,87.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,88.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,89.0,0.9645326445130583
+"wet steep urban, 1 h window",random_forest,90.0,0.9645326445130583
+"wet steep urban, 1 h window",gradient_boosting,0.0,0.5508712201174611
+"wet steep urban, 1 h window",gradient_boosting,1.0,0.14120135922709345
+"wet steep urban, 1 h window",gradient_boosting,2.0,0.7198596359403215
+"wet steep urban, 1 h window",gradient_boosting,3.0,0.06622909098302043
+"wet steep urban, 1 h window",gradient_boosting,4.0,0.3641821525396623
+"wet steep urban, 1 h window",gradient_boosting,5.0,0.45601884027461903
+"wet steep urban, 1 h window",gradient_boosting,6.0,0.8476206750375854
+"wet steep urban, 1 h window",gradient_boosting,7.0,0.9120522700787724
+"wet steep urban, 1 h window",gradient_boosting,8.0,0.9534846524971399
+"wet steep urban, 1 h window",gradient_boosting,9.0,0.9764634092819351
+"wet steep urban, 1 h window",gradient_boosting,10.0,0.9808999678244192
+"wet steep urban, 1 h window",gradient_boosting,11.0,0.9873630327079246
+"wet steep urban, 1 h window",gradient_boosting,12.0,0.9936100384136378
+"wet steep urban, 1 h window",gradient_boosting,13.0,0.9960602032658036
+"wet steep urban, 1 h window",gradient_boosting,14.0,0.9960602032658036
+"wet steep urban, 1 h window",gradient_boosting,15.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,16.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,17.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,18.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,19.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,20.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,21.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,22.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,23.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,24.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,25.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,26.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,27.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,28.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,29.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,30.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,31.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,32.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,33.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,34.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,35.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,36.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,37.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,38.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,39.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,40.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,41.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,42.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,43.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,44.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,45.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,46.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,47.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,48.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,49.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,50.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,51.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,52.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,53.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,54.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,55.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,56.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,57.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,58.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,59.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,60.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,61.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,62.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,63.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,64.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,65.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,66.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,67.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,68.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,69.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,70.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,71.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,72.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,73.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,74.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,75.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,76.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,77.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,78.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,79.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,80.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,81.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,82.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,83.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,84.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,85.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,86.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,87.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,88.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,89.0,0.9963213131644292
+"wet steep urban, 1 h window",gradient_boosting,90.0,0.9963213131644292
+"wet steep urban, 1 h window",hgb_monotone,0.0,0.04898836736123511
+"wet steep urban, 1 h window",hgb_monotone,1.0,0.050649080363949106
+"wet steep urban, 1 h window",hgb_monotone,2.0,0.057120439831128696
+"wet steep urban, 1 h window",hgb_monotone,3.0,0.0706894048141442
+"wet steep urban, 1 h window",hgb_monotone,4.0,0.2913189825347814
+"wet steep urban, 1 h window",hgb_monotone,5.0,0.46517664999329317
+"wet steep urban, 1 h window",hgb_monotone,6.0,0.753271120723802
+"wet steep urban, 1 h window",hgb_monotone,7.0,0.9079876309766578
+"wet steep urban, 1 h window",hgb_monotone,8.0,0.9564308997050096
+"wet steep urban, 1 h window",hgb_monotone,9.0,0.96380148387222
+"wet steep urban, 1 h window",hgb_monotone,10.0,0.9699589607658141
+"wet steep urban, 1 h window",hgb_monotone,11.0,0.9839990704809638
+"wet steep urban, 1 h window",hgb_monotone,12.0,0.9930627507241074
+"wet steep urban, 1 h window",hgb_monotone,13.0,0.9952719254297625
+"wet steep urban, 1 h window",hgb_monotone,14.0,0.9964175266315235
+"wet steep urban, 1 h window",hgb_monotone,15.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,16.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,17.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,18.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,19.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,20.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,21.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,22.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,23.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,24.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,25.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,26.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,27.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,28.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,29.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,30.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,31.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,32.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,33.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,34.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,35.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,36.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,37.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,38.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,39.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,40.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,41.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,42.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,43.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,44.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,45.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,46.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,47.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,48.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,49.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,50.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,51.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,52.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,53.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,54.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,55.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,56.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,57.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,58.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,59.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,60.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,61.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,62.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,63.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,64.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,65.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,66.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,67.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,68.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,69.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,70.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,71.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,72.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,73.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,74.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,75.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,76.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,77.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,78.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,79.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,80.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,81.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,82.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,83.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,84.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,85.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,86.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,87.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,88.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,89.0,0.9971980105406961
+"wet steep urban, 1 h window",hgb_monotone,90.0,0.9971980105406961
+"moderate, 24 h window",svm_platt,0.0,0.0024867989434850116
+"moderate, 24 h window",svm_platt,1.0,0.0027391623918322466
+"moderate, 24 h window",svm_platt,2.0,0.00462030818321745
+"moderate, 24 h window",svm_platt,3.0,0.01212119604461264
+"moderate, 24 h window",svm_platt,4.0,0.0480419673910613
+"moderate, 24 h window",svm_platt,5.0,0.2186604099756339
+"moderate, 24 h window",svm_platt,6.0,0.6796904189118439
+"moderate, 24 h window",svm_platt,7.0,0.9496793734824606
+"moderate, 24 h window",svm_platt,8.0,0.9942235898943929
+"moderate, 24 h window",svm_platt,9.0,0.9999984983347923
+"moderate, 24 h window",svm_platt,10.0,0.9999999648565199
+"moderate, 24 h window",svm_platt,11.0,0.9999999984052576
+"moderate, 24 h window",svm_platt,12.0,0.9999999998378506
+"moderate, 24 h window",svm_platt,13.0,0.999999999960115
+"moderate, 24 h window",svm_platt,14.0,0.9999999999761031
+"moderate, 24 h window",svm_platt,15.0,0.9999999999670631
+"moderate, 24 h window",svm_platt,16.0,0.999999999906383
+"moderate, 24 h window",svm_platt,17.0,0.9999999995256856
+"moderate, 24 h window",svm_platt,18.0,0.9999999963671997
+"moderate, 24 h window",svm_platt,19.0,0.9999999644136994
+"moderate, 24 h window",svm_platt,20.0,0.9999996182352838
+"moderate, 24 h window",svm_platt,21.0,0.9999960710277553
+"moderate, 24 h window",svm_platt,22.0,0.9966016580572775
+"moderate, 24 h window",svm_platt,23.0,0.9909666891201793
+"moderate, 24 h window",svm_platt,24.0,0.979053690830566
+"moderate, 24 h window",svm_platt,25.0,0.9580897678677887
+"moderate, 24 h window",svm_platt,26.0,0.9274837541800831
+"moderate, 24 h window",svm_platt,27.0,0.8899943616977828
+"moderate, 24 h window",svm_platt,28.0,0.8506680378532223
+"moderate, 24 h window",svm_platt,29.0,0.8144113984521932
+"moderate, 24 h window",svm_platt,30.0,0.7841191015961023
+"moderate, 24 h window",svm_platt,31.0,0.7604779807357941
+"moderate, 24 h window",svm_platt,32.0,0.7427376926461258
+"moderate, 24 h window",svm_platt,33.0,0.7295209785578155
+"moderate, 24 h window",svm_platt,34.0,0.7193653815646671
+"moderate, 24 h window",svm_platt,35.0,0.7110007705642305
+"moderate, 24 h window",svm_platt,36.0,0.7034487759495935
+"moderate, 24 h window",svm_platt,37.0,0.696025397606165
+"moderate, 24 h window",svm_platt,38.0,0.6883012426243569
+"moderate, 24 h window",svm_platt,39.0,0.6800498140705584
+"moderate, 24 h window",svm_platt,40.0,0.6711981703888266
+"moderate, 24 h window",svm_platt,41.0,0.6617850082614858
+"moderate, 24 h window",svm_platt,42.0,0.6519266206003322
+"moderate, 24 h window",svm_platt,43.0,0.6453682558510702
+"moderate, 24 h window",svm_platt,44.0,0.6342324305163841
+"moderate, 24 h window",svm_platt,45.0,0.6234038349672876
+"moderate, 24 h window",svm_platt,46.0,0.613059619427209
+"moderate, 24 h window",svm_platt,47.0,0.6033491935859149
+"moderate, 24 h window",svm_platt,48.0,0.5943901063491469
+"moderate, 24 h window",svm_platt,49.0,0.5862660017228812
+"moderate, 24 h window",svm_platt,50.0,0.5790262210205597
+"moderate, 24 h window",svm_platt,51.0,0.572686990032723
+"moderate, 24 h window",svm_platt,52.0,0.5672341908626946
+"moderate, 24 h window",svm_platt,53.0,0.5626275732347344
+"moderate, 24 h window",svm_platt,54.0,0.5588060567717218
+"moderate, 24 h window",svm_platt,55.0,0.5556936276846817
+"moderate, 24 h window",svm_platt,56.0,0.5532052896137356
+"moderate, 24 h window",svm_platt,57.0,0.5512525838263176
+"moderate, 24 h window",svm_platt,58.0,0.5497483152302377
+"moderate, 24 h window",svm_platt,59.0,0.5486102688002671
+"moderate, 24 h window",svm_platt,60.0,0.5477638442894314
+"moderate, 24 h window",svm_platt,61.0,0.5471436550565285
+"moderate, 24 h window",svm_platt,62.0,0.5466942198521212
+"moderate, 24 h window",svm_platt,63.0,0.5463699232944679
+"moderate, 24 h window",svm_platt,64.0,0.5461344360759723
+"moderate, 24 h window",svm_platt,65.0,0.5459597773273672
+"moderate, 24 h window",svm_platt,66.0,0.5458251776129391
+"moderate, 24 h window",svm_platt,67.0,0.5457158696107968
+"moderate, 24 h window",svm_platt,68.0,0.5456219008229305
+"moderate, 24 h window",svm_platt,69.0,0.5455370327567963
+"moderate, 24 h window",svm_platt,70.0,0.5454577660513191
+"moderate, 24 h window",svm_platt,71.0,0.5453825115681321
+"moderate, 24 h window",svm_platt,72.0,0.5453109131183822
+"moderate, 24 h window",svm_platt,73.0,0.5452433173539853
+"moderate, 24 h window",svm_platt,74.0,0.5451803794464065
+"moderate, 24 h window",svm_platt,75.0,0.5451227886870902
+"moderate, 24 h window",svm_platt,76.0,0.5450710954931808
+"moderate, 24 h window",svm_platt,77.0,0.5450256201294031
+"moderate, 24 h window",svm_platt,78.0,0.5449864235391583
+"moderate, 24 h window",svm_platt,79.0,0.5449533218409479
+"moderate, 24 h window",svm_platt,80.0,0.5449259280974793
+"moderate, 24 h window",svm_platt,81.0,0.5449037076625296
+"moderate, 24 h window",svm_platt,82.0,0.5448860364695216
+"moderate, 24 h window",svm_platt,83.0,0.544872254746738
+"moderate, 24 h window",svm_platt,84.0,0.5448617115538603
+"moderate, 24 h window",svm_platt,85.0,0.5448537980205765
+"moderate, 24 h window",svm_platt,86.0,0.5448479691003077
+"moderate, 24 h window",svm_platt,87.0,0.5448437549876336
+"moderate, 24 h window",svm_platt,88.0,0.5448407641201514
+"moderate, 24 h window",svm_platt,89.0,0.5448386799831155
+"moderate, 24 h window",svm_platt,90.0,0.5448372538774298
+"moderate, 24 h window",random_forest,0.0,0.039455901953069195
+"moderate, 24 h window",random_forest,1.0,0.021862926867559734
+"moderate, 24 h window",random_forest,2.0,0.01714838256220542
+"moderate, 24 h window",random_forest,3.0,0.012040544287848079
+"moderate, 24 h window",random_forest,4.0,0.03902661668351464
+"moderate, 24 h window",random_forest,5.0,0.16366374411058388
+"moderate, 24 h window",random_forest,6.0,0.4009020742846305
+"moderate, 24 h window",random_forest,7.0,0.6936176503940629
+"moderate, 24 h window",random_forest,8.0,0.8575037143903819
+"moderate, 24 h window",random_forest,9.0,0.9195101543126869
+"moderate, 24 h window",random_forest,10.0,0.9470435251406661
+"moderate, 24 h window",random_forest,11.0,0.9743632458994121
+"moderate, 24 h window",random_forest,12.0,0.9758515747091083
+"moderate, 24 h window",random_forest,13.0,0.9812590772350775
+"moderate, 24 h window",random_forest,14.0,0.9823078368229304
+"moderate, 24 h window",random_forest,15.0,0.9866913383586918
+"moderate, 24 h window",random_forest,16.0,0.985071427972823
+"moderate, 24 h window",random_forest,17.0,0.9873270030412317
+"moderate, 24 h window",random_forest,18.0,0.9873270030412317
+"moderate, 24 h window",random_forest,19.0,0.9873270030412317
+"moderate, 24 h window",random_forest,20.0,0.9873270030412317
+"moderate, 24 h window",random_forest,21.0,0.9873270030412317
+"moderate, 24 h window",random_forest,22.0,0.9873270030412317
+"moderate, 24 h window",random_forest,23.0,0.9873270030412317
+"moderate, 24 h window",random_forest,24.0,0.9873270030412317
+"moderate, 24 h window",random_forest,25.0,0.9873270030412317
+"moderate, 24 h window",random_forest,26.0,0.9873270030412317
+"moderate, 24 h window",random_forest,27.0,0.9873270030412317
+"moderate, 24 h window",random_forest,28.0,0.9873270030412317
+"moderate, 24 h window",random_forest,29.0,0.9873270030412317
+"moderate, 24 h window",random_forest,30.0,0.9869670140332625
+"moderate, 24 h window",random_forest,31.0,0.9873270030412317
+"moderate, 24 h window",random_forest,32.0,0.9873270030412317
+"moderate, 24 h window",random_forest,33.0,0.9873270030412317
+"moderate, 24 h window",random_forest,34.0,0.9873270030412317
+"moderate, 24 h window",random_forest,35.0,0.9873270030412317
+"moderate, 24 h window",random_forest,36.0,0.9873270030412317
+"moderate, 24 h window",random_forest,37.0,0.9873270030412317
+"moderate, 24 h window",random_forest,38.0,0.9873270030412317
+"moderate, 24 h window",random_forest,39.0,0.9873270030412317
+"moderate, 24 h window",random_forest,40.0,0.9873270030412317
+"moderate, 24 h window",random_forest,41.0,0.9873270030412317
+"moderate, 24 h window",random_forest,42.0,0.9873270030412317
+"moderate, 24 h window",random_forest,43.0,0.9873270030412317
+"moderate, 24 h window",random_forest,44.0,0.9873270030412317
+"moderate, 24 h window",random_forest,45.0,0.9873270030412317
+"moderate, 24 h window",random_forest,46.0,0.9873270030412317
+"moderate, 24 h window",random_forest,47.0,0.9873270030412317
+"moderate, 24 h window",random_forest,48.0,0.9873270030412317
+"moderate, 24 h window",random_forest,49.0,0.9873270030412317
+"moderate, 24 h window",random_forest,50.0,0.9873270030412317
+"moderate, 24 h window",random_forest,51.0,0.9873270030412317
+"moderate, 24 h window",random_forest,52.0,0.9873270030412317
+"moderate, 24 h window",random_forest,53.0,0.9873270030412317
+"moderate, 24 h window",random_forest,54.0,0.9873270030412317
+"moderate, 24 h window",random_forest,55.0,0.9873270030412317
+"moderate, 24 h window",random_forest,56.0,0.9873270030412317
+"moderate, 24 h window",random_forest,57.0,0.9873270030412317
+"moderate, 24 h window",random_forest,58.0,0.9873270030412317
+"moderate, 24 h window",random_forest,59.0,0.9873270030412317
+"moderate, 24 h window",random_forest,60.0,0.9873270030412317
+"moderate, 24 h window",random_forest,61.0,0.9873270030412317
+"moderate, 24 h window",random_forest,62.0,0.9873270030412317
+"moderate, 24 h window",random_forest,63.0,0.9873270030412317
+"moderate, 24 h window",random_forest,64.0,0.9873270030412317
+"moderate, 24 h window",random_forest,65.0,0.9873270030412317
+"moderate, 24 h window",random_forest,66.0,0.9873270030412317
+"moderate, 24 h window",random_forest,67.0,0.9873270030412317
+"moderate, 24 h window",random_forest,68.0,0.9873270030412317
+"moderate, 24 h window",random_forest,69.0,0.9873270030412317
+"moderate, 24 h window",random_forest,70.0,0.9873270030412317
+"moderate, 24 h window",random_forest,71.0,0.9873270030412317
+"moderate, 24 h window",random_forest,72.0,0.9873270030412317
+"moderate, 24 h window",random_forest,73.0,0.9873270030412317
+"moderate, 24 h window",random_forest,74.0,0.9873270030412317
+"moderate, 24 h window",random_forest,75.0,0.9873270030412317
+"moderate, 24 h window",random_forest,76.0,0.9873270030412317
+"moderate, 24 h window",random_forest,77.0,0.9873270030412317
+"moderate, 24 h window",random_forest,78.0,0.9873270030412317
+"moderate, 24 h window",random_forest,79.0,0.9873270030412317
+"moderate, 24 h window",random_forest,80.0,0.9873270030412317
+"moderate, 24 h window",random_forest,81.0,0.9873270030412317
+"moderate, 24 h window",random_forest,82.0,0.9873270030412317
+"moderate, 24 h window",random_forest,83.0,0.9873270030412317
+"moderate, 24 h window",random_forest,84.0,0.9873270030412317
+"moderate, 24 h window",random_forest,85.0,0.9873270030412317
+"moderate, 24 h window",random_forest,86.0,0.9873270030412317
+"moderate, 24 h window",random_forest,87.0,0.9873270030412317
+"moderate, 24 h window",random_forest,88.0,0.9873270030412317
+"moderate, 24 h window",random_forest,89.0,0.9873270030412317
+"moderate, 24 h window",random_forest,90.0,0.9873270030412317
+"moderate, 24 h window",gradient_boosting,0.0,0.03732156192328945
+"moderate, 24 h window",gradient_boosting,1.0,0.035071703546510256
+"moderate, 24 h window",gradient_boosting,2.0,0.015173425585605319
+"moderate, 24 h window",gradient_boosting,3.0,0.014252231072644166
+"moderate, 24 h window",gradient_boosting,4.0,0.01739114971980772
+"moderate, 24 h window",gradient_boosting,5.0,0.1570579733604851
+"moderate, 24 h window",gradient_boosting,6.0,0.4734822399739651
+"moderate, 24 h window",gradient_boosting,7.0,0.8182923113649061
+"moderate, 24 h window",gradient_boosting,8.0,0.9652058210749237
+"moderate, 24 h window",gradient_boosting,9.0,0.9818300563202025
+"moderate, 24 h window",gradient_boosting,10.0,0.9934328697488536
+"moderate, 24 h window",gradient_boosting,11.0,0.9976365877376173
+"moderate, 24 h window",gradient_boosting,12.0,0.9985440904110285
+"moderate, 24 h window",gradient_boosting,13.0,0.998802510775159
+"moderate, 24 h window",gradient_boosting,14.0,0.998802510775159
+"moderate, 24 h window",gradient_boosting,15.0,0.9989584455885973
+"moderate, 24 h window",gradient_boosting,16.0,0.9989584455885973
+"moderate, 24 h window",gradient_boosting,17.0,0.9990474059607076
+"moderate, 24 h window",gradient_boosting,18.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,19.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,20.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,21.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,22.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,23.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,24.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,25.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,26.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,27.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,28.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,29.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,30.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,31.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,32.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,33.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,34.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,35.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,36.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,37.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,38.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,39.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,40.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,41.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,42.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,43.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,44.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,45.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,46.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,47.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,48.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,49.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,50.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,51.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,52.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,53.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,54.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,55.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,56.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,57.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,58.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,59.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,60.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,61.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,62.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,63.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,64.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,65.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,66.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,67.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,68.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,69.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,70.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,71.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,72.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,73.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,74.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,75.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,76.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,77.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,78.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,79.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,80.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,81.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,82.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,83.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,84.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,85.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,86.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,87.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,88.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,89.0,0.9991220692621875
+"moderate, 24 h window",gradient_boosting,90.0,0.9991220692621875
+"moderate, 24 h window",hgb_monotone,0.0,0.02609625033988274
+"moderate, 24 h window",hgb_monotone,1.0,0.02609625033988274
+"moderate, 24 h window",hgb_monotone,2.0,0.02722813104432365
+"moderate, 24 h window",hgb_monotone,3.0,0.030240532783309942
+"moderate, 24 h window",hgb_monotone,4.0,0.05036043381458556
+"moderate, 24 h window",hgb_monotone,5.0,0.2657950368751129
+"moderate, 24 h window",hgb_monotone,6.0,0.6870204586747064
+"moderate, 24 h window",hgb_monotone,7.0,0.8487072157687016
+"moderate, 24 h window",hgb_monotone,8.0,0.9412140825916121
+"moderate, 24 h window",hgb_monotone,9.0,0.9702487340940321
+"moderate, 24 h window",hgb_monotone,10.0,0.9893485451736301
+"moderate, 24 h window",hgb_monotone,11.0,0.9957642537645355
+"moderate, 24 h window",hgb_monotone,12.0,0.9984665727210729
+"moderate, 24 h window",hgb_monotone,13.0,0.9988214084520468
+"moderate, 24 h window",hgb_monotone,14.0,0.9989567320426541
+"moderate, 24 h window",hgb_monotone,15.0,0.9991890043245596
+"moderate, 24 h window",hgb_monotone,16.0,0.9991890043245596
+"moderate, 24 h window",hgb_monotone,17.0,0.9991890043245596
+"moderate, 24 h window",hgb_monotone,18.0,0.9991890043245596
+"moderate, 24 h window",hgb_monotone,19.0,0.9991890043245596
+"moderate, 24 h window",hgb_monotone,20.0,0.9991890043245596
+"moderate, 24 h window",hgb_monotone,21.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,22.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,23.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,24.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,25.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,26.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,27.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,28.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,29.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,30.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,31.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,32.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,33.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,34.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,35.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,36.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,37.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,38.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,39.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,40.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,41.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,42.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,43.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,44.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,45.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,46.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,47.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,48.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,49.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,50.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,51.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,52.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,53.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,54.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,55.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,56.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,57.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,58.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,59.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,60.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,61.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,62.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,63.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,64.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,65.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,66.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,67.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,68.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,69.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,70.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,71.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,72.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,73.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,74.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,75.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,76.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,77.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,78.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,79.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,80.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,81.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,82.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,83.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,84.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,85.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,86.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,87.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,88.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,89.0,0.9993625491909449
+"moderate, 24 h window",hgb_monotone,90.0,0.9993625491909449
+"Cherrapunji-like, very wet",svm_platt,0.0,0.01851911304865568
+"Cherrapunji-like, very wet",svm_platt,1.0,0.0283527977893469
+"Cherrapunji-like, very wet",svm_platt,2.0,0.05942285907188753
+"Cherrapunji-like, very wet",svm_platt,3.0,0.1673573366296458
+"Cherrapunji-like, very wet",svm_platt,4.0,0.467098968172941
+"Cherrapunji-like, very wet",svm_platt,5.0,0.829070308008523
+"Cherrapunji-like, very wet",svm_platt,6.0,0.9684216765626065
+"Cherrapunji-like, very wet",svm_platt,7.0,0.9949345168700872
+"Cherrapunji-like, very wet",svm_platt,8.0,0.9999976384847447
+"Cherrapunji-like, very wet",svm_platt,9.0,0.9999998878987757
+"Cherrapunji-like, very wet",svm_platt,10.0,0.9999999899597116
+"Cherrapunji-like, very wet",svm_platt,11.0,0.9999999980759909
+"Cherrapunji-like, very wet",svm_platt,12.0,0.999999999164979
+"Cherrapunji-like, very wet",svm_platt,13.0,0.9999999991897666
+"Cherrapunji-like, very wet",svm_platt,14.0,0.9999999983696101
+"Cherrapunji-like, very wet",svm_platt,15.0,0.9999999939868323
+"Cherrapunji-like, very wet",svm_platt,16.0,0.9999999651531778
+"Cherrapunji-like, very wet",svm_platt,17.0,0.999999731127611
+"Cherrapunji-like, very wet",svm_platt,18.0,0.9999976457433762
+"Cherrapunji-like, very wet",svm_platt,19.0,0.9974062997677604
+"Cherrapunji-like, very wet",svm_platt,20.0,0.9928821970489199
+"Cherrapunji-like, very wet",svm_platt,21.0,0.9824812520832149
+"Cherrapunji-like, very wet",svm_platt,22.0,0.9623752606788994
+"Cherrapunji-like, very wet",svm_platt,23.0,0.9302798707332274
+"Cherrapunji-like, very wet",svm_platt,24.0,0.8879674680813516
+"Cherrapunji-like, very wet",svm_platt,25.0,0.8412379249739826
+"Cherrapunji-like, very wet",svm_platt,26.0,0.7969381490795623
+"Cherrapunji-like, very wet",svm_platt,27.0,0.759645501318238
+"Cherrapunji-like, very wet",svm_platt,28.0,0.7308409108003858
+"Cherrapunji-like, very wet",svm_platt,29.0,0.7098550951886511
+"Cherrapunji-like, very wet",svm_platt,30.0,0.6950387073530342
+"Cherrapunji-like, very wet",svm_platt,31.0,0.6845782582981924
+"Cherrapunji-like, very wet",svm_platt,32.0,0.6769110872397938
+"Cherrapunji-like, very wet",svm_platt,33.0,0.6708656780324034
+"Cherrapunji-like, very wet",svm_platt,34.0,0.6656543162525785
+"Cherrapunji-like, very wet",svm_platt,35.0,0.6608020526862616
+"Cherrapunji-like, very wet",svm_platt,36.0,0.6560589127559705
+"Cherrapunji-like, very wet",svm_platt,37.0,0.6513186120796252
+"Cherrapunji-like, very wet",svm_platt,38.0,0.6465535495345393
+"Cherrapunji-like, very wet",svm_platt,39.0,0.6453454810039672
+"Cherrapunji-like, very wet",svm_platt,40.0,0.6400973873817204
+"Cherrapunji-like, very wet",svm_platt,41.0,0.6348805413156872
+"Cherrapunji-like, very wet",svm_platt,42.0,0.6296807343114227
+"Cherrapunji-like, very wet",svm_platt,43.0,0.6244775751021073
+"Cherrapunji-like, very wet",svm_platt,44.0,0.6192540623728507
+"Cherrapunji-like, very wet",svm_platt,45.0,0.6140062605612534
+"Cherrapunji-like, very wet",svm_platt,46.0,0.6087505822198589
+"Cherrapunji-like, very wet",svm_platt,47.0,0.6035271831373696
+"Cherrapunji-like, very wet",svm_platt,48.0,0.5983989342475037
+"Cherrapunji-like, very wet",svm_platt,49.0,0.5934462665724547
+"Cherrapunji-like, very wet",svm_platt,50.0,0.588758827401771
+"Cherrapunji-like, very wet",svm_platt,51.0,0.5844253009979073
+"Cherrapunji-like, very wet",svm_platt,52.0,0.5805229269218798
+"Cherrapunji-like, very wet",svm_platt,53.0,0.5771082051069274
+"Cherrapunji-like, very wet",svm_platt,54.0,0.5742100348889806
+"Cherrapunji-like, very wet",svm_platt,55.0,0.5718261373767386
+"Cherrapunji-like, very wet",svm_platt,56.0,0.5699231183817411
+"Cherrapunji-like, very wet",svm_platt,57.0,0.5684400190881768
+"Cherrapunji-like, very wet",svm_platt,58.0,0.56729475094757
+"Cherrapunji-like, very wet",svm_platt,59.0,0.5663924814083305
+"Cherrapunji-like, very wet",svm_platt,60.0,0.5656348629858491
+"Cherrapunji-like, very wet",svm_platt,61.0,0.5649289862253029
+"Cherrapunji-like, very wet",svm_platt,62.0,0.5641950696979732
+"Cherrapunji-like, very wet",svm_platt,63.0,0.5633721431642857
+"Cherrapunji-like, very wet",svm_platt,64.0,0.562421290233366
+"Cherrapunji-like, very wet",svm_platt,65.0,0.5613263482356613
+"Cherrapunji-like, very wet",svm_platt,66.0,0.5600922718903776
+"Cherrapunji-like, very wet",svm_platt,67.0,0.558741616835349
+"Cherrapunji-like, very wet",svm_platt,68.0,0.5573097632761431
+"Cherrapunji-like, very wet",svm_platt,69.0,0.5558395668513694
+"Cherrapunji-like, very wet",svm_platt,70.0,0.5543760959303865
+"Cherrapunji-like, very wet",svm_platt,71.0,0.5529620075909747
+"Cherrapunji-like, very wet",svm_platt,72.0,0.551633953408014
+"Cherrapunji-like, very wet",svm_platt,73.0,0.5504202203932965
+"Cherrapunji-like, very wet",svm_platt,74.0,0.5493396310429193
+"Cherrapunji-like, very wet",svm_platt,75.0,0.5484015738015117
+"Cherrapunji-like, very wet",svm_platt,76.0,0.5476069277123023
+"Cherrapunji-like, very wet",svm_platt,77.0,0.5469495894341194
+"Cherrapunji-like, very wet",svm_platt,78.0,0.5464183047937636
+"Cherrapunji-like, very wet",svm_platt,79.0,0.5459985409779761
+"Cherrapunji-like, very wet",svm_platt,80.0,0.5456741955062483
+"Cherrapunji-like, very wet",svm_platt,81.0,0.5454290094638315
+"Cherrapunji-like, very wet",svm_platt,82.0,0.545247622121434
+"Cherrapunji-like, very wet",svm_platt,83.0,0.5451162626219085
+"Cherrapunji-like, very wet",svm_platt,84.0,0.5450231167293128
+"Cherrapunji-like, very wet",svm_platt,85.0,0.5449584315264011
+"Cherrapunji-like, very wet",svm_platt,86.0,0.5449144302465424
+"Cherrapunji-like, very wet",svm_platt,87.0,0.5448851067751641
+"Cherrapunji-like, very wet",svm_platt,88.0,0.5448659590322623
+"Cherrapunji-like, very wet",svm_platt,89.0,0.5448537064577912
+"Cherrapunji-like, very wet",svm_platt,90.0,0.5448460223390202
+"Cherrapunji-like, very wet",random_forest,0.0,0.0656851936047695
+"Cherrapunji-like, very wet",random_forest,1.0,0.049557680689364565
+"Cherrapunji-like, very wet",random_forest,2.0,0.06643427633915576
+"Cherrapunji-like, very wet",random_forest,3.0,0.1013747874765837
+"Cherrapunji-like, very wet",random_forest,4.0,0.1434833051556719
+"Cherrapunji-like, very wet",random_forest,5.0,0.34084046677313073
+"Cherrapunji-like, very wet",random_forest,6.0,0.65003894932876
+"Cherrapunji-like, very wet",random_forest,7.0,0.7942210944722949
+"Cherrapunji-like, very wet",random_forest,8.0,0.9393011951173348
+"Cherrapunji-like, very wet",random_forest,9.0,0.9405315459096086
+"Cherrapunji-like, very wet",random_forest,10.0,0.9434823659620861
+"Cherrapunji-like, very wet",random_forest,11.0,0.9684533334813807
+"Cherrapunji-like, very wet",random_forest,12.0,0.9795066663581715
+"Cherrapunji-like, very wet",random_forest,13.0,0.976638902866498
+"Cherrapunji-like, very wet",random_forest,14.0,0.9780721697261064
+"Cherrapunji-like, very wet",random_forest,15.0,0.979068139595551
+"Cherrapunji-like, very wet",random_forest,16.0,0.9798247985271219
+"Cherrapunji-like, very wet",random_forest,17.0,0.9764914651937886
+"Cherrapunji-like, very wet",random_forest,18.0,0.9798247985271219
+"Cherrapunji-like, very wet",random_forest,19.0,0.9831581318604553
+"Cherrapunji-like, very wet",random_forest,20.0,0.9842345814070821
+"Cherrapunji-like, very wet",random_forest,21.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,22.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,23.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,24.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,25.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,26.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,27.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,28.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,29.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,30.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,31.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,32.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,33.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,34.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,35.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,36.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,37.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,38.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,39.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,40.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,41.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,42.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,43.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,44.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,45.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,46.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,47.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,48.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,49.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,50.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,51.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,52.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,53.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,54.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,55.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,56.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,57.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,58.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,59.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,60.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,61.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,62.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,63.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,64.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,65.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,66.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,67.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,68.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,69.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,70.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,71.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,72.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,73.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,74.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,75.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,76.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,77.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,78.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,79.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,80.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,81.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,82.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,83.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,84.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,85.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,86.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,87.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,88.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,89.0,0.9875679147404154
+"Cherrapunji-like, very wet",random_forest,90.0,0.9875679147404154
+"Cherrapunji-like, very wet",gradient_boosting,0.0,0.28971642899889277
+"Cherrapunji-like, very wet",gradient_boosting,1.0,0.0579817046279368
+"Cherrapunji-like, very wet",gradient_boosting,2.0,0.027848932246681106
+"Cherrapunji-like, very wet",gradient_boosting,3.0,0.044547897594337804
+"Cherrapunji-like, very wet",gradient_boosting,4.0,0.08548850793553098
+"Cherrapunji-like, very wet",gradient_boosting,5.0,0.48459725738513765
+"Cherrapunji-like, very wet",gradient_boosting,6.0,0.9200146837116213
+"Cherrapunji-like, very wet",gradient_boosting,7.0,0.952165037723844
+"Cherrapunji-like, very wet",gradient_boosting,8.0,0.9861616321843502
+"Cherrapunji-like, very wet",gradient_boosting,9.0,0.991880969742396
+"Cherrapunji-like, very wet",gradient_boosting,10.0,0.9966139550564777
+"Cherrapunji-like, very wet",gradient_boosting,11.0,0.9982270893604492
+"Cherrapunji-like, very wet",gradient_boosting,12.0,0.9987070931381693
+"Cherrapunji-like, very wet",gradient_boosting,13.0,0.9990790190479387
+"Cherrapunji-like, very wet",gradient_boosting,14.0,0.9990790190479387
+"Cherrapunji-like, very wet",gradient_boosting,15.0,0.9991602154220794
+"Cherrapunji-like, very wet",gradient_boosting,16.0,0.9992850066816414
+"Cherrapunji-like, very wet",gradient_boosting,17.0,0.9993074062935722
+"Cherrapunji-like, very wet",gradient_boosting,18.0,0.9993074062935722
+"Cherrapunji-like, very wet",gradient_boosting,19.0,0.9993689962221854
+"Cherrapunji-like, very wet",gradient_boosting,20.0,0.9993689962221854
+"Cherrapunji-like, very wet",gradient_boosting,21.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,22.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,23.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,24.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,25.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,26.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,27.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,28.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,29.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,30.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,31.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,32.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,33.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,34.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,35.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,36.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,37.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,38.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,39.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,40.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,41.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,42.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,43.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,44.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,45.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,46.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,47.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,48.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,49.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,50.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,51.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,52.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,53.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,54.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,55.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,56.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,57.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,58.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,59.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,60.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,61.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,62.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,63.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,64.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,65.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,66.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,67.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,68.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,69.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,70.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,71.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,72.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,73.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,74.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,75.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,76.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,77.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,78.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,79.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,80.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,81.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,82.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,83.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,84.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,85.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,86.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,87.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,88.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,89.0,0.999464129622131
+"Cherrapunji-like, very wet",gradient_boosting,90.0,0.999464129622131
+"Cherrapunji-like, very wet",hgb_monotone,0.0,0.04490307410488015
+"Cherrapunji-like, very wet",hgb_monotone,1.0,0.047436519148598616
+"Cherrapunji-like, very wet",hgb_monotone,2.0,0.047436519148598616
+"Cherrapunji-like, very wet",hgb_monotone,3.0,0.06606790982866032
+"Cherrapunji-like, very wet",hgb_monotone,4.0,0.12981256852351503
+"Cherrapunji-like, very wet",hgb_monotone,5.0,0.4611842602815023
+"Cherrapunji-like, very wet",hgb_monotone,6.0,0.8847968974979752
+"Cherrapunji-like, very wet",hgb_monotone,7.0,0.9477385624226351
+"Cherrapunji-like, very wet",hgb_monotone,8.0,0.9827887248085554
+"Cherrapunji-like, very wet",hgb_monotone,9.0,0.9867185356061347
+"Cherrapunji-like, very wet",hgb_monotone,10.0,0.9926210814079007
+"Cherrapunji-like, very wet",hgb_monotone,11.0,0.9965708088784186
+"Cherrapunji-like, very wet",hgb_monotone,12.0,0.9981503850008998
+"Cherrapunji-like, very wet",hgb_monotone,13.0,0.9987118927105785
+"Cherrapunji-like, very wet",hgb_monotone,14.0,0.9992817818406486
+"Cherrapunji-like, very wet",hgb_monotone,15.0,0.9994361144101231
+"Cherrapunji-like, very wet",hgb_monotone,16.0,0.9994804610905313
+"Cherrapunji-like, very wet",hgb_monotone,17.0,0.9995144550185245
+"Cherrapunji-like, very wet",hgb_monotone,18.0,0.9995144550185245
+"Cherrapunji-like, very wet",hgb_monotone,19.0,0.9996118303925235
+"Cherrapunji-like, very wet",hgb_monotone,20.0,0.9996118303925235
+"Cherrapunji-like, very wet",hgb_monotone,21.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,22.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,23.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,24.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,25.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,26.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,27.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,28.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,29.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,30.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,31.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,32.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,33.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,34.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,35.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,36.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,37.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,38.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,39.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,40.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,41.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,42.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,43.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,44.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,45.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,46.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,47.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,48.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,49.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,50.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,51.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,52.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,53.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,54.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,55.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,56.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,57.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,58.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,59.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,60.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,61.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,62.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,63.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,64.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,65.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,66.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,67.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,68.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,69.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,70.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,71.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,72.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,73.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,74.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,75.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,76.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,77.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,78.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,79.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,80.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,81.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,82.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,83.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,84.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,85.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,86.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,87.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,88.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,89.0,0.9996766591153865
+"Cherrapunji-like, very wet",hgb_monotone,90.0,0.9996766591153865

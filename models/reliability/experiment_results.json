@@ -1,0 +1,276 @@
+{
+  "generated_at": "2026-11-15T16:46:36",
+  "data": {
+    "rows": 16800,
+    "is_synthetic": true,
+    "note": "SIMULATED - not real observations"
+  },
+  "shipped_model": {
+    "name": "SVM (RBF)",
+    "test_roc_auc": 0.9636692300480987,
+    "threshold": 0.27
+  },
+  "rainfall": {
+    "spearman_intensity_label": 0.5940206482789507,
+    "spearman_cumulative_label": 0.5730895950038857,
+    "spearman_soil_label": 0.432633708274779,
+    "rows": 16800,
+    "share_intensity_gt_45": 0.00029761904761904765,
+    "share_intensity_gt_60": 0.0,
+    "flood_rate_above_45": 1.0,
+    "flood_rate_30_to_45": 1.0,
+    "flood_rate_15_to_30": 0.9839486356340289
+  },
+  "oracle": {
+    "hazard_auc": 0.9639138151960753,
+    "hazard_spearman_with_intensity": 0.9603291602457186
+  },
+  "cv_protocol": {
+    "outer_folds": 3,
+    "inner_calibration_split": 0.2,
+    "leakage_free": true
+  },
+  "calibration_summary": [
+    {
+      "model": "gradient_boosting",
+      "recall": 0.9224,
+      "precision": 0.8305,
+      "f1": 0.8738,
+      "roc_auc": 0.961,
+      "pr_auc": 0.9333,
+      "false_negative_rate": 0.0776,
+      "brier": 0.0314,
+      "brier_skill": 0.796,
+      "ece": 0.0097,
+      "max_bin_gap": 0.1015,
+      "threshold": 0.22,
+      "model_label": "Gradient Boosting"
+    },
+    {
+      "model": "hgb_isotonic",
+      "recall": 0.9208,
+      "precision": 0.8322,
+      "f1": 0.8742,
+      "roc_auc": 0.9624,
+      "pr_auc": 0.927,
+      "false_negative_rate": 0.0792,
+      "brier": 0.0307,
+      "brier_skill": 0.801,
+      "ece": 0.0047,
+      "max_bin_gap": 0.2657,
+      "threshold": 0.1567,
+      "model_label": "Hist-GB (monotone) + isotonic"
+    },
+    {
+      "model": "hgb_monotone",
+      "recall": 0.9196,
+      "precision": 0.8359,
+      "f1": 0.8756,
+      "roc_auc": 0.9617,
+      "pr_auc": 0.9384,
+      "false_negative_rate": 0.0804,
+      "brier": 0.0315,
+      "brier_skill": 0.7956,
+      "ece": 0.0144,
+      "max_bin_gap": 0.147,
+      "threshold": 0.2667,
+      "model_label": "Hist-GB + monotone constraints"
+    },
+    {
+      "model": "random_forest",
+      "recall": 0.9077,
+      "precision": 0.8182,
+      "f1": 0.8605,
+      "roc_auc": 0.9609,
+      "pr_auc": 0.9287,
+      "false_negative_rate": 0.0923,
+      "brier": 0.0384,
+      "brier_skill": 0.7506,
+      "ece": 0.0281,
+      "max_bin_gap": 0.1476,
+      "threshold": 0.3333,
+      "model_label": "Random Forest"
+    },
+    {
+      "model": "svm_isotonic",
+      "recall": 0.9252,
+      "precision": 0.8389,
+      "f1": 0.8798,
+      "roc_auc": 0.9619,
+      "pr_auc": 0.9275,
+      "false_negative_rate": 0.0748,
+      "brier": 0.0289,
+      "brier_skill": 0.8123,
+      "ece": 0.0057,
+      "max_bin_gap": 0.458,
+      "threshold": 0.1233,
+      "model_label": "SVM-RBF + isotonic calibration"
+    },
+    {
+      "model": "svm_platt",
+      "recall": 0.9249,
+      "precision": 0.8405,
+      "f1": 0.8806,
+      "roc_auc": 0.9628,
+      "pr_auc": 0.9373,
+      "false_negative_rate": 0.0751,
+      "brier": 0.0297,
+      "brier_skill": 0.8071,
+      "ece": 0.0104,
+      "max_bin_gap": 0.1383,
+      "threshold": 0.2367,
+      "model_label": "SVM-RBF (Platt, as shipped)"
+    },
+    {
+      "model": "svm_sigmoid",
+      "recall": 0.9246,
+      "precision": 0.8433,
+      "f1": 0.882,
+      "roc_auc": 0.9628,
+      "pr_auc": 0.9373,
+      "false_negative_rate": 0.0754,
+      "brier": 0.0301,
+      "brier_skill": 0.8046,
+      "ece": 0.0139,
+      "max_bin_gap": 0.1659,
+      "threshold": 0.24,
+      "model_label": "SVM-RBF + sigmoid calibration"
+    }
+  ],
+  "monotonicity_audit": [
+    {
+      "model": "gradient_boosting",
+      "model_label": "Gradient Boosting",
+      "scenarios_tested": 6,
+      "scenarios_with_falling_probability": 6,
+      "max_drop_after_peak": 0.0989,
+      "mean_spearman": 0.6919,
+      "min_spearman": 0.6083
+    },
+    {
+      "model": "hgb_monotone",
+      "model_label": "Hist-GB + monotone constraints",
+      "scenarios_tested": 6,
+      "scenarios_with_falling_probability": 0,
+      "max_drop_after_peak": 0.0,
+      "mean_spearman": 0.7366,
+      "min_spearman": 0.6461
+    },
+    {
+      "model": "random_forest",
+      "model_label": "Random Forest",
+      "scenarios_tested": 6,
+      "scenarios_with_falling_probability": 6,
+      "max_drop_after_peak": 0.0036,
+      "mean_spearman": 0.6303,
+      "min_spearman": 0.402
+    },
+    {
+      "model": "svm_platt",
+      "model_label": "SVM-RBF (Platt, as shipped)",
+      "scenarios_tested": 6,
+      "scenarios_with_falling_probability": 6,
+      "max_drop_after_peak": 0.4552,
+      "mean_spearman": -0.5456,
+      "min_spearman": -0.7434
+    }
+  ],
+  "selection": [
+    {
+      "model": "hgb_isotonic",
+      "recall": 0.9208,
+      "precision": 0.8322,
+      "f1": 0.8742,
+      "roc_auc": 0.9624,
+      "pr_auc": 0.927,
+      "false_negative_rate": 0.0792,
+      "brier": 0.0307,
+      "ece": 0.0047,
+      "monotone_share": 1.0,
+      "selection_score": 0.7734
+    },
+    {
+      "model": "hgb_monotone",
+      "recall": 0.9196,
+      "precision": 0.8359,
+      "f1": 0.8756,
+      "roc_auc": 0.9617,
+      "pr_auc": 0.9384,
+      "false_negative_rate": 0.0804,
+      "brier": 0.0315,
+      "ece": 0.0144,
+      "monotone_share": 1.0,
+      "selection_score": 0.7699
+    },
+    {
+      "model": "svm_isotonic",
+      "recall": 0.9252,
+      "precision": 0.8389,
+      "f1": 0.8798,
+      "roc_auc": 0.9619,
+      "pr_auc": 0.9275,
+      "false_negative_rate": 0.0748,
+      "brier": 0.0289,
+      "ece": 0.0057,
+      "monotone_share": 0.0,
+      "selection_score": 0.6541
+    },
+    {
+      "model": "svm_platt",
+      "recall": 0.9249,
+      "precision": 0.8405,
+      "f1": 0.8806,
+      "roc_auc": 0.9628,
+      "pr_auc": 0.9373,
+      "false_negative_rate": 0.0751,
+      "brier": 0.0297,
+      "ece": 0.0104,
+      "monotone_share": 0.0,
+      "selection_score": 0.6509
+    },
+    {
+      "model": "svm_sigmoid",
+      "recall": 0.9246,
+      "precision": 0.8433,
+      "f1": 0.882,
+      "roc_auc": 0.9628,
+      "pr_auc": 0.9373,
+      "false_negative_rate": 0.0754,
+      "brier": 0.0301,
+      "ece": 0.0139,
+      "monotone_share": 0.0,
+      "selection_score": 0.6488
+    },
+    {
+      "model": "gradient_boosting",
+      "recall": 0.9224,
+      "precision": 0.8305,
+      "f1": 0.8738,
+      "roc_auc": 0.961,
+      "pr_auc": 0.9333,
+      "false_negative_rate": 0.0776,
+      "brier": 0.0314,
+      "ece": 0.0097,
+      "monotone_share": 0.0,
+      "selection_score": 0.6207
+    },
+    {
+      "model": "random_forest",
+      "recall": 0.9077,
+      "precision": 0.8182,
+      "f1": 0.8605,
+      "roc_auc": 0.9609,
+      "pr_auc": 0.9287,
+      "false_negative_rate": 0.0923,
+      "brier": 0.0384,
+      "ece": 0.0281,
+      "monotone_share": 0.0,
+      "selection_score": 0.5793
+    }
+  ],
+  "recommended": "hgb_isotonic",
+  "artifacts_untouched": [
+    "models/flood_risk_pipeline.joblib",
+    "models/metrics.json"
+  ]
+}

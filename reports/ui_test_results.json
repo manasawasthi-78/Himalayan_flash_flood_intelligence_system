@@ -1,0 +1,114 @@
+{
+  "session": {
+    "date": "2026-11-15",
+    "url": "http://127.0.0.1:8501",
+    "model": "SVM (RBF)",
+    "threshold": 0.27,
+    "driver": "Chromium (preview bridge), viewport 1440x900 and 800x600",
+    "note": "Model trained on SIMULATED data. These checks verify UI behaviour only."
+  },
+  "console_errors": [],
+  "checks": [
+    {
+      "name": "tab 1 'Risk Prediction' renders",
+      "ok": true,
+      "detail": "Hero, 14 inputs (12 numeric + land cover + window/month), gauge, class badge, local-sensitivity chart, station rainfall chart and 4 stat cards all present"
+    },
+    {
+      "name": "tab 2 'Location Map' renders",
+      "ok": true,
+      "detail": "World map with 14 station markers, ranked station table, 'Stations alerted 14/14', highest-risk station and mean-probability cards"
+    },
+    {
+      "name": "tab 3 'Model Performance' renders",
+      "ok": true,
+      "detail": "'16,800 samples · 3,360 held-out test rows · 7 algorithms compared'; 5 KPI cards and the full comparison table; 4 inner tabs discovered"
+    },
+    {
+      "name": "tab 4 'Explainability' renders",
+      "ok": true,
+      "detail": "Global ranking (method 'permutation (AUC drop)'), permutation figure, SHAP figure (PermutationExplainer), per-feature relationship explorer"
+    },
+    {
+      "name": "tab 5 'About & Data' renders",
+      "ok": true,
+      "detail": "Simulation warning card, public-dataset table, reproduce commands, model card, 6 documented limitations, dataset preview expander"
+    },
+    {
+      "name": "numeric input widget updates the verdict",
+      "ok": true,
+      "detail": "Rainfall intensity 8 -> 45 mm/hr (typed + Enter): probability 93.7% -> 70.2%, gauge and class badge followed"
+    },
+    {
+      "name": "station selectbox applies that station's terrain",
+      "ok": true,
+      "detail": "Joshimath -> Manali: slope 24 -> 29 deg, elevation 1500 -> 2050 m, lat/lon 30/79 -> 32.24/77.18, history-chart title followed, score 70.2% -> 66.0%"
+    },
+    {
+      "name": "window selectbox changes lead time and score",
+      "ok": true,
+      "detail": "6 h -> 24 h: 'LEAD TIME' card 6 h -> 24 h, probability 66.0% -> 64.6%"
+    },
+    {
+      "name": "'Load terrain defaults' button restores station terrain",
+      "ok": true,
+      "detail": "slope typed as 5 -> button click -> slope restored to 29 (Manali default); elevation/lat/lon unchanged; no error"
+    },
+    {
+      "name": "map soil-moisture slider rescores all 14 stations",
+      "ok": true,
+      "detail": "Soil moisture 38 -> 2 % (Home key): scenario card '120 mm / 2%', mean probability 99.8% -> 54.5%, table and map recoloured"
+    },
+    {
+      "name": "map prediction-window select-slider works",
+      "ok": true,
+      "detail": "Window 6 h -> 24 h (End key): 'SCENARIO ... 24 h window' card updated"
+    },
+    {
+      "name": "explainability feature selectbox redraws the relationship curve",
+      "ok": true,
+      "detail": "cumulative_rainfall_mm -> soil_moisture_pct: chart re-rendered against the new feature, 'observed flood rate' axis intact"
+    },
+    {
+      "name": "inner tabs 'Confusion matrix' and 'Threshold choice'",
+      "ok": true,
+      "detail": "Confusion matrix: 'False negatives = 55 missed floods out of 639 real ones'. Threshold: 'stored threshold 0.27 maximises F2 ... out-of-fold'"
+    },
+    {
+      "name": "inner tabs 'ROC & PR curves' and 'Lead-time evaluation'",
+      "ok": true,
+      "detail": "ROC/PR: 2 images with captions 'ROC curves' and 'Precision-Recall curves'. Lead time: figure + per-window table"
+    },
+    {
+      "name": "on-screen metrics equal the saved evaluation results",
+      "ok": true,
+      "detail": "recall 0.914, precision 0.882, F1 0.898, ROC-AUC 0.964, PR-AUC 0.942, 55 FN, 78 false alarms, threshold 0.27 — all match models/metrics.json"
+    },
+    {
+      "name": "charts render on every tab",
+      "ok": true,
+      "detail": "Risk: gauge + sensitivity + rainfall chart (3 Plotly). Map: geo scatter + colourbar. Performance: 4 embedded PNGs. Explainability: 2 PNGs + ranking chart"
+    },
+    {
+      "name": "layout holds at 1440x900",
+      "ok": true,
+      "detail": "No horizontal overflow (scrollWidth == clientWidth), all panels inside the content column"
+    },
+    {
+      "name": "layout holds at 800x600",
+      "ok": true,
+      "detail": "No horizontal overflow on the About page and on the dense Risk Prediction page; 12 numeric inputs still rendered without clipping"
+    },
+    {
+      "name": "no error state on any tab",
+      "ok": true,
+      "detail": "Zero Streamlit exception blocks and zero browser console messages across the whole session"
+    },
+    {
+      "name": "dashboard faithfully shows the model's non-monotonic score",
+      "ok": true,
+      "warn": true,
+      "detail": "Same scenario, intensity 8 mm/hr -> 93.7% but 45 mm/hr -> 70.2%: the decline is in the SVM itself (API reproduces it), so the UI is correct and the model behaviour is reported separately"
+    }
+  ]
+}

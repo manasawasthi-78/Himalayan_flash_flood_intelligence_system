@@ -1,0 +1,9 @@
+{
+  "rows_raw": 16968,
+  "rows_clean": 16800,
+  "positive_rate": 0.1902,
+  "stations": 14,
+  "is_synthetic": true,
+  "seed": 42,
+  "note": "SIMULATED DATA. Not real observations. See docs/PROVENANCE.md."
+}

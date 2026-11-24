@@ -1,0 +1,61 @@
+
+REAL-DATA MERGE RECIPE  (creates data/raw/flood_risk_real.csv)
+
+STEP 0 - Choose the study area
+    Hilly districts of India, e.g. Uttarakhand (Chamoli, Rudraprayag, Pithoragarh),
+    Himachal Pradesh (Kullu, Mandi, Shimla), Kerala (Idukki, Wayanad),
+    Meghalaya (Cherrapunji). All of these appear in the DFO/EM-DAT catalogues.
+
+STEP 1 - Build the label table (positives)
+    a. Download the Dartmouth Flood Observatory event list (CSV) and/or the
+       Global Flood Database metadata. Keep events whose coordinates fall in the
+       study area between 2000 and 2023.
+    b. For each event: (lat, lon, start_date, end_date, severity).
+    c. Positive samples: for each event, take the 1/3/6/12/24 h window ending at
+       the reported peak, for the grid cell containing the event (and, optionally,
+       its 8 neighbours -> more positives, correlated samples, state this).
+    d. Negative samples: the same grid cells on randomly chosen non-event days in
+       the same months (season-matched negatives). This is what stops the model
+       from learning "monsoon = flood" and nothing else.
+    e. Target prevalence: keep negatives:positives around 4:1 to 6:1.
+
+STEP 2 - Join rainfall (IMD 0.25 deg binary OR GPM IMERG NetCDF)
+    - IMD: read the yearly .grd with numpy.frombuffer(dtype='<f4'), reshape to
+      (days, 129, 135), index [lat_index, lon_index] where
+      lat_index = round((lat - 6.5)/0.25), lon_index = round((lon - 66.5)/0.25).
+    - rainfall_intensity_mm_hr : IMERG 30-min rate, max over the window.
+    - cumulative_rainfall_mm   : sum over the window.
+    - prev_rainfall_history_mm : sum of the 7 days BEFORE the window starts
+      (never include the window itself -- that would be leakage).
+
+STEP 3 - Join soil moisture (C3S COMBINED, 0.25 deg)
+    - Volumetric (m3/m3) -> % volumetric: multiply by 100.
+    - Use the value at the window start (antecedent state), never an average that
+      includes the event itself.
+
+STEP 4 - Join static terrain (one row per grid cell, join on cell id)
+    - elevation_m : SRTM/Copernicus DEM value at the cell centre.
+    - slope_deg   : gradient of the DEM in degrees,
+                    slope = degrees(arctan(sqrt((dz/dx)^2 + (dz/dy)^2)))
+                    with dx, dy in metres (use the projected CRS, not degrees).
+    - river_proximity_m : distance from the cell centre to the nearest HydroRIVERS
+                    line (GeoPandas .distance, projected CRS).
+    - drainage_density_km_per_km2 : total river length in the basin / basin area.
+
+STEP 5 - Join meteorology and land cover
+    - temperature_c, humidity_pct : ERA5-Land at the window start.
+    - land_cover : ESA WorldCover class at the cell centre, mapped to the six
+      canonical classes used here.
+
+STEP 6 - Validate and train
+    python scripts/build_dataset.py --validate data/raw/flood_risk_real.csv
+    python scripts/run_training.py --data data/raw/flood_risk_real.csv
+    The pipeline is dataset-agnostic: only the schema matters.
+
+LEAKAGE CHECKLIST (do this before believing any score)
+    [ ] No feature is computed from data at or after the event peak.
+    [ ] 7-day history window ends before the forecast window starts.
+    [ ] Terrain is static -> cannot leak, but verify the cell id join.
+    [ ] Negatives are season-matched, not random days across the year.
+    [ ] Train/test split is by DATE or by CATCHMENT, not by random row, if you
+        want to claim transferability to an unseen catchment.

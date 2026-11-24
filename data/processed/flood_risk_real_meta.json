@@ -1,0 +1,177 @@
+{
+ "generated_utc": "2026-11-15T12:10:33+00:00",
+ "event": {
+  "gfd_id": 3164,
+  "dfo_annual_id": 156,
+  "name": "Himachal Pradesh monsoon floods, August 2007",
+  "began": "2007-08-12",
+  "ended": "2007-08-17"
+ },
+ "grid": {
+  "cell_degrees": 0.1,
+  "cells_in_hp": 528
+ },
+ "rows": 8448,
+ "downloads": [
+  {
+   "key": "boundary",
+   "role": "state boundary",
+   "url": "https://raw.githubusercontent.com/geohacker/india/master/state/india_telengana.geojson",
+   "path": "data/raw/real/boundary/india_states.geojson",
+   "bytes": 23017977,
+   "sha256": "48769e32911313a4e741ebcdfb1359bd73ba7be3123cfad1bd10b3edf6e3d4cb",
+   "verified": "file exists, non-empty, hashed"
+  },
+  {
+   "key": "gfd_event",
+   "role": "flood extent labels",
+   "url": "https://storage.googleapis.com/gfd_v1_4/DFO_3164_From_20070812_to_20070817.zip",
+   "path": "data/raw/real/gfd/DFO_3164_From_20070812_to_20070817.zip",
+   "bytes": 26140903,
+   "sha256": "175d72f4bf7511e76d1ec06dd7ee6d59791a2d263467a38a4dea63b1cc2460cc",
+   "verified": "file exists, non-empty, hashed",
+   "gfd_event_id": 3164
+  },
+  {
+   "key": "hydrosheds",
+   "role": "river network",
+   "url": "https://data.hydrosheds.org/file/HydroRIVERS/HydroRIVERS_v10_as_shp.zip",
+   "path": "data/raw/real/hydrosheds/HydroRIVERS_v10_as_shp.zip",
+   "bytes": 90510995,
+   "sha256": "29780b0a75f90024f22e7e2029e5e3045f7325cda0528db65c5cc4c864b98525",
+   "verified": "file exists, non-empty, hashed"
+  }
+ ],
+ "failures": [
+  {
+   "key": "gpm_imerg",
+   "product": "NASA GPM IMERG V07 (GES DISC)",
+   "url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L3/GPM_3IMERGDF.07/2007/08/",
+   "observed": "HTTP 200 but body is the 'NASA IT Security Warning Banner' HTML page",
+   "reason": "GES DISC requires Earthdata Login; no credentials are configured on this machine",
+   "consequence": "rainfall_intensity/cumulative_rainfall use ERA5-Land precipitation instead; IMERG-derived sub-daily intensity is absent"
+  },
+  {
+   "key": "esa_cci_sm",
+   "product": "ESA CCI Soil Moisture (CDS)",
+   "url": "https://cds.climate.copernicus.eu/api/v2",
+   "observed": "HTTP 404 without an API key",
+   "reason": "CDS API requires a registered account and personal API key",
+   "consequence": "soil_moisture comes from ERA5-Land (model) not CCI SM (satellite retrieval)"
+  },
+  {
+   "key": "era5_land_cds",
+   "product": "ERA5-Land via the Copernicus CDS API",
+   "url": "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-land",
+   "observed": "not attempted: no CDS API key",
+   "reason": "same credential requirement as CCI SM",
+   "consequence": "ERA5-Land variables were obtained from the Open-Meteo archive API instead, which serves the same ERA5-Land fields without a key"
+  }
+ ],
+ "summary": {
+  "rows": 8448,
+  "cells": 528,
+  "flood_rows": 834,
+  "flood_cells": 139,
+  "flood_rows_plausible": 120,
+  "flood_cells_plausible": 20,
+  "label_confidence_counts": {
+   "outside_window": 5280,
+   "no_flood_detected": 2334,
+   "implausible_high_elevation_water": 714,
+   "plausible_flood": 120
+  },
+  "elevation_band_diagnostics": [
+   {
+    "band_m": "(0, 1000]",
+    "rows": 588,
+    "flood_rows": 114,
+    "rain_mean_mm": 19.22
+   },
+   {
+    "band_m": "(1000, 2000]",
+    "rows": 540,
+    "flood_rows": 6,
+    "rain_mean_mm": 26.39
+   },
+   {
+    "band_m": "(2000, 3000]",
+    "rows": 414,
+    "flood_rows": 0,
+    "rain_mean_mm": 26.93
+   },
+   {
+    "band_m": "(3000, 3500]",
+    "rows": 174,
+    "flood_rows": 0,
+    "rain_mean_mm": 13.75
+   },
+   {
+    "band_m": "(3500, 4000]",
+    "rows": 246,
+    "flood_rows": 54,
+    "rain_mean_mm": 10.29
+   },
+   {
+    "band_m": "(4000, 5000]",
+    "rows": 780,
+    "flood_rows": 354,
+    "rain_mean_mm": 6.54
+   },
+   {
+    "band_m": "(5000, 6000]",
+    "rows": 426,
+    "flood_rows": 306,
+    "rain_mean_mm": 4.21
+   }
+  ],
+  "nonflood_rows": 7614,
+  "label_status_counts": {
+   "outside_event_window_no_catalogued_flood": 5280,
+   "no_flood_detected_in_event_window": 2334,
+   "flood_detected_in_gfd_extent": 834
+  },
+  "date_min": "2007-08-07",
+  "date_max": "2007-08-22",
+  "lat_range": [
+   30.45,
+   33.15
+  ],
+  "lon_range": [
+   75.65,
+   78.95
+  ],
+  "elevation_range_m": [
+   286.83,
+   5747.83
+  ],
+  "slope_range_deg": [
+   0.419,
+   27.49
+  ],
+  "river_distance_range_km": [
+   0.0,
+   3.961
+  ],
+  "missing_frac": {
+   "rainfall_intensity": 0.0,
+   "cumulative_rainfall": 0.0,
+   "soil_moisture": 0.0,
+   "slope": 0.0,
+   "elevation": 0.0,
+   "river_distance": 0.0,
+   "drainage_density": 0.0,
+   "temperature": 0.0,
+   "humidity": 0.0,
+   "flood_occurrence": 0.0
+  },
+  "rainfall_max_24h_mm": 179.7,
+  "rainfall_intensity_max": 20.0,
+  "soil_moisture_range": [
+   0.015,
+   0.693
+  ],
+  "cells_with_flood_pixels": 139,
+  "dem_tiles": 73
+ }
+}

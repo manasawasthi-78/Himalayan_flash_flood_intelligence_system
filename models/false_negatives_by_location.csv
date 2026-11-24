@@ -1,0 +1,15 @@
+location_name,missed_floods,caught_floods,recall
+Manali,7,45,0.865
+Joshimath,6,45,0.882
+Shimla,6,30,0.833
+Rudraprayag,5,45,0.9
+Cherrapunji,4,72,0.947
+Aizawl,4,41,0.911
+Pithoragarh,4,22,0.846
+Nainital,4,25,0.862
+Munnar,4,49,0.925
+Dharamshala,3,34,0.919
+Idukki,3,40,0.93
+Darjeeling,2,50,0.962
+Wayanad,2,55,0.965
+Kalpa,1,31,0.969

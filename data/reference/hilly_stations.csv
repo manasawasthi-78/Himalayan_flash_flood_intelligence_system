@@ -1,0 +1,15 @@
+location_name,state,latitude,longitude,elevation_m,slope_deg,river_proximity_m,drainage_density_km_per_km2
+Joshimath,Uttarakhand,30.555,79.564,1875,27.0,420,3.4
+Rudraprayag,Uttarakhand,30.284,78.981,895,22.0,250,3.1
+Nainital,Uttarakhand,29.38,79.45,2084,25.0,900,2.7
+Pithoragarh,Uttarakhand,29.583,80.218,1650,24.0,1200,2.9
+Manali,Himachal Pradesh,32.24,77.18,2050,29.0,350,3.2
+Shimla,Himachal Pradesh,31.104,77.173,2276,26.0,1500,2.5
+Dharamshala,Himachal Pradesh,32.219,76.323,1457,21.0,700,2.8
+Kalpa,Himachal Pradesh,31.53,78.43,2960,33.0,600,3.0
+Munnar,Kerala,10.089,77.059,1530,23.0,550,3.5
+Idukki,Kerala,9.85,76.97,800,19.0,300,3.6
+Wayanad,Kerala,11.685,76.132,800,18.0,450,3.3
+Cherrapunji,Meghalaya,25.27,91.73,1484,30.0,800,3.8
+Aizawl,Mizoram,23.73,92.72,1132,28.0,1000,3.4
+Darjeeling,West Bengal,27.041,88.263,2042,27.0,1100,2.9

@@ -1,0 +1,371 @@
+{
+ "generated_utc": "2026-11-15T20:07:47+00:00",
+ "thresholds": {
+  "water_db": -17.0,
+  "change_db": 3.0,
+  "slope_max_deg": 10.0,
+  "elev_max_m": 3500.0,
+  "cell_deg": 0.1,
+  "flood_fraction_min": 0.02
+ },
+ "events": [
+  {
+   "event_id": "HP_2023_07_SAR",
+   "event_granules": [
+    {
+     "id": "S1A_IW_GRDH_1SDV_20230712T005208_20230712T005233_049383_05F03C_rtc",
+     "datetime": "2023-07-12T00:52:20.928615Z",
+     "relative_orbit": "136",
+     "crs": "EPSG:32643"
+    },
+    {
+     "id": "S1A_IW_GRDH_1SDV_20230712T005143_20230712T005208_049383_05F03C_rtc",
+     "datetime": "2023-07-12T00:51:55.929143Z",
+     "relative_orbit": "136",
+     "crs": "EPSG:32643"
+    },
+    {
+     "id": "S1A_IW_GRDH_1SDV_20230712T005118_20230712T005143_049383_05F03C_rtc",
+     "datetime": "2023-07-12T00:51:30.928927Z",
+     "relative_orbit": "136",
+     "crs": "EPSG:32643"
+    },
+    {
+     "id": "S1A_IW_GRDH_1SDV_20230711T124854_20230711T124919_049376_05F006_rtc",
+     "datetime": "2023-07-11T12:49:07.497019Z",
+     "relative_orbit": "129",
+     "crs": "EPSG:32643"
+    },
+    {
+     "id": "S1A_IW_GRDH_1SDV_20230711T124829_20230711T124854_049376_05F006_rtc",
+     "datetime": "2023-07-11T12:48:42.496912Z",
+     "relative_orbit": "129",
+     "crs": "EPSG:32644"
+    },
+    {
+     "id": "S1A_IW_GRDH_1SDV_20230711T124804_20230711T124829_049376_05F006_rtc",
+     "datetime": "2023-07-11T12:48:17.496793Z",
+     "relative_orbit": "129",
+     "crs": "EPSG:32644"
+    },
+    {
+     "id": "S1A_IW_GRDH_1SDV_20230711T124739_20230711T124804_049376_05F006_rtc",
+     "datetime": "2023-07-11T12:47:52.496683Z",
+     "relative_orbit": "129",
+     "crs": "EPSG:32644"
+    },
+    {
+     "id": "S1A_IW_GRDH_1SDV_20230709T130454_20230709T130519_049347_05EF22_rtc",
+     "datetime": "2023-07-09T13:05:07.025589Z",
+     "relative_orbit": "100",
+     "crs": "EPSG:32643"
+    },
+    {
+     "id": "S1A_IW_GRDH_1SDV_20230709T130429_20230709T130454_049347_05EF22_rtc",
+     "datetime": "2023-07-09T13:04:42.025451Z",
+     "relative_orbit": "100",
+     "crs": "EPSG:32643"
+    },
+    {
+     "id": "S1A_IW_GRDH_1SDV_20230709T130404_20230709T130429_049347_05EF22_rtc",
+     "datetime": "2023-07-09T13:04:17.025314Z",
+     "relative_orbit": "100",
+     "crs": "EPSG:32643"
+    }
+   ],
+   "reference_granules": [
+    {
+     "id": "S1A_IW_GRDH_1SDV_20230630T005117_20230630T005142_049208_05EACB_rtc",
+     "datetime": "2023-06-30T00:51:29.665110Z",
+     "relative_orbit": "136",
+     "crs": "EPSG:32643"
+    },
+    {
+     "id": "S1A_IW_GRDH_1SDV_20230630T005142_20230630T005207_049208_05EACB_rtc",
+     "datetime": "2023-06-30T00:51:54.665304Z",
+     "relative_orbit": "136",
+     "crs": "EPSG:32643"
+    },
+    {
+     "id": "S1A_IW_GRDH_1SDV_20230630T005207_20230630T005232_049208_05EACB_rtc",
+     "datetime": "2023-06-30T00:52:19.664752Z",
+     "relative_orbit": "136",
+     "crs": "EPSG:32643"
+    },
+    {
+     "id": "S1A_IW_GRDH_1SDV_20230629T124738_20230629T124803_049201_05EA97_rtc",
+     "datetime": "2023-06-29T12:47:51.121644Z",
+     "relative_orbit": "129",
+     "crs": "EPSG:32644"
+    },
+    {
+     "id": "S1A_IW_GRDH_1SDV_20230629T124803_20230629T124828_049201_05EA97_rtc",
+     "datetime": "2023-06-29T12:48:16.121747Z",
+     "relative_orbit": "129",
+     "crs": "EPSG:32644"
+    },
+    {
+     "id": "S1A_IW_GRDH_1SDV_20230629T124828_20230629T124853_049201_05EA97_rtc",
+     "datetime": "2023-06-29T12:48:41.121848Z",
+     "relative_orbit": "129",
+     "crs": "EPSG:32644"
+    },
+    {
+     "id": "S1A_IW_GRDH_1SDV_20230629T124853_20230629T124918_049201_05EA97_rtc",
+     "datetime": "2023-06-29T12:49:06.121962Z",
+     "relative_orbit": "129",
+     "crs": "EPSG:32643"
+    },
+    {
+     "id": "S1A_IW_GRDH_1SDV_20230627T130403_20230627T130428_049172_05E9BE_rtc",
+     "datetime": "2023-06-27T13:04:15.582081Z",
+     "relative_orbit": "100",
+     "crs": "EPSG:32643"
+    },
+    {
+     "id": "S1A_IW_GRDH_1SDV_20230627T130428_20230627T130453_049172_05E9BE_rtc",
+     "datetime": "2023-06-27T13:04:40.581485Z",
+     "relative_orbit": "100",
+     "crs": "EPSG:32643"
+    },
+    {
+     "id": "S1A_IW_GRDH_1SDV_20230627T130453_20230627T130518_049172_05E9BE_rtc",
+     "datetime": "2023-06-27T13:05:05.581637Z",
+     "relative_orbit": "100",
+     "crs": "EPSG:32643"
+    }
+   ],
+   "event_window": [
+    "2023-07-08",
+    "2023-07-13"
+   ],
+   "reference_window": [
+    "2023-06-05",
+    "2023-07-07"
+   ],
+   "grid_coverage_event_pct": 94.41823361823361,
+   "grid_coverage_reference_pct": 94.42729344729345,
+   "valid_mask_pct": 35.0319943019943,
+   "new_water_pixels": 18016,
+   "confidence_counts": {
+    "Rejected": 498,
+    "Uncertain": 22,
+    "Probable": 7,
+    "Confirmed": 1
+   },
+   "positive_cells": 8,
+   "negative_cells": 125,
+   "unlabelled_cells": 395,
+   "accepted_verdict": "Probable",
+   "confirmation_basis": "SAR extent plus IMD/HPSDMA/PDS records; no second independent extent product exists for this event"
+  },
+  {
+   "event_id": "HP_2023_08_SAR",
+   "event_granules": [
+    {
+     "id": "S1A_IW_GRDH_1SDV_20230817T005210_20230817T005235_049908_0600D4_rtc",
+     "datetime": "2023-08-17T00:52:22.860520Z",
+     "relative_orbit": "136",
+     "crs": "EPSG:32643"
+    },
+    {
+     "id": "S1A_IW_GRDH_1SDV_20230817T005145_20230817T005210_049908_0600D4_rtc",
+     "datetime": "2023-08-17T00:51:57.861034Z",
+     "relative_orbit": "136",
+     "crs": "EPSG:32643"
+    },
+    {
+     "id": "S1A_IW_GRDH_1SDV_20230817T005120_20230817T005145_049908_0600D4_rtc",
+     "datetime": "2023-08-17T00:51:32.861550Z",
+     "relative_orbit": "136",
+     "crs": "EPSG:32643"
+    },
+    {
+     "id": "S1A_IW_GRDH_1SDV_20230816T124856_20230816T124921_049901_06009F_rtc",
+     "datetime": "2023-08-16T12:49:09.380664Z",
+     "relative_orbit": "129",
+     "crs": "EPSG:32643"
+    },
+    {
+     "id": "S1A_IW_GRDH_1SDV_20230816T124831_20230816T124856_049901_06009F_rtc",
+     "datetime": "2023-08-16T12:48:44.380481Z",
+     "relative_orbit": "129",
+     "crs": "EPSG:32644"
+    },
+    {
+     "id": "S1A_IW_GRDH_1SDV_20230816T124806_20230816T124831_049901_06009F_rtc",
+     "datetime": "2023-08-16T12:48:19.380294Z",
+     "relative_orbit": "129",
+     "crs": "EPSG:32644"
+    },
+    {
+     "id": "S1A_IW_GRDH_1SDV_20230816T124741_20230816T124806_049901_06009F_rtc",
+     "datetime": "2023-08-16T12:47:54.380109Z",
+     "relative_orbit": "129",
+     "crs": "EPSG:32644"
+    },
+    {
+     "id": "S1A_IW_GRDH_1SDV_20230814T130456_20230814T130521_049872_05FF9B_rtc",
+     "datetime": "2023-08-14T13:05:08.782778Z",
+     "relative_orbit": "100",
+     "crs": "EPSG:32643"
+    },
+    {
+     "id": "S1A_IW_GRDH_1SDV_20230814T130431_20230814T130456_049872_05FF9B_rtc",
+     "datetime": "2023-08-14T13:04:43.782586Z",
+     "relative_orbit": "100",
+     "crs": "EPSG:32643"
+    },
+    {
+     "id": "S1A_IW_GRDH_1SDV_20230814T130406_20230814T130431_049872_05FF9B_rtc",
+     "datetime": "2023-08-14T13:04:18.783143Z",
+     "relative_orbit": "100",
+     "crs": "EPSG:32643"
+    },
+    {
+     "id": "S1A_IW_GRDH_1SDV_20230812T004403_20230812T004428_049835_05FE52_rtc",
+     "datetime": "2023-08-12T00:44:15.969235Z",
+     "relative_orbit": "63",
+     "crs": "EPSG:32644"
+    },
+    {
+     "id": "S1A_IW_GRDH_1SDV_20230812T004338_20230812T004403_049835_05FE52_rtc",
+     "datetime": "2023-08-12T00:43:50.969262Z",
+     "relative_orbit": "63",
+     "crs": "EPSG:32644"
+    },
+    {
+     "id": "S1A_IW_GRDH_1SDV_20230812T004313_20230812T004338_049835_05FE52_rtc",
+     "datetime": "2023-08-12T00:43:25.969289Z",
+     "relative_orbit": "63",
+     "crs": "EPSG:32644"
+    },
+    {
+     "id": "S1A_IW_GRDH_1SDV_20230811T124022_20230811T124047_049828_05FE11_rtc",
+     "datetime": "2023-08-11T12:40:34.841903Z",
+     "relative_orbit": "56",
+     "crs": "EPSG:32644"
+    }
+   ],
+   "reference_granules": [
+    {
+     "id": "S1A_IW_GRDH_1SDV_20230805T005120_20230805T005145_049733_05FAF9_rtc",
+     "datetime": "2023-08-05T00:51:32.672544Z",
+     "relative_orbit": "136",
+     "crs": "EPSG:32643"
+    },
+    {
+     "id": "S1A_IW_GRDH_1SDV_20230805T005145_20230805T005210_049733_05FAF9_rtc",
+     "datetime": "2023-08-05T00:51:57.672768Z",
+     "relative_orbit": "136",
+     "crs": "EPSG:32643"
+    },
+    {
+     "id": "S1A_IW_GRDH_1SDV_20230805T005210_20230805T005235_049733_05FAF9_rtc",
+     "datetime": "2023-08-05T00:52:22.672219Z",
+     "relative_orbit": "136",
+     "crs": "EPSG:32643"
+    },
+    {
+     "id": "S1A_IW_GRDH_1SDV_20230804T124741_20230804T124806_049726_05FAC0_rtc",
+     "datetime": "2023-08-04T12:47:54.284214Z",
+     "relative_orbit": "129",
+     "crs": "EPSG:32644"
+    },
+    {
+     "id": "S1A_IW_GRDH_1SDV_20230804T124806_20230804T124831_049726_05FAC0_rtc",
+     "datetime": "2023-08-04T12:48:19.284373Z",
+     "relative_orbit": "129",
+     "crs": "EPSG:32644"
+    },
+    {
+     "id": "S1A_IW_GRDH_1SDV_20230804T124831_20230804T124856_049726_05FAC0_rtc",
+     "datetime": "2023-08-04T12:48:44.284521Z",
+     "relative_orbit": "129",
+     "crs": "EPSG:32644"
+    },
+    {
+     "id": "S1A_IW_GRDH_1SDV_20230804T124856_20230804T124921_049726_05FAC0_rtc",
+     "datetime": "2023-08-04T12:49:09.284682Z",
+     "relative_orbit": "129",
+     "crs": "EPSG:32643"
+    },
+    {
+     "id": "S1A_IW_GRDH_1SDV_20230802T130405_20230802T130430_049697_05F9E1_rtc",
+     "datetime": "2023-08-02T13:04:17.941868Z",
+     "relative_orbit": "100",
+     "crs": "EPSG:32643"
+    },
+    {
+     "id": "S1A_IW_GRDH_1SDV_20230802T130430_20230802T130455_049697_05F9E1_rtc",
+     "datetime": "2023-08-02T13:04:42.941286Z",
+     "relative_orbit": "100",
+     "crs": "EPSG:32643"
+    },
+    {
+     "id": "S1A_IW_GRDH_1SDV_20230802T130455_20230802T130520_049697_05F9E1_rtc",
+     "datetime": "2023-08-02T13:05:07.941451Z",
+     "relative_orbit": "100",
+     "crs": "EPSG:32643"
+    },
+    {
+     "id": "S1A_IW_GRDH_1SDV_20230731T004313_20230731T004338_049660_05F8B9_rtc",
+     "datetime": "2023-07-31T00:43:25.740078Z",
+     "relative_orbit": "63",
+     "crs": "EPSG:32644"
+    },
+    {
+     "id": "S1A_IW_GRDH_1SDV_20230731T004338_20230731T004403_049660_05F8B9_rtc",
+     "datetime": "2023-07-31T00:43:50.739839Z",
+     "relative_orbit": "63",
+     "crs": "EPSG:32644"
+    },
+    {
+     "id": "S1A_IW_GRDH_1SDV_20230731T004403_20230731T004428_049660_05F8B9_rtc",
+     "datetime": "2023-07-31T00:44:15.740346Z",
+     "relative_orbit": "63",
+     "crs": "EPSG:32644"
+    },
+    {
+     "id": "S1A_IW_GRDH_1SDV_20230730T123957_20230730T124022_049653_05F87E_rtc",
+     "datetime": "2023-07-30T12:40:09.734060Z",
+     "relative_orbit": "56",
+     "crs": "EPSG:32644"
+    },
+    {
+     "id": "S1A_IW_GRDH_1SDV_20230730T124022_20230730T124047_049653_05F87E_rtc",
+     "datetime": "2023-07-30T12:40:34.734502Z",
+     "relative_orbit": "56",
+     "crs": "EPSG:32644"
+    }
+   ],
+   "event_window": [
+    "2023-08-11",
+    "2023-08-17"
+   ],
+   "reference_window": [
+    "2023-07-10",
+    "2023-08-10"
+   ],
+   "grid_coverage_event_pct": 94.42592592592592,
+   "grid_coverage_reference_pct": 94.4696866096866,
+   "valid_mask_pct": 35.05720797720798,
+   "new_water_pixels": 3132,
+   "confidence_counts": {
+    "Rejected": 493,
+    "Uncertain": 25,
+    "Probable": 10
+   },
+   "positive_cells": 10,
+   "negative_cells": 120,
+   "unlabelled_cells": 398,
+   "accepted_verdict": "Probable",
+   "confirmation_basis": "SAR extent plus IMD/HPSDMA/PDS records; no second independent extent product exists for this event"
+  }
+ ],
+ "rows": 15840,
+ "downloads": [],
+ "label_rule": "1 = Confirmed/Probable SAR new water in a cell at or below 3500 m mean elevation; 0 = observed cell with no such detection; -1 = unobserved or unresolved (never a negative)",
+ "finalized_utc": "2026-11-23T19:32:50+00:00",
+ "dataset_sha256": "aacc21d9d30e6341ab66fe990f23699cc3c64b463d472e9cac2f48a223520bfe"
+}

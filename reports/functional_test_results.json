@@ -1,0 +1,399 @@
+{
+  "generated_at": "2026-11-24T11:29:54",
+  "counts": {
+    "PASS": 63,
+    "WARN": 2
+  },
+  "checks": [
+    {
+      "area": "1. prediction inputs",
+      "check": "all 14 modelled inputs are wired into the dashboard",
+      "status": "PASS",
+      "detail": "14/14 modelled inputs present in the app record"
+    },
+    {
+      "area": "1. prediction inputs",
+      "check": "fitted pipeline consumes exactly the 21 modelled columns",
+      "status": "PASS",
+      "detail": "21 columns in the fitted preprocessor (13 raw + 7 engineered + 1 categorical)"
+    },
+    {
+      "area": "1. prediction inputs",
+      "check": "every numeric input is accepted and finite at both bounds",
+      "status": "PASS",
+      "detail": "rainfall_intensity_mm_hr \u0394=0.543; cumulative_rainfall_mm \u0394=0.542; soil_moisture_pct \u0394=0.013; slope_deg \u0394=0.148; elevation_m \u0394=0.529; river_proximity_m \u0394=0.541; drainage_density_km_per_km2 \u0394=0.436; temperature_c \u0394=0.013; humidity_pct \u0394=0.111; prev_rainfall_history_mm \u0394=0.542; latitude \u0394=0.121; longitude \u0394=0.000; prediction_window_hr \u0394=0.000"
+    },
+    {
+      "area": "1. prediction inputs",
+      "check": "no numeric input is inert (all can move the score)",
+      "status": "WARN",
+      "detail": "min \u0394=0.0000, max \u0394=0.5426; inert: ['longitude']"
+    },
+    {
+      "area": "1. prediction inputs",
+      "check": "all six land-cover classes score",
+      "status": "PASS",
+      "detail": "Forest=0.001, Shrubland=0.002, Grassland=0.003, Agriculture=0.004, Barren=0.004, Urban=0.007"
+    },
+    {
+      "area": "1. prediction inputs",
+      "check": "land cover shifts risk in the physically expected direction",
+      "status": "PASS",
+      "detail": "Urban 0.007 > Forest 0.001 (higher runoff coefficient must mean higher risk)"
+    },
+    {
+      "area": "2. boundary values",
+      "check": "min / max / midpoint of every numeric feature returns a valid probability",
+      "status": "PASS",
+      "detail": "39 queries across min/max/midpoint; all probabilities finite and inside [0,1]"
+    },
+    {
+      "area": "2. boundary values",
+      "check": "benign scenario predicts NO flood",
+      "status": "PASS",
+      "detail": "P=0.0153 vs threshold 0.27 \u2192 class 0"
+    },
+    {
+      "area": "2. boundary values",
+      "check": "extreme scenario predicts FLOOD",
+      "status": "PASS",
+      "detail": "P=0.5448 vs threshold 0.27 \u2192 class 1"
+    },
+    {
+      "area": "2. boundary values",
+      "check": "the two scenarios are well separated (discrimination, not calibration)",
+      "status": "PASS",
+      "detail": "benign 0.015 vs extreme 0.545 \u2192 gap 0.529 (median-baseline scenario scores 0.001; it is a dry median day \u2014 rain 2.65 mm/hr, 9.3 mm cumulative \u2014 so a low score there is correct)"
+    },
+    {
+      "area": "2. boundary values",
+      "check": "rainfall-response profile is finite and recorded",
+      "status": "PASS",
+      "detail": "Spearman rho = -0.115 over 41 levels; 30 level(s) where the score falls; peak P=0.996 at 22 mm/hr, P=0.545 at 80 mm/hr"
+    },
+    {
+      "area": "2. boundary values",
+      "check": "score saturates (and can decline) at extreme rainfall \u2014 documented, not fixed",
+      "status": "WARN",
+      "detail": "P falls from 0.996 at 22 mm/hr to 0.545 at 80 mm/hr. Profile: 0 mm/hr \u2192 0.002, 8 mm/hr \u2192 0.010, 20 mm/hr \u2192 0.993, 44 mm/hr \u2192 0.648, 74 mm/hr \u2192 0.547. Cause: the saved SVM (RBF) saturates and then loses confidence beyond the dense part of the training distribution. This is model behaviour, so per the brief the ML logic was NOT modified; it is recorded here and in the report limitations because a control room would misread '75 mm/hr is safer than 20'."
+    },
+    {
+      "area": "3. missing / invalid inputs",
+      "check": "NaN in any single field still produces a valid probability",
+      "status": "PASS",
+      "detail": "13 single-field NaN probes, all finite"
+    },
+    {
+      "area": "3. missing / invalid inputs",
+      "check": "None values are treated as missing, not as strings",
+      "status": "PASS",
+      "detail": "P=0.001 when five fields are None"
+    },
+    {
+      "area": "3. missing / invalid inputs",
+      "check": "non-numeric text in a numeric field does not crash the API",
+      "status": "PASS",
+      "detail": "P=0.001 for rainfall_intensity='abc' (coerced to NaN \u2192 imputed; documented behaviour)"
+    },
+    {
+      "area": "3. missing / invalid inputs",
+      "check": "impossible values are clipped to the physical domain",
+      "status": "PASS",
+      "detail": "slope-free check: soil 150%\u2261100% (0.529), river \u221250m\u22610m (0.003) \u2014 out-of-range inputs are clipped, not silently extrapolated"
+    },
+    {
+      "area": "3. missing / invalid inputs",
+      "check": "land-cover spelling aliases normalise correctly",
+      "status": "PASS",
+      "detail": "URBAN \u2261 Urban, built-up \u2261 Urban, agri \u2261 Agriculture all identical"
+    },
+    {
+      "area": "3. missing / invalid inputs",
+      "check": "unknown land-cover label falls back safely",
+      "status": "PASS",
+      "detail": "'rainforest' \u2192 P=0.001 (falls back to Forest, never raises)"
+    },
+    {
+      "area": "3. missing / invalid inputs",
+      "check": "a missing field does not crash the API",
+      "status": "PASS",
+      "detail": "P=0.001 with slope_deg absent entirely"
+    },
+    {
+      "area": "3. missing / invalid inputs",
+      "check": "predict_one returns the documented contract",
+      "status": "PASS",
+      "detail": "predict_one returns ['flood_probability', 'model', 'prediction', 'prediction_label', 'risk_level', 'risk_message', 'threshold_used'] with prediction=0, level=Low"
+    },
+    {
+      "area": "3. missing / invalid inputs",
+      "check": "missing model file raises a helpful error",
+      "status": "PASS",
+      "detail": "FileNotFoundError with actionable message: No trained model at C:\\Users\\manas\\OneDrive\\Documents\\New project\\models\\does_not_exist.jo\u2026"
+    },
+    {
+      "area": "3. missing / invalid inputs",
+      "check": "None in a categorical field is handled",
+      "status": "PASS",
+      "detail": "None land cover handled without raising"
+    },
+    {
+      "area": "4. independent prediction path",
+      "check": "manual feature re-derivation reproduces the served probability",
+      "status": "PASS",
+      "detail": "6 scenarios, manual formulas vs served API: max |\u0394| = 4.73e-05 (cloudburst; raw 0.547547 vs served 0.547500, served value is rounded to 4 dp)"
+    },
+    {
+      "area": "4. independent prediction path",
+      "check": "served probability equals the saved pipeline's predict_proba",
+      "status": "PASS",
+      "detail": "pipeline.predict_proba vs served API: max |\u0394| = 4.73e-05"
+    },
+    {
+      "area": "4. independent prediction path",
+      "check": "scoring is deterministic",
+      "status": "PASS",
+      "detail": "two identical calls \u2192 identical value 0.0013"
+    },
+    {
+      "area": "4. independent prediction path",
+      "check": "decision_function sign agrees with the served class",
+      "status": "PASS",
+      "detail": "decision_function on 6 scenarios ranges -2.25\u20260.59; sign matches class at threshold 0.27"
+    },
+    {
+      "area": "5. classification threshold",
+      "check": "stored threshold equals the tuned F\u2082 threshold in metrics.json",
+      "status": "PASS",
+      "detail": "bundle 0.27 == metrics.json 0.27 (max-F\u2082 on out-of-fold predictions)"
+    },
+    {
+      "area": "5. classification threshold",
+      "check": "threshold is 0.27 as documented",
+      "status": "PASS",
+      "detail": "threshold = 0.2700 \u2192 displayed as 27%"
+    },
+    {
+      "area": "5. classification threshold",
+      "check": "threshold is a probability strictly inside (0, 1)",
+      "status": "PASS",
+      "detail": "0 < 0.27 < 1"
+    },
+    {
+      "area": "5. classification threshold",
+      "check": "class 1 \u21d4 probability \u2265 threshold on 250 random scenarios",
+      "status": "PASS",
+      "detail": "237 positives, 237 above threshold \u2014 rules agree"
+    },
+    {
+      "area": "5. classification threshold",
+      "check": "behaviour flips exactly at the threshold",
+      "status": "PASS",
+      "detail": "intensity 12.0068 mm/hr \u2192 P=0.2699 (class 0); 12.0068 mm/hr \u2192 P=0.2700 (class 1); crossing at 0.27"
+    },
+    {
+      "area": "5. classification threshold",
+      "check": "tuned threshold raises recall versus the naive 0.5 cut",
+      "status": "PASS",
+      "detail": "recall 0.9139 at 0.27 vs 0.8670 at 0.50 (+4.7 points)"
+    },
+    {
+      "area": "6. dashboard metrics vs saved results",
+      "check": "7 algorithms present in both test results and comparison table",
+      "status": "PASS",
+      "detail": "test=['Decision Tree', 'Gradient Boosting', 'K-Nearest Neighbors', 'Logistic Regression', 'Random Forest', 'SVM (RBF)', 'XGBoost']; comparison rows=7"
+    },
+    {
+      "area": "6. dashboard metrics vs saved results",
+      "check": "metrics are arithmetically consistent with the confusion matrix",
+      "status": "PASS",
+      "detail": "every displayed metric recomputed from the confusion counts (tp=584, fp=78, fn=55, tn=2643); max |\u0394| = 0.0e+00"
+    },
+    {
+      "area": "6. dashboard metrics vs saved results",
+      "check": "dataset row counts reconcile (16,800 total)",
+      "status": "PASS",
+      "detail": "rows_total 16,800 = train 13,440 + test 3,360; confusion sums to 3,360"
+    },
+    {
+      "area": "6. dashboard metrics vs saved results",
+      "check": "algorithm ranking matches the documented weighted score",
+      "status": "PASS",
+      "detail": "composite score reproduces the documented weights (max |\u0394| 5.5e-05); rank 1 = SVM (RBF) = best_model"
+    },
+    {
+      "area": "6. dashboard metrics vs saved results",
+      "check": "dashboard binds metrics from metrics.json (no hardcoded numbers)",
+      "status": "PASS",
+      "detail": "4 of 6 headline metrics read from test_best, comparison and lead_time read from metrics.json; no metric literals hardcoded in the app"
+    },
+    {
+      "area": "6. dashboard metrics vs saved results",
+      "check": "expected on-screen values derived for cross-checking",
+      "status": "PASS",
+      "detail": "strings the UI must show: recall=0.914, precision=0.882, roc_auc=0.964, pr_auc=0.942, fn=55 FN, fp=78 false alarms, threshold=0.27"
+    },
+    {
+      "area": "6. dashboard metrics vs saved results",
+      "check": "lead-time table complete and in range",
+      "status": "PASS",
+      "detail": "5 lead-time rows for windows [1, 3, 6, 12, 24]; recall 0.864\u20130.972"
+    },
+    {
+      "area": "6. dashboard metrics vs saved results",
+      "check": "every model has a recorded threshold",
+      "status": "PASS",
+      "detail": "thresholds recorded for 7/7 models"
+    },
+    {
+      "area": "7. charts and importance artefacts",
+      "check": "every chart the dashboard embeds exists and is a real image",
+      "status": "PASS",
+      "detail": "7 figures referenced by the dashboard, all valid PNGs (10_confusion_matrix.png 440\u00d7380; 11_roc_curves.png 640\u00d7540; 12_pr_curves.png 640\u00d7540\u2026)"
+    },
+    {
+      "area": "7. charts and importance artefacts",
+      "check": "feature importance lists only modelled features, rainfall intensity on top",
+      "status": "PASS",
+      "detail": "global ranking: 14 features, top = rainfall_intensity_mm_hr; permutation: 14 features, top = rainfall_intensity_mm_hr; no id/date columns in either"
+    },
+    {
+      "area": "7. charts and importance artefacts",
+      "check": "SHAP importance present and non-degenerate",
+      "status": "PASS",
+      "detail": "15 SHAP features, method PermutationExplainer (model-agnostic), top rainfall_intensity_mm_hr"
+    },
+    {
+      "area": "7. charts and importance artefacts",
+      "check": "importance CSV and metrics.json agree",
+      "status": "PASS",
+      "detail": "CSV vs metrics.json agree (max |\u0394| 4.8e-06; the CSV stores the values rounded to 6 dp, so exact equality is not expected)"
+    },
+    {
+      "area": "8. tabs, widgets and layout",
+      "check": "tab 1 'Risk Prediction' renders",
+      "status": "PASS",
+      "detail": "Hero, 14 inputs (12 numeric + land cover + window/month), gauge, class badge, local-sensitivity chart, station rainfall chart and 4 stat cards all present"
+    },
+    {
+      "area": "8. tabs, widgets and layout",
+      "check": "tab 2 'Location Map' renders",
+      "status": "PASS",
+      "detail": "World map with 14 station markers, ranked station table, 'Stations alerted 14/14', highest-risk station and mean-probability cards"
+    },
+    {
+      "area": "8. tabs, widgets and layout",
+      "check": "tab 3 'Model Performance' renders",
+      "status": "PASS",
+      "detail": "'16,800 samples \u00b7 3,360 held-out test rows \u00b7 7 algorithms compared'; 5 KPI cards and the full comparison table; 4 inner tabs discovered"
+    },
+    {
+      "area": "8. tabs, widgets and layout",
+      "check": "tab 4 'Explainability' renders",
+      "status": "PASS",
+      "detail": "Global ranking (method 'permutation (AUC drop)'), permutation figure, SHAP figure (PermutationExplainer), per-feature relationship explorer"
+    },
+    {
+      "area": "8. tabs, widgets and layout",
+      "check": "tab 5 'About & Data' renders",
+      "status": "PASS",
+      "detail": "Simulation warning card, public-dataset table, reproduce commands, model card, 6 documented limitations, dataset preview expander"
+    },
+    {
+      "area": "8. tabs, widgets and layout",
+      "check": "numeric input widget updates the verdict",
+      "status": "PASS",
+      "detail": "Rainfall intensity 8 -> 45 mm/hr (typed + Enter): probability 93.7% -> 70.2%, gauge and class badge followed"
+    },
+    {
+      "area": "8. tabs, widgets and layout",
+      "check": "station selectbox applies that station's terrain",
+      "status": "PASS",
+      "detail": "Joshimath -> Manali: slope 24 -> 29 deg, elevation 1500 -> 2050 m, lat/lon 30/79 -> 32.24/77.18, history-chart title followed, score 70.2% -> 66.0%"
+    },
+    {
+      "area": "8. tabs, widgets and layout",
+      "check": "window selectbox changes lead time and score",
+      "status": "PASS",
+      "detail": "6 h -> 24 h: 'LEAD TIME' card 6 h -> 24 h, probability 66.0% -> 64.6%"
+    },
+    {
+      "area": "8. tabs, widgets and layout",
+      "check": "'Load terrain defaults' button restores station terrain",
+      "status": "PASS",
+      "detail": "slope typed as 5 -> button click -> slope restored to 29 (Manali default); elevation/lat/lon unchanged; no error"
+    },
+    {
+      "area": "8. tabs, widgets and layout",
+      "check": "map soil-moisture slider rescores all 14 stations",
+      "status": "PASS",
+      "detail": "Soil moisture 38 -> 2 % (Home key): scenario card '120 mm / 2%', mean probability 99.8% -> 54.5%, table and map recoloured"
+    },
+    {
+      "area": "8. tabs, widgets and layout",
+      "check": "map prediction-window select-slider works",
+      "status": "PASS",
+      "detail": "Window 6 h -> 24 h (End key): 'SCENARIO ... 24 h window' card updated"
+    },
+    {
+      "area": "8. tabs, widgets and layout",
+      "check": "explainability feature selectbox redraws the relationship curve",
+      "status": "PASS",
+      "detail": "cumulative_rainfall_mm -> soil_moisture_pct: chart re-rendered against the new feature, 'observed flood rate' axis intact"
+    },
+    {
+      "area": "8. tabs, widgets and layout",
+      "check": "inner tabs 'Confusion matrix' and 'Threshold choice'",
+      "status": "PASS",
+      "detail": "Confusion matrix: 'False negatives = 55 missed floods out of 639 real ones'. Threshold: 'stored threshold 0.27 maximises F2 ... out-of-fold'"
+    },
+    {
+      "area": "8. tabs, widgets and layout",
+      "check": "inner tabs 'ROC & PR curves' and 'Lead-time evaluation'",
+      "status": "PASS",
+      "detail": "ROC/PR: 2 images with captions 'ROC curves' and 'Precision-Recall curves'. Lead time: figure + per-window table"
+    },
+    {
+      "area": "8. tabs, widgets and layout",
+      "check": "on-screen metrics equal the saved evaluation results",
+      "status": "PASS",
+      "detail": "recall 0.914, precision 0.882, F1 0.898, ROC-AUC 0.964, PR-AUC 0.942, 55 FN, 78 false alarms, threshold 0.27 \u2014 all match models/metrics.json"
+    },
+    {
+      "area": "8. tabs, widgets and layout",
+      "check": "charts render on every tab",
+      "status": "PASS",
+      "detail": "Risk: gauge + sensitivity + rainfall chart (3 Plotly). Map: geo scatter + colourbar. Performance: 4 embedded PNGs. Explainability: 2 PNGs + ranking chart"
+    },
+    {
+      "area": "8. tabs, widgets and layout",
+      "check": "layout holds at 1440x900",
+      "status": "PASS",
+      "detail": "No horizontal overflow (scrollWidth == clientWidth), all panels inside the content column"
+    },
+    {
+      "area": "8. tabs, widgets and layout",
+      "check": "layout holds at 800x600",
+      "status": "PASS",
+      "detail": "No horizontal overflow on the About page and on the dense Risk Prediction page; 12 numeric inputs still rendered without clipping"
+    },
+    {
+      "area": "8. tabs, widgets and layout",
+      "check": "no error state on any tab",
+      "status": "PASS",
+      "detail": "Zero Streamlit exception blocks and zero browser console messages across the whole session"
+    },
+    {
+      "area": "8. tabs, widgets and layout",
+      "check": "dashboard faithfully shows the model's non-monotonic score",
+      "status": "PASS",
+      "detail": "Same scenario, intensity 8 mm/hr -> 93.7% but 45 mm/hr -> 70.2%: the decline is in the SVM itself (API reproduces it), so the UI is correct and the model behaviour is reported separately"
+    },
+    {
+      "area": "8. tabs, widgets and layout",
+      "check": "no browser console errors during the session",
+      "status": "PASS",
+      "detail": "0 console error(s)"
+    }
+  ]
+}

@@ -1,0 +1,889 @@
+{
+  "generated_at": "2026-11-15T14:27:22",
+  "dataset": {
+    "source": "PHYSICS-INFORMED SIMULATION",
+    "is_synthetic": true,
+    "rows_total": 16800,
+    "rows_train": 13440,
+    "rows_test": 3360,
+    "positive_rate": 0.1902,
+    "n_features_modelled": 15,
+    "locations": 14
+  },
+  "experiment": {
+    "test_size": 0.2,
+    "cv_folds": 5,
+    "random_state": 42,
+    "selection_rule": "composite = 0.40*recall + 0.25*F1 + 0.25*ROC-AUC + 0.10*precision",
+    "threshold_rule": "maximise F2 on out-of-fold train predictions",
+    "target_recall": 0.9,
+    "xgboost_available": true
+  },
+  "best_model": "SVM (RBF)",
+  "decision_threshold": 0.27,
+  "thresholds": {
+    "Logistic Regression": {
+      "fbeta2": 0.59,
+      "fbeta2_score": 0.905,
+      "target_recall": 0.65,
+      "target": 0.9
+    },
+    "Decision Tree": {
+      "fbeta2": 0.52,
+      "fbeta2_score": 0.857,
+      "target_recall": 0.43,
+      "target": 0.9
+    },
+    "Random Forest": {
+      "fbeta2": 0.4,
+      "fbeta2_score": 0.891,
+      "target_recall": 0.45,
+      "target": 0.9
+    },
+    "SVM (RBF)": {
+      "fbeta2": 0.27,
+      "fbeta2_score": 0.91,
+      "target_recall": 0.39,
+      "target": 0.9
+    },
+    "K-Nearest Neighbors": {
+      "fbeta2": 0.15,
+      "fbeta2_score": 0.878,
+      "target_recall": 0.19,
+      "target": 0.9
+    },
+    "Gradient Boosting": {
+      "fbeta2": 0.23,
+      "fbeta2_score": 0.906,
+      "target_recall": 0.37,
+      "target": 0.9
+    },
+    "XGBoost": {
+      "fbeta2": 0.23,
+      "fbeta2_score": 0.909,
+      "target_recall": 0.38,
+      "target": 0.9
+    }
+  },
+  "cv": {
+    "Logistic Regression": {
+      "accuracy": 0.9361607142857142,
+      "precision": 0.7769604001417013,
+      "recall": 0.9323477250489237,
+      "f1": 0.8475456818494997,
+      "roc_auc": 0.9605242799148968,
+      "fit_seconds": 12.1,
+      "best_params": {
+        "clf__C": 0.1
+      }
+    },
+    "Decision Tree": {
+      "accuracy": 0.919047619047619,
+      "precision": 0.7390694178892131,
+      "recall": 0.8897199119373778,
+      "f1": 0.8072680131753863,
+      "roc_auc": 0.945263502732594,
+      "fit_seconds": 5.7,
+      "best_params": {
+        "clf__max_depth": null,
+        "clf__min_samples_leaf": 25
+      }
+    },
+    "Random Forest": {
+      "accuracy": 0.950297619047619,
+      "precision": 0.85796300535197,
+      "recall": 0.8854199792074364,
+      "f1": 0.8714076374317958,
+      "roc_auc": 0.9590187562378827,
+      "fit_seconds": 59.2,
+      "best_params": {
+        "clf__max_depth": 12,
+        "clf__min_samples_leaf": 4
+      }
+    },
+    "SVM (RBF)": {
+      "accuracy": 0.9567708333333333,
+      "precision": 0.8607606403994129,
+      "recall": 0.9221777152641879,
+      "f1": 0.8903659923562252,
+      "roc_auc": 0.9635450658351743,
+      "fit_seconds": 86.2,
+      "best_params": {
+        "clf__C": 1.0,
+        "clf__gamma": "scale"
+      }
+    },
+    "K-Nearest Neighbors": {
+      "accuracy": 0.9419642857142858,
+      "precision": 0.9467533635966472,
+      "recall": 0.7364114481409001,
+      "f1": 0.8283581130049941,
+      "roc_auc": 0.9572801323140425,
+      "fit_seconds": 7.9,
+      "best_params": {
+        "clf__n_neighbors": 21,
+        "clf__weights": "distance"
+      }
+    },
+    "Gradient Boosting": {
+      "accuracy": 0.9642857142857142,
+      "precision": 0.9367155472585715,
+      "recall": 0.8713398972602739,
+      "f1": 0.9027284211990747,
+      "roc_auc": 0.9613724486901463,
+      "fit_seconds": 141.0,
+      "best_params": {
+        "clf__learning_rate": 0.05,
+        "clf__max_depth": 3,
+        "clf__n_estimators": 350
+      }
+    },
+    "XGBoost": {
+      "accuracy": 0.9654761904761905,
+      "precision": 0.9400722822491134,
+      "recall": 0.8744687194227005,
+      "f1": 0.9059888074926887,
+      "roc_auc": 0.9623050749236407,
+      "fit_seconds": 10.7,
+      "best_params": {
+        "clf__max_depth": 3,
+        "clf__n_estimators": 250
+      }
+    }
+  },
+  "test": {
+    "Logistic Regression": {
+      "accuracy": 0.955654761904762,
+      "precision": 0.8592375366568915,
+      "recall": 0.917057902973396,
+      "f1": 0.8872066616199848,
+      "roc_auc": 0.9609126028990309,
+      "pr_auc": 0.932427033621885,
+      "false_negative_rate": 0.08294209702660407,
+      "false_positive_rate": 0.03528114663726571,
+      "specificity": 0.9647188533627343,
+      "tn": 2625,
+      "fp": 96,
+      "fn": 53,
+      "tp": 586,
+      "threshold": 0.59,
+      "n": 3360,
+      "positives": 639,
+      "threshold_default": 0.5,
+      "recall_at_0.5": 0.9311424100156495,
+      "f1_at_0.5": 0.8598265895953757,
+      "cv_roc_auc": 0.9605242799148968,
+      "cv_recall": 0.9323477250489237,
+      "train_seconds": 23.1,
+      "best_params": {
+        "clf__C": 0.1
+      }
+    },
+    "Decision Tree": {
+      "accuracy": 0.9339285714285714,
+      "precision": 0.797432239657632,
+      "recall": 0.8748043818466353,
+      "f1": 0.8343283582089552,
+      "roc_auc": 0.9401323618134959,
+      "pr_auc": 0.8799790014539217,
+      "false_negative_rate": 0.12519561815336464,
+      "false_positive_rate": 0.0521866960676222,
+      "specificity": 0.9478133039323778,
+      "tn": 2579,
+      "fp": 142,
+      "fn": 80,
+      "tp": 559,
+      "threshold": 0.52,
+      "n": 3360,
+      "positives": 639,
+      "threshold_default": 0.5,
+      "recall_at_0.5": 0.8748043818466353,
+      "f1_at_0.5": 0.8324646314221892,
+      "cv_roc_auc": 0.945263502732594,
+      "cv_recall": 0.8897199119373778,
+      "train_seconds": 116.7,
+      "best_params": {
+        "clf__max_depth": null,
+        "clf__min_samples_leaf": 25
+      }
+    },
+    "Random Forest": {
+      "accuracy": 0.9458333333333333,
+      "precision": 0.8316400580551524,
+      "recall": 0.8967136150234741,
+      "f1": 0.8629518072289156,
+      "roc_auc": 0.9623452668315007,
+      "pr_auc": 0.9261056648174918,
+      "false_negative_rate": 0.10328638497652583,
+      "false_positive_rate": 0.0426313855200294,
+      "specificity": 0.9573686144799706,
+      "tn": 2605,
+      "fp": 116,
+      "fn": 66,
+      "tp": 573,
+      "threshold": 0.4,
+      "n": 3360,
+      "positives": 639,
+      "threshold_default": 0.5,
+      "recall_at_0.5": 0.865414710485133,
+      "f1_at_0.5": 0.8715524034672971,
+      "cv_roc_auc": 0.9590187562378827,
+      "cv_recall": 0.8854199792074364,
+      "train_seconds": 74.3,
+      "best_params": {
+        "clf__max_depth": 12,
+        "clf__min_samples_leaf": 4
+      }
+    },
+    "SVM (RBF)": {
+      "accuracy": 0.9604166666666667,
+      "precision": 0.8821752265861027,
+      "recall": 0.9139280125195618,
+      "f1": 0.897770945426595,
+      "roc_auc": 0.9636692300480987,
+      "pr_auc": 0.9416336767011156,
+      "false_negative_rate": 0.08607198748043818,
+      "false_positive_rate": 0.02866593164277839,
+      "specificity": 0.9713340683572216,
+      "tn": 2643,
+      "fp": 78,
+      "fn": 55,
+      "tp": 584,
+      "threshold": 0.27,
+      "n": 3360,
+      "positives": 639,
+      "threshold_default": 0.5,
+      "recall_at_0.5": 0.86697965571205,
+      "f1_at_0.5": 0.9000812347684809,
+      "cv_roc_auc": 0.9635450658351743,
+      "cv_recall": 0.9221777152641879,
+      "train_seconds": 121.8,
+      "best_params": {
+        "clf__C": 1.0,
+        "clf__gamma": "scale"
+      }
+    },
+    "K-Nearest Neighbors": {
+      "accuracy": 0.9321428571428572,
+      "precision": 0.7700394218134035,
+      "recall": 0.917057902973396,
+      "f1": 0.8371428571428572,
+      "roc_auc": 0.9600047506238788,
+      "pr_auc": 0.921706577489611,
+      "false_negative_rate": 0.08294209702660407,
+      "false_positive_rate": 0.06431459022418229,
+      "specificity": 0.9356854097758177,
+      "tn": 2546,
+      "fp": 175,
+      "fn": 53,
+      "tp": 586,
+      "threshold": 0.15,
+      "n": 3360,
+      "positives": 639,
+      "threshold_default": 0.5,
+      "recall_at_0.5": 0.7183098591549296,
+      "f1_at_0.5": 0.816,
+      "cv_roc_auc": 0.9572801323140425,
+      "cv_recall": 0.7364114481409001,
+      "train_seconds": 16.5,
+      "best_params": {
+        "clf__n_neighbors": 21,
+        "clf__weights": "distance"
+      }
+    },
+    "Gradient Boosting": {
+      "accuracy": 0.9532738095238096,
+      "precision": 0.8544117647058823,
+      "recall": 0.9092331768388107,
+      "f1": 0.8809704321455648,
+      "roc_auc": 0.963986705154772,
+      "pr_auc": 0.9375847361675776,
+      "false_negative_rate": 0.09076682316118936,
+      "false_positive_rate": 0.03638368246968027,
+      "specificity": 0.9636163175303197,
+      "tn": 2622,
+      "fp": 99,
+      "fn": 58,
+      "tp": 581,
+      "threshold": 0.23,
+      "n": 3360,
+      "positives": 639,
+      "threshold_default": 0.5,
+      "recall_at_0.5": 0.8435054773082942,
+      "f1_at_0.5": 0.8879736408566722,
+      "cv_roc_auc": 0.9613724486901463,
+      "cv_recall": 0.8713398972602739,
+      "train_seconds": 170.9,
+      "best_params": {
+        "clf__learning_rate": 0.05,
+        "clf__max_depth": 3,
+        "clf__n_estimators": 350
+      }
+    },
+    "XGBoost": {
+      "accuracy": 0.9568452380952381,
+      "precision": 0.8653846153846154,
+      "recall": 0.9154929577464789,
+      "f1": 0.8897338403041825,
+      "roc_auc": 0.9611553103175383,
+      "pr_auc": 0.9390064823718667,
+      "false_negative_rate": 0.08450704225352113,
+      "false_positive_rate": 0.033443586916574786,
+      "specificity": 0.9665564130834252,
+      "tn": 2630,
+      "fp": 91,
+      "fn": 54,
+      "tp": 585,
+      "threshold": 0.23,
+      "n": 3360,
+      "positives": 639,
+      "threshold_default": 0.5,
+      "recall_at_0.5": 0.8513302034428795,
+      "f1_at_0.5": 0.8947368421052632,
+      "cv_roc_auc": 0.9623050749236407,
+      "cv_recall": 0.8744687194227005,
+      "train_seconds": 18.0,
+      "best_params": {
+        "clf__max_depth": 3,
+        "clf__n_estimators": 250
+      }
+    }
+  },
+  "comparison": [
+    {
+      "rank": 1,
+      "model": "SVM (RBF)",
+      "accuracy": 0.9604,
+      "precision": 0.8822,
+      "recall": 0.9139,
+      "f1": 0.8978,
+      "roc_auc": 0.9637,
+      "pr_auc": 0.9416,
+      "false_negative_rate": 0.0861,
+      "fn": 55,
+      "fp": 78,
+      "tp": 584,
+      "tn": 2643,
+      "threshold": 0.27,
+      "cv_roc_auc": 0.9635,
+      "composite_score": 0.9191,
+      "train_seconds": 121.8
+    },
+    {
+      "rank": 2,
+      "model": "XGBoost",
+      "accuracy": 0.9568,
+      "precision": 0.8654,
+      "recall": 0.9155,
+      "f1": 0.8897,
+      "roc_auc": 0.9612,
+      "pr_auc": 0.939,
+      "false_negative_rate": 0.0845,
+      "fn": 54,
+      "fp": 91,
+      "tp": 585,
+      "tn": 2630,
+      "threshold": 0.23,
+      "cv_roc_auc": 0.9623,
+      "composite_score": 0.9155,
+      "train_seconds": 18.0
+    },
+    {
+      "rank": 3,
+      "model": "Logistic Regression",
+      "accuracy": 0.9557,
+      "precision": 0.8592,
+      "recall": 0.9171,
+      "f1": 0.8872,
+      "roc_auc": 0.9609,
+      "pr_auc": 0.9324,
+      "false_negative_rate": 0.0829,
+      "fn": 53,
+      "fp": 96,
+      "tp": 586,
+      "tn": 2625,
+      "threshold": 0.59,
+      "cv_roc_auc": 0.9605,
+      "composite_score": 0.9148,
+      "train_seconds": 23.1
+    },
+    {
+      "rank": 4,
+      "model": "Gradient Boosting",
+      "accuracy": 0.9533,
+      "precision": 0.8544,
+      "recall": 0.9092,
+      "f1": 0.881,
+      "roc_auc": 0.964,
+      "pr_auc": 0.9376,
+      "false_negative_rate": 0.0908,
+      "fn": 58,
+      "fp": 99,
+      "tp": 581,
+      "tn": 2622,
+      "threshold": 0.23,
+      "cv_roc_auc": 0.9614,
+      "composite_score": 0.9104,
+      "train_seconds": 170.9
+    },
+    {
+      "rank": 5,
+      "model": "Random Forest",
+      "accuracy": 0.9458,
+      "precision": 0.8316,
+      "recall": 0.8967,
+      "f1": 0.863,
+      "roc_auc": 0.9623,
+      "pr_auc": 0.9261,
+      "false_negative_rate": 0.1033,
+      "fn": 66,
+      "fp": 116,
+      "tp": 573,
+      "tn": 2605,
+      "threshold": 0.4,
+      "cv_roc_auc": 0.959,
+      "composite_score": 0.8982,
+      "train_seconds": 74.3
+    },
+    {
+      "rank": 6,
+      "model": "K-Nearest Neighbors",
+      "accuracy": 0.9321,
+      "precision": 0.77,
+      "recall": 0.9171,
+      "f1": 0.8371,
+      "roc_auc": 0.96,
+      "pr_auc": 0.9217,
+      "false_negative_rate": 0.0829,
+      "fn": 53,
+      "fp": 175,
+      "tp": 586,
+      "tn": 2546,
+      "threshold": 0.15,
+      "cv_roc_auc": 0.9573,
+      "composite_score": 0.8931,
+      "train_seconds": 16.5
+    },
+    {
+      "rank": 7,
+      "model": "Decision Tree",
+      "accuracy": 0.9339,
+      "precision": 0.7974,
+      "recall": 0.8748,
+      "f1": 0.8343,
+      "roc_auc": 0.9401,
+      "pr_auc": 0.88,
+      "false_negative_rate": 0.1252,
+      "fn": 80,
+      "fp": 142,
+      "tp": 559,
+      "tn": 2579,
+      "threshold": 0.52,
+      "cv_roc_auc": 0.9453,
+      "composite_score": 0.8733,
+      "train_seconds": 116.7
+    }
+  ],
+  "lead_time": [
+    {
+      "prediction_window_hr": 1,
+      "n": 614,
+      "positives": 85,
+      "recall": 0.8941,
+      "precision": 0.7308,
+      "f1": 0.8042,
+      "roc_auc": 0.9361,
+      "false_negative_rate": 0.1059
+    },
+    {
+      "prediction_window_hr": 3,
+      "n": 716,
+      "positives": 132,
+      "recall": 0.8636,
+      "precision": 0.9268,
+      "f1": 0.8941,
+      "roc_auc": 0.9501,
+      "false_negative_rate": 0.1364
+    },
+    {
+      "prediction_window_hr": 6,
+      "n": 814,
+      "positives": 153,
+      "recall": 0.8824,
+      "precision": 0.9184,
+      "f1": 0.9,
+      "roc_auc": 0.9507,
+      "false_negative_rate": 0.1176
+    },
+    {
+      "prediction_window_hr": 12,
+      "n": 664,
+      "positives": 128,
+      "recall": 0.9531,
+      "precision": 0.8971,
+      "f1": 0.9242,
+      "roc_auc": 0.9814,
+      "false_negative_rate": 0.0469
+    },
+    {
+      "prediction_window_hr": 24,
+      "n": 552,
+      "positives": 141,
+      "recall": 0.9716,
+      "precision": 0.9013,
+      "f1": 0.9352,
+      "roc_auc": 0.9952,
+      "false_negative_rate": 0.0284
+    }
+  ],
+  "feature_importance": [
+    {
+      "feature": "rainfall_intensity_mm_hr",
+      "importance": 0.2172,
+      "kind": "permutation (AUC drop)"
+    },
+    {
+      "feature": "soil_moisture_pct",
+      "importance": 0.02538,
+      "kind": "permutation (AUC drop)"
+    },
+    {
+      "feature": "cumulative_rainfall_mm",
+      "importance": 0.02014,
+      "kind": "permutation (AUC drop)"
+    },
+    {
+      "feature": "prediction_window_hr",
+      "importance": 0.00905,
+      "kind": "permutation (AUC drop)"
+    },
+    {
+      "feature": "land_cover",
+      "importance": 0.0065,
+      "kind": "permutation (AUC drop)"
+    },
+    {
+      "feature": "river_proximity_m",
+      "importance": 0.00576,
+      "kind": "permutation (AUC drop)"
+    },
+    {
+      "feature": "prev_rainfall_history_mm",
+      "importance": 0.00483,
+      "kind": "permutation (AUC drop)"
+    },
+    {
+      "feature": "drainage_density_km_per_km2",
+      "importance": 0.00157,
+      "kind": "permutation (AUC drop)"
+    },
+    {
+      "feature": "latitude",
+      "importance": 0.00069,
+      "kind": "permutation (AUC drop)"
+    },
+    {
+      "feature": "temperature_c",
+      "importance": 0.00058,
+      "kind": "permutation (AUC drop)"
+    },
+    {
+      "feature": "slope_deg",
+      "importance": -0.0,
+      "kind": "permutation (AUC drop)"
+    },
+    {
+      "feature": "longitude",
+      "importance": -0.00027,
+      "kind": "permutation (AUC drop)"
+    },
+    {
+      "feature": "humidity_pct",
+      "importance": -0.00096,
+      "kind": "permutation (AUC drop)"
+    },
+    {
+      "feature": "elevation_m",
+      "importance": -0.0016,
+      "kind": "permutation (AUC drop)"
+    }
+  ],
+  "feature_importance_method": "permutation (AUC drop)",
+  "permutation_importance": [
+    {
+      "feature": "rainfall_intensity_mm_hr",
+      "importance_mean": 0.2172,
+      "importance_std": 0.00612
+    },
+    {
+      "feature": "soil_moisture_pct",
+      "importance_mean": 0.02538,
+      "importance_std": 0.00498
+    },
+    {
+      "feature": "cumulative_rainfall_mm",
+      "importance_mean": 0.02014,
+      "importance_std": 0.00209
+    },
+    {
+      "feature": "prediction_window_hr",
+      "importance_mean": 0.00905,
+      "importance_std": 0.0025
+    },
+    {
+      "feature": "land_cover",
+      "importance_mean": 0.0065,
+      "importance_std": 0.00139
+    },
+    {
+      "feature": "river_proximity_m",
+      "importance_mean": 0.00576,
+      "importance_std": 0.00147
+    },
+    {
+      "feature": "prev_rainfall_history_mm",
+      "importance_mean": 0.00483,
+      "importance_std": 0.00101
+    },
+    {
+      "feature": "drainage_density_km_per_km2",
+      "importance_mean": 0.00157,
+      "importance_std": 0.00122
+    },
+    {
+      "feature": "latitude",
+      "importance_mean": 0.00069,
+      "importance_std": 0.00018
+    },
+    {
+      "feature": "temperature_c",
+      "importance_mean": 0.00058,
+      "importance_std": 0.00044
+    },
+    {
+      "feature": "slope_deg",
+      "importance_mean": -0.0,
+      "importance_std": 0.00022
+    },
+    {
+      "feature": "longitude",
+      "importance_mean": -0.00027,
+      "importance_std": 0.00087
+    },
+    {
+      "feature": "humidity_pct",
+      "importance_mean": -0.00096,
+      "importance_std": 0.00087
+    },
+    {
+      "feature": "elevation_m",
+      "importance_mean": -0.0016,
+      "importance_std": 0.00092
+    }
+  ],
+  "shap_importance": [
+    {
+      "feature": "rainfall_intensity_mm_hr",
+      "mean_abs_shap": 0.081648
+    },
+    {
+      "feature": "flashiness_index",
+      "mean_abs_shap": 0.061157
+    },
+    {
+      "feature": "soil_moisture_pct",
+      "mean_abs_shap": 0.037478
+    },
+    {
+      "feature": "prev_rainfall_history_mm",
+      "mean_abs_shap": 0.037133
+    },
+    {
+      "feature": "runoff_index",
+      "mean_abs_shap": 0.033378
+    },
+    {
+      "feature": "prediction_window_hr",
+      "mean_abs_shap": 0.031667
+    },
+    {
+      "feature": "cumulative_rainfall_mm",
+      "mean_abs_shap": 0.020397
+    },
+    {
+      "feature": "drainage_density_km_per_km2",
+      "mean_abs_shap": 0.014619
+    },
+    {
+      "feature": "concentration_time_hr",
+      "mean_abs_shap": 0.013311
+    },
+    {
+      "feature": "river_proximity_m",
+      "mean_abs_shap": 0.01225
+    },
+    {
+      "feature": "land_cover_Forest",
+      "mean_abs_shap": 0.009158
+    },
+    {
+      "feature": "slope_deg",
+      "mean_abs_shap": 0.008651
+    },
+    {
+      "feature": "saturation_pressure",
+      "mean_abs_shap": 0.007452
+    },
+    {
+      "feature": "antecedent_wetness",
+      "mean_abs_shap": 0.007266
+    },
+    {
+      "feature": "longitude",
+      "mean_abs_shap": 0.004808
+    }
+  ],
+  "shap_method": "PermutationExplainer (model-agnostic)",
+  "false_negative": {
+    "count": 55,
+    "rate": 0.0861,
+    "profile": [
+      {
+        "metric": "count",
+        "missed_floods_FN": 55.0,
+        "caught_floods_TP": 584.0,
+        "false_alarms_FP": 78.0
+      },
+      {
+        "metric": "cumulative_rainfall_mm",
+        "missed_floods_FN": 15.92,
+        "caught_floods_TP": 63.01,
+        "false_alarms_FP": 36.63
+      },
+      {
+        "metric": "rainfall_intensity_mm_hr",
+        "missed_floods_FN": 3.77,
+        "caught_floods_TP": 11.58,
+        "false_alarms_FP": 8.21
+      },
+      {
+        "metric": "soil_moisture_pct",
+        "missed_floods_FN": 24.36,
+        "caught_floods_TP": 31.75,
+        "false_alarms_FP": 28.9
+      },
+      {
+        "metric": "slope_deg",
+        "missed_floods_FN": 25.89,
+        "caught_floods_TP": 25.2,
+        "false_alarms_FP": 24.69
+      },
+      {
+        "metric": "river_proximity_m",
+        "missed_floods_FN": 851.25,
+        "caught_floods_TP": 709.08,
+        "false_alarms_FP": 736.51
+      },
+      {
+        "metric": "prev_rainfall_history_mm",
+        "missed_floods_FN": 21.13,
+        "caught_floods_TP": 74.76,
+        "false_alarms_FP": 42.78
+      },
+      {
+        "metric": "prediction_window_hr",
+        "missed_floods_FN": 6.16,
+        "caught_floods_TP": 10.24,
+        "false_alarms_FP": 8.4
+      }
+    ],
+    "by_location": [
+      {
+        "location_name": "Manali",
+        "missed_floods": 7,
+        "caught_floods": 45,
+        "recall": 0.865
+      },
+      {
+        "location_name": "Joshimath",
+        "missed_floods": 6,
+        "caught_floods": 45,
+        "recall": 0.882
+      },
+      {
+        "location_name": "Shimla",
+        "missed_floods": 6,
+        "caught_floods": 30,
+        "recall": 0.833
+      },
+      {
+        "location_name": "Rudraprayag",
+        "missed_floods": 5,
+        "caught_floods": 45,
+        "recall": 0.9
+      },
+      {
+        "location_name": "Cherrapunji",
+        "missed_floods": 4,
+        "caught_floods": 72,
+        "recall": 0.947
+      },
+      {
+        "location_name": "Aizawl",
+        "missed_floods": 4,
+        "caught_floods": 41,
+        "recall": 0.911
+      },
+      {
+        "location_name": "Pithoragarh",
+        "missed_floods": 4,
+        "caught_floods": 22,
+        "recall": 0.846
+      },
+      {
+        "location_name": "Nainital",
+        "missed_floods": 4,
+        "caught_floods": 25,
+        "recall": 0.862
+      },
+      {
+        "location_name": "Munnar",
+        "missed_floods": 4,
+        "caught_floods": 49,
+        "recall": 0.925
+      },
+      {
+        "location_name": "Dharamshala",
+        "missed_floods": 3,
+        "caught_floods": 34,
+        "recall": 0.919
+      },
+      {
+        "location_name": "Idukki",
+        "missed_floods": 3,
+        "caught_floods": 40,
+        "recall": 0.93
+      },
+      {
+        "location_name": "Darjeeling",
+        "missed_floods": 2,
+        "caught_floods": 50,
+        "recall": 0.962
+      },
+      {
+        "location_name": "Wayanad",
+        "missed_floods": 2,
+        "caught_floods": 55,
+        "recall": 0.965
+      },
+      {
+        "location_name": "Kalpa",
+        "missed_floods": 1,
+        "caught_floods": 31,
+        "recall": 0.969
+      }
+    ]
+  },
+  "test_positives": 639,
+  "test_negatives": 2721
+}

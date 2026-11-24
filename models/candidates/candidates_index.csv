@@ -1,0 +1,8 @@
+model,file,threshold,roc_auc,recall,auc_delta_vs_metrics_json,matches_recorded
+Logistic Regression,logistic_regression.joblib,0.59,0.9609,0.9171,0.0,True
+Decision Tree,decision_tree.joblib,0.52,0.9401,0.8748,0.0,True
+Random Forest,random_forest.joblib,0.4,0.9623,0.8967,0.0,True
+SVM (RBF),svm__rbf.joblib,0.27,0.9637,0.9139,0.0,True
+K-Nearest Neighbors,k_nearest_neighbors.joblib,0.15,0.96,0.9171,0.0,True
+Gradient Boosting,gradient_boosting.joblib,0.23,0.964,0.9092,0.0,True
+XGBoost,xgboost.joblib,0.23,0.9612,0.9155,0.0,True

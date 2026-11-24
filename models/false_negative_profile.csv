@@ -1,0 +1,9 @@
+metric,missed_floods_FN,caught_floods_TP,false_alarms_FP
+count,55.0,584.0,78.0
+cumulative_rainfall_mm,15.92,63.01,36.63
+rainfall_intensity_mm_hr,3.77,11.58,8.21
+soil_moisture_pct,24.36,31.75,28.9
+slope_deg,25.89,25.2,24.69
+river_proximity_m,851.25,709.08,736.51
+prev_rainfall_history_mm,21.13,74.76,42.78
+prediction_window_hr,6.16,10.24,8.4

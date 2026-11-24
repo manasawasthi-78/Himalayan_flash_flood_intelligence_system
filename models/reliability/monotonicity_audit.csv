@@ -1,0 +1,5 @@
+model,model_label,scenarios_tested,scenarios_with_falling_probability,max_drop_after_peak,mean_spearman,min_spearman
+gradient_boosting,Gradient Boosting,6,6,0.0989,0.6919,0.6083
+hgb_monotone,Hist-GB + monotone constraints,6,0,0.0,0.7366,0.6461
+random_forest,Random Forest,6,6,0.0036,0.6303,0.402
+svm_platt,"SVM-RBF (Platt, as shipped)",6,6,0.4552,-0.5456,-0.7434

@@ -1,0 +1,55 @@
+{
+  "method": "Streamlit AppTest in the existing virtual environment; cached route timings after first load.",
+  "rss_before_mib": 68.4,
+  "results": [
+    {
+      "route": "Initial dashboard",
+      "seconds": 2.953,
+      "plotly_charts": 4,
+      "exceptions": 0,
+      "rss_mib": 274.0
+    },
+    {
+      "route": "Dashboard",
+      "seconds": 0.255,
+      "plotly_charts": 4,
+      "exceptions": 0,
+      "rss_mib": 308.3
+    },
+    {
+      "route": "2D Map",
+      "seconds": 0.354,
+      "plotly_charts": 3,
+      "exceptions": 0,
+      "rss_mib": 354.9
+    },
+    {
+      "route": "3D Explorer",
+      "seconds": 0.26,
+      "plotly_charts": 1,
+      "exceptions": 0,
+      "rss_mib": 381.9
+    },
+    {
+      "route": "Historical Event Replay",
+      "seconds": 0.277,
+      "plotly_charts": 3,
+      "exceptions": 0,
+      "rss_mib": 383.6
+    },
+    {
+      "route": "Satellite Intelligence",
+      "seconds": 0.114,
+      "plotly_charts": 1,
+      "exceptions": 0,
+      "rss_mib": 386.6
+    },
+    {
+      "route": "Reports & Downloads",
+      "seconds": 1.246,
+      "plotly_charts": 0,
+      "exceptions": 0,
+      "rss_mib": 471.1
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "generated_at": "2026-11-15T16:05:41",
+  "counts": {
+    "PASS": 25,
+    "WARN": 4
+  },
+  "checks": [
+    {
+      "group": "deps",
+      "check": "core dependencies importable",
+      "status": "PASS",
+      "detail": "14/14 OK"
+    },
+    {
+      "group": "deps",
+      "check": "optional: tabulate (pandas.to_markdown)",
+      "status": "WARN",
+      "detail": "not installed \u2014 `DataFrame.to_markdown()` would raise ImportError; the project's own markdown writers are used instead, so nothing is broken"
+    },
+    {
+      "group": "deps",
+      "check": "all library modules import",
+      "status": "PASS",
+      "detail": "15 modules, 11 scripts"
+    },
+    {
+      "group": "files",
+      "check": "expected files present",
+      "status": "PASS",
+      "detail": "43/43 present"
+    },
+    {
+      "group": "files",
+      "check": "figures generated",
+      "status": "PASS",
+      "detail": "20 PNG(s), e.g. 01_missing_values.png, 02_class_balance.png"
+    },
+    {
+      "group": "files",
+      "check": "figure 16 (native importance)",
+      "status": "WARN",
+      "detail": "not produced: the winning model (SVM) has no native feature_importances_; permutation importance is used instead (figure 17)"
+    },
+    {
+      "group": "data",
+      "check": "row count",
+      "status": "PASS",
+      "detail": "16,800 rows (expected 16,800)"
+    },
+    {
+      "group": "data",
+      "check": "required columns",
+      "status": "PASS",
+      "detail": "23 columns; modelled features 13+1"
+    },
+    {
+      "group": "data",
+      "check": "label is binary",
+      "status": "PASS",
+      "detail": "unique values [np.int64(0), np.int64(1)]; positive rate 0.1902"
+    },
+    {
+      "group": "data",
+      "check": "no missing in identifiers/label",
+      "status": "PASS",
+      "detail": "0 missing cells among ['event_id', 'observation_date', 'location_name', 'state', 'data_source', 'flood_within_window']"
+    },
+    {
+      "group": "data",
+      "check": "missing values within design limits",
+      "status": "PASS",
+      "detail": "by-design NaNs (imputed inside the pipeline): soil_moisture_pct=4.1%; humidity_pct=2.5%; temperature_c=2.0%"
+    },
+    {
+      "group": "data",
+      "check": "total missing cells (informational)",
+      "status": "PASS",
+      "detail": "2,165 cells (0.56% of all cells) \u2014 handled by SimpleImputer(median) fitted on training folds only"
+    },
+    {
+      "group": "data",
+      "check": "duplicate rows",
+      "status": "PASS",
+      "detail": "0 duplicates"
+    },
+    {
+      "group": "leakage",
+      "check": "target excluded from features",
+      "status": "PASS",
+      "detail": "flood_within_window is not among the 22 input columns"
+    },
+    {
+      "group": "leakage",
+      "check": "no single feature explains the label",
+      "status": "PASS",
+      "detail": "max |spearman| = 0.594 (rainfall_intensity_mm_hr); next: 0.573 (cumulative_rainfall_mm)"
+    },
+    {
+      "group": "leakage",
+      "check": "feature engineering does not touch the label",
+      "status": "PASS",
+      "detail": "features.py contains no reference to the target column"
+    },
+    {
+      "group": "leakage",
+      "check": "train/test rows disjoint",
+      "status": "PASS",
+      "detail": "0 shared indices of 13,440/3,360"
+    },
+    {
+      "group": "leakage",
+      "check": "spatial leakage in the random split",
+      "status": "WARN",
+      "detail": "14/14 stations appear in BOTH halves \u2014 a random split measures interpolation, not transfer to a new location (see reports/VALIDATION_REPORT.md)"
+    },
+    {
+      "group": "leakage",
+      "check": "temporal leakage in the random split",
+      "status": "WARN",
+      "detail": "10/10 years appear in BOTH halves (train and test rows interleave in time)"
+    },
+    {
+      "group": "models",
+      "check": "all models saved",
+      "status": "PASS",
+      "detail": "7 bundles in models/candidates/ (decision_tree, gradient_boosting, k_nearest_neighbors, logistic_regression, random_forest, svm__rbf, xgboost)"
+    },
+    {
+      "group": "models",
+      "check": "model bundles load",
+      "status": "PASS",
+      "detail": "7/7 load with pipeline+threshold"
+    },
+    {
+      "group": "models",
+      "check": "saved bundle serves predictions",
+      "status": "PASS",
+      "detail": "SVM (RBF), threshold 0.27, probabilities [0.026, 0.021, 0.015, 0.025, 0.023]"
+    },
+    {
+      "group": "models",
+      "check": "metrics reproduce from the saved bundle",
+      "status": "PASS",
+      "detail": "max |\u0394| = 0.00e+00 on recall (recall 0.9139, AUC 0.9637)"
+    },
+    {
+      "group": "models",
+      "check": "deterministic training",
+      "status": "PASS",
+      "detail": "two runs with random_state=42 give bit-identical probabilities"
+    },
+    {
+      "group": "explain",
+      "check": "importance lists only genuine features",
+      "status": "PASS",
+      "detail": "14 features, all within the modelled set"
+    },
+    {
+      "group": "explain",
+      "check": "importance covers the full feature set",
+      "status": "PASS",
+      "detail": "14/14 modelled features ranked"
+    },
+    {
+      "group": "explain",
+      "check": "SHAP explainability",
+      "status": "PASS",
+      "detail": "figure present (92 KB); method: PermutationExplainer (model-agnostic); 15 features"
+    },
+    {
+      "group": "notebook",
+      "check": "notebook parses",
+      "status": "PASS",
+      "detail": "44 cells (27 code)"
+    },
+    {
+      "group": "notebook",
+      "check": "notebook executed without errors",
+      "status": "PASS",
+      "detail": "25/27 code cells have outputs; 0 error output(s)"
+    }
+  ],
+  "best_model": "SVM (RBF)",
+  "decision_threshold": 0.27
+}

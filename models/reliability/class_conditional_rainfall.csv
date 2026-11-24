@@ -1,0 +1,3 @@
+class,n,rain_mean,rain_median,rain_p90,rain_max
+no flood,13604,2.606,1.89,6.05,29.4
+flood,3196,11.22,10.18,18.355,52.01

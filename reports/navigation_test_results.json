@@ -1,0 +1,100 @@
+{
+  "method": "One Streamlit AppTest session, switching the active_page state for every delivered route.",
+  "results": [
+    {
+      "route": "Dashboard",
+      "status": "PASS",
+      "exceptions": [],
+      "plotly_charts": 4,
+      "downloads": 0
+    },
+    {
+      "route": "Prediction",
+      "status": "PASS",
+      "exceptions": [],
+      "plotly_charts": 3,
+      "downloads": 0
+    },
+    {
+      "route": "2D Map",
+      "status": "PASS",
+      "exceptions": [],
+      "plotly_charts": 3,
+      "downloads": 0
+    },
+    {
+      "route": "3D Explorer",
+      "status": "PASS",
+      "exceptions": [],
+      "plotly_charts": 1,
+      "downloads": 0
+    },
+    {
+      "route": "Historical Event Replay",
+      "status": "PASS",
+      "exceptions": [],
+      "plotly_charts": 3,
+      "downloads": 0
+    },
+    {
+      "route": "Satellite Intelligence",
+      "status": "PASS",
+      "exceptions": [],
+      "plotly_charts": 1,
+      "downloads": 0
+    },
+    {
+      "route": "Model Insights",
+      "status": "PASS",
+      "exceptions": [],
+      "plotly_charts": 0,
+      "downloads": 0
+    },
+    {
+      "route": "Explainability",
+      "status": "PASS",
+      "exceptions": [],
+      "plotly_charts": 2,
+      "downloads": 0
+    },
+    {
+      "route": "Data & Provenance",
+      "status": "PASS",
+      "exceptions": [],
+      "plotly_charts": 0,
+      "downloads": 0
+    },
+    {
+      "route": "Research",
+      "status": "PASS",
+      "exceptions": [],
+      "plotly_charts": 0,
+      "downloads": 0
+    },
+    {
+      "route": "Research Center",
+      "status": "PASS",
+      "exceptions": [],
+      "plotly_charts": 0,
+      "downloads": 0
+    },
+    {
+      "route": "Reports & Downloads",
+      "status": "PASS",
+      "exceptions": [],
+      "plotly_charts": 0,
+      "downloads": 7
+    },
+    {
+      "route": "Settings",
+      "status": "PASS",
+      "exceptions": [],
+      "plotly_charts": 0,
+      "downloads": 0
+    }
+  ],
+  "counts": {
+    "PASS": 13,
+    "FAIL": 0
+  }
+}
