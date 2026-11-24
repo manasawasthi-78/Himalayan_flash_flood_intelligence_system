@@ -17,6 +17,20 @@ python -m streamlit run app/streamlit_app.py --server.headless true --server.por
 
 Open `http://localhost:8501`.
 
+## Public demo on Streamlit Community Cloud
+
+The project is prepared for deployment from the public GitHub repository. Open [share.streamlit.io](https://share.streamlit.io/), sign in with GitHub, and authorize Streamlit to access the repository when prompted. In the workspace choose **Create app** and set:
+
+| Field | Value |
+| --- | --- |
+| Repository | `HarshRaj200AIML/himalayan-flash-flood-intelligence-platform` |
+| Branch | `main` |
+| Entrypoint | `app/streamlit_app.py` |
+| Python version | `3.12` |
+| Secrets | Leave empty |
+
+The repository includes `.streamlit/config.toml`, `requirements.txt`, and the data/model inputs needed by the app. A Community Cloud deployment is not complete until the workspace shows the app as running and its generated `streamlit.app` URL returns the dashboard. After deployment, add that URL to the repository and GitHub profile README.
+
 Without activation:
 
 ```powershell

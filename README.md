@@ -75,6 +75,18 @@ Or use the packaged helper:
 & '.\scripts\run_dashboard.ps1' -Port 8501
 ```
 
+## Public demo deployment
+
+The GitHub repository is ready for Streamlit Community Cloud. Open [share.streamlit.io](https://share.streamlit.io/), sign in with GitHub, and create an app with these coordinates:
+
+- Repository: `HarshRaj200AIML/himalayan-flash-flood-intelligence-platform`
+- Branch: `main`
+- Entrypoint: `app/streamlit_app.py`
+- Python: `3.12`
+- Secrets: none required
+
+Community Cloud requires the owner to authorize its GitHub connection before it can deploy the repository. After deployment, add the generated app URL to this README and profile.
+
 ## Validation snapshot
 
 | Check | Result |
