@@ -171,6 +171,8 @@ def _add_boundary(fig: go.Figure) -> None:
 
 def _map(cells: pd.DataFrame, boundary: bool, rivers: bool, evidence: bool,
          elevation: bool, key: str):
+    import dataset_context
+    geometry = dataset_context.active_geometry()
     fig = go.Figure()
     if rivers:
         _add_rivers(fig)
@@ -203,6 +205,17 @@ def _map(cells: pd.DataFrame, boundary: bool, rivers: bool, evidence: bool,
         showocean=True, oceancolor="#07111f", bgcolor="#091522", showcoastlines=False,
         center=dict(lat=31.7, lon=77.2), lataxis_range=[29.6, 33.5],
         lonaxis_range=[75.2, 79.4], lataxis_gridcolor="#20384a", lonaxis_gridcolor="#20384a")
+    if geometry:
+        for trace in dataset_context.geometry_traces(
+                geometry["payload"], name=f"Uploaded geometry · {geometry['label']}"):
+            fig.add_trace(trace)
+        lon_min, lat_min, lon_max, lat_max = geometry["bounds"]
+        pad_lon = max(.12, (lon_max - lon_min) * .25)
+        pad_lat = max(.12, (lat_max - lat_min) * .25)
+        fig.update_geos(
+            center=dict(lat=(lat_min + lat_max) / 2, lon=(lon_min + lon_max) / 2),
+            lataxis_range=[lat_min - pad_lat, lat_max + pad_lat],
+            lonaxis_range=[lon_min - pad_lon, lon_max + pad_lon])
     fig.update_layout(height=570, margin=dict(l=5, r=10, t=10, b=8),
         paper_bgcolor="#091522", plot_bgcolor="#091522", font=dict(color="#c4d6e5", size=11),
         legend=dict(orientation="h", y=-.04, font=dict(size=9), bgcolor="rgba(7,17,31,.75)"),
@@ -251,6 +264,14 @@ def render_map() -> None:
     map_col, info_col = st.columns([2.2, 1], gap="small")
     with map_col:
         st.caption("Click a cell to inspect. Cell color represents sampled elevation; red markers are positive/probable evidence.")
+        import dataset_context
+        geometry = dataset_context.active_geometry()
+        if geometry:
+            st.caption(f"Active map geometry: **{geometry['label']}** · "
+                       f"{geometry['features']} feature(s) · bounds "
+                       f"{geometry['bounds'][0]:.2f}, {geometry['bounds'][1]:.2f} → "
+                       f"{geometry['bounds'][2]:.2f}, {geometry['bounds'][3]:.2f}. "
+                       "Drawn from the uploaded GeoJSON file, not the project boundary.")
         result = _map(cells, show_boundary, show_rivers, show_evidence, show_elevation, "intel_2d_map")
         clicked = _clicked(result)
         if clicked in cells.location_id.astype(str).values:

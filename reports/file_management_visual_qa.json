@@ -1,0 +1,233 @@
+{
+  "generated_at": "2026-12-03T02:22:39",
+  "url": "http://127.0.0.1:8502",
+  "browser": "Chrome via Playwright (headless)",
+  "counts": {
+    "PASS": 35,
+    "FAIL": 0
+  },
+  "checks": [
+    {
+      "check": "application loads",
+      "status": "PASS",
+      "detail": "dashboard header rendered"
+    },
+    {
+      "check": "navigation entry opens the module",
+      "status": "PASS",
+      "detail": "hero 'Data & File Management' visible"
+    },
+    {
+      "check": "no horizontal overflow at 1600 px",
+      "status": "PASS",
+      "detail": "scrollWidth 1600 vs viewport 1600"
+    },
+    {
+      "check": "storage statistics render",
+      "status": "PASS",
+      "detail": "8 stat cards (4 hero statistics plus library detail cards)"
+    },
+    {
+      "check": "sidebar remains available",
+      "status": "PASS",
+      "detail": "sidebar visible"
+    },
+    {
+      "check": "selected tab uses the gold accent",
+      "status": "PASS",
+      "detail": "tab colour rgb(216, 180, 94)"
+    },
+    {
+      "check": "widgets render on the dark navy theme",
+      "status": "PASS",
+      "detail": "dropzone rgb(13, 28, 46), label rgb(169, 193, 213)"
+    },
+    {
+      "check": "primary action is visible while disabled",
+      "status": "PASS",
+      "detail": "button style {'bg': 'none', 'color': 'rgb(128, 149, 168)', 'disabled': True}"
+    },
+    {
+      "check": "multi-file selection lists six files",
+      "status": "PASS",
+      "detail": "pending table reported 6 file(s)"
+    },
+    {
+      "check": "enabled primary action uses the gold accent",
+      "status": "PASS",
+      "detail": "background linear-gradient(120deg, rgb(230, 195, 119), rgb(201, 159, 69))"
+    },
+    {
+      "check": "six files store with success messages",
+      "status": "PASS",
+      "detail": "success alert contained 'saved as'"
+    },
+    {
+      "check": "drag-and-drop adds multiple files to the uploader",
+      "status": "PASS",
+      "detail": "dropzone accepted two files"
+    },
+    {
+      "check": "dropped files store successfully",
+      "status": "PASS",
+      "detail": "registry contains ['qa_archive.zip', 'qa_dem.tif', 'qa_dropped.geojson', 'qa_dropped.pdf', 'qa_extent.geojson', 'qa_image.png', 'qa_rainfall.csv', 'qa_report.pdf']"
+    },
+    {
+      "check": "duplicate content is rejected with a warning",
+      "status": "PASS",
+      "detail": "duplicate warning displayed"
+    },
+    {
+      "check": "invalid content is rejected with the reason",
+      "status": "PASS",
+      "detail": "PNG signature error displayed"
+    },
+    {
+      "check": "library table lists uploaded files",
+      "status": "PASS",
+      "detail": "uploaded filename present in the library"
+    },
+    {
+      "check": "preview renders for qa_rainfall.csv",
+      "status": "PASS",
+      "detail": "CSV table preview content visible"
+    },
+    {
+      "check": "preview renders for qa_report.pdf",
+      "status": "PASS",
+      "detail": "PDF document preview content visible"
+    },
+    {
+      "check": "preview renders for qa_extent.geojson",
+      "status": "PASS",
+      "detail": "GeoJSON preview content visible"
+    },
+    {
+      "check": "preview renders for qa_image.png",
+      "status": "PASS",
+      "detail": "PNG image preview content visible"
+    },
+    {
+      "check": "preview renders for qa_dem.tif",
+      "status": "PASS",
+      "detail": "GeoTIFF preview content visible"
+    },
+    {
+      "check": "preview renders for qa_archive.zip",
+      "status": "PASS",
+      "detail": "ZIP archive preview content visible"
+    },
+    {
+      "check": "import tab shows the Phase 4.7 gate",
+      "status": "PASS",
+      "detail": "NO-GO badge/text present"
+    },
+    {
+      "check": "schema validation passes for the sample CSV",
+      "status": "PASS",
+      "detail": "'Schema valid' confirmation visible"
+    },
+    {
+      "check": "import is disabled before explicit confirmation",
+      "status": "PASS",
+      "detail": "button disabled until the checkbox is ticked"
+    },
+    {
+      "check": "import enables only after the confirmation checkbox",
+      "status": "PASS",
+      "detail": "button enabled once confirmed"
+    },
+    {
+      "check": "import completes without enabling training",
+      "status": "PASS",
+      "detail": "copy written; gate still NO-GO on screen"
+    },
+    {
+      "check": "deletion removes the file from the library",
+      "status": "PASS",
+      "detail": "registry entry and library table row removed"
+    },
+    {
+      "check": "no horizontal overflow at 1024 px",
+      "status": "PASS",
+      "detail": "scrollWidth 1024 vs viewport 1024"
+    },
+    {
+      "check": "no horizontal overflow at 820 px",
+      "status": "PASS",
+      "detail": "scrollWidth 820 vs viewport 820"
+    },
+    {
+      "check": "header title is not crushed at 820 px",
+      "status": "PASS",
+      "detail": "title text box {'x': 305.796875, 'y': 40.703125, 'width': 248.328125, 'height': 20}"
+    },
+    {
+      "check": "stat and hero text does not overflow its container",
+      "status": "PASS",
+      "detail": "overflowing: []"
+    },
+    {
+      "check": "page has a scrollable content region",
+      "status": "PASS",
+      "detail": "content height {'height': 1124, 'client': 1000, 'overflow': 'auto'}"
+    },
+    {
+      "check": "QA uploads cleaned up",
+      "status": "PASS",
+      "detail": "7 QA record(s) removed; project data untouched"
+    },
+    {
+      "check": "no browser console errors",
+      "status": "PASS",
+      "detail": "0 error(s), 0 failed request(s)"
+    }
+  ],
+  "console": [
+    {
+      "type": "warning",
+      "text": "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently"
+    },
+    {
+      "type": "warning",
+      "text": "[.WebGL-0x3f440060b800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+    },
+    {
+      "type": "warning",
+      "text": "[.WebGL-0x3f440060b800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+    },
+    {
+      "type": "warning",
+      "text": "[.WebGL-0x3f440060b800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+    },
+    {
+      "type": "warning",
+      "text": "[.WebGL-0x3f440060b800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+    }
+  ],
+  "screenshots": [
+    "reports/qa_file_management/00_dashboard_before.png",
+    "reports/qa_file_management/01_upload_page_empty.png",
+    "reports/qa_file_management/02_upload_pending.png",
+    "reports/qa_file_management/03_upload_stored.png",
+    "reports/qa_file_management/04_drag_and_drop.png",
+    "reports/qa_file_management/05_duplicate_warning.png",
+    "reports/qa_file_management/06_invalid_rejected.png",
+    "reports/qa_file_management/07_library_table.png",
+    "reports/qa_file_management/08_preview_csv.png",
+    "reports/qa_file_management/09_preview_pdf.png",
+    "reports/qa_file_management/10_preview_geojson.png",
+    "reports/qa_file_management/11_preview_image.png",
+    "reports/qa_file_management/12_preview_geotiff.png",
+    "reports/qa_file_management/13_preview_zip.png",
+    "reports/qa_file_management/14_import_gate.png",
+    "reports/qa_file_management/15_import_validation.png",
+    "reports/qa_file_management/16_import_result.png",
+    "reports/qa_file_management/17_delete_confirmation.png",
+    "reports/qa_file_management/18_after_delete.png",
+    "reports/qa_file_management/19_responsive_1024.png",
+    "reports/qa_file_management/20_responsive_820.png",
+    "reports/qa_file_management/21_upload_restored_1600.png",
+    "reports/qa_file_management/22_guide.png"
+  ]
+}

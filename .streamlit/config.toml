@@ -3,7 +3,17 @@ headless = true
 port = 8501
 enableCORS = true
 enableXsrfProtection = true
-maxUploadSize = 25
+maxUploadSize = 200
+
+[theme]
+# Keep Streamlit's native widgets on the dashboard's dark-navy / gold palette.
+# Without this, widgets and alerts fall back to the light theme and become
+# unreadable against the app's dark background.
+base = "dark"
+primaryColor = "#d8b45e"
+backgroundColor = "#07111f"
+secondaryBackgroundColor = "#0d1c2e"
+textColor = "#e7eef8"
 
 [browser]
 gatherUsageStats = false

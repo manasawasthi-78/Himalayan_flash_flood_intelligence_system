@@ -47,6 +47,13 @@ data/raw/**/*.tif
 data/raw/**/*.hdf
 data/raw/**/*.zip
 
+# Local upload centre: user evidence files and the machine-local index are not
+# redistributed. Keep the directory documentation and ignore its generated state.
+data/uploads/files/
+data/uploads/imported/
+data/uploads/registry.json
+!data/uploads/README.md
+
 # Retain only the small, reproducible synthetic benchmark pipeline used by the
 # UI. Candidate binaries can be regenerated and must not be treated as real models.
 models/**/*.joblib

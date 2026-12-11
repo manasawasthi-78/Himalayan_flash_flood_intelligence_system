@@ -10,6 +10,7 @@ Tabs
 3. Model Performance : comparison, ROC/PR, confusion matrix, lead time.
 4. Explainability    : global importances (native / permutation / SHAP) + local.
 5. About & Data      : provenance, schema, how to reproduce.
+6. Data & File Management : upload, preview, organise and validate evidence files.
 
 Design rule enforced here: the **binary model output** (0/1 at the tuned
 threshold) is always displayed separately from the **risk-level band**
@@ -71,7 +72,11 @@ st.markdown("""
 [data-testid="stSidebar"] [data-testid="stRadio"] label{padding:6px 8px!important;border-radius:7px!important}
 [data-testid="stSidebar"] [data-testid="stRadio"] label:has(input:checked){background:#10354b!important;border:1px solid #205c77!important}[data-testid="stRadio"] div[role="radio"]{color:#a9c1d5!important;padding:4px 8px!important;border-radius:8px!important}[data-testid="stRadio"] div[role="radio"][aria-checked="true"]{color:#65dff0!important;background:#0d3852!important;border:1px solid #28728f!important}[data-testid="stRadio"] div[role="radio"] svg{display:none!important}
 [data-testid="stAlert"]{background:#2a2618!important;border:1px solid #66592d!important;color:#f7dfa1!important}
-[data-testid="stAlert"] p{color:#f7dfa1!important}.stSelectbox label,.stSelectSlider label,.stRadio label{color:#91abc0!important}.map-headline{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin-bottom:8px}.map-headline span{font-size:.63rem;color:#91abc0}.sidebar-data-note{background:linear-gradient(100deg,#102b3d,#0b2638);border:1px solid #215267;border-left:3px solid #2ac7dc;border-radius:8px;padding:8px;margin-bottom:7px;color:#c4e5ef;font-size:.68rem;line-height:1.45}.sidebar-data-note b{color:#62dcea}.stApp div[data-testid="stVerticalBlockBorderWrapper"],.stApp div[data-testid="stVerticalBlockBorderWrapper"]>div{border:1px solid #214866!important;border-radius:12px!important}</style>
+[data-testid="stAlert"] p{color:#f7dfa1!important}.stSelectbox label,.stSelectSlider label,.stRadio label{color:#91abc0!important}.map-headline{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin-bottom:8px}.map-headline span{font-size:.63rem;color:#91abc0}.sidebar-data-note{background:linear-gradient(100deg,#102b3d,#0b2638);border:1px solid #215267;border-left:3px solid #2ac7dc;border-radius:8px;padding:8px;margin-bottom:7px;color:#c4e5ef;font-size:.68rem;line-height:1.45}.sidebar-data-note b{color:#62dcea}.stApp div[data-testid="stVerticalBlockBorderWrapper"],.stApp div[data-testid="stVerticalBlockBorderWrapper"]>div{border:1px solid #214866!important;border-radius:12px!important}
+.dataset-strip{background:linear-gradient(100deg,#0d2a3d,#0a2233);border:1px solid #235a6f;border-left:3px solid #e0b761;border-radius:8px;padding:9px 12px;color:#d6e7f2;font-size:.74rem;line-height:1.5;margin:0 0 8px}.dataset-strip b{color:#f2f8ff}.src-tag{background:#123a4d;border:1px solid #2b7189;border-radius:999px;padding:2px 7px;font-size:.6rem;letter-spacing:.4px;color:#8fe6f3;text-transform:uppercase}.src-nogo{color:#ffd274;font-weight:700;font-size:.66rem;letter-spacing:.4px}
+@media (max-width:1180px){.app-header{flex-wrap:wrap;row-gap:8px}.app-header>div:first-child{flex:1 1 100%;min-width:0}.app-header>div:first-child>div{flex:1 1 auto;min-width:0}.app-header h1{font-size:1rem;line-height:1.35;overflow-wrap:anywhere}.app-header p{font-size:.7rem}.app-header>div:last-child{flex-wrap:wrap;row-gap:6px}.app-update{display:none}}
+@media (max-width:860px){.block-container{padding:.45rem .55rem .9rem!important}.app-header{padding:10px 12px}.app-header h1{font-size:.92rem}.app-header .profile-icon{display:none}.fm-hero{padding:14px 16px}.fm-hero h1{font-size:1.2rem}.fm-stat b{font-size:1.15rem}}
+</style>
 """, unsafe_allow_html=True)
 
 
@@ -214,14 +219,34 @@ predictor = load_predictor()
 metrics = load_metrics()
 stations = load_stations()
 dataset = load_dataset()
+
+# Prediction history follows the active dataset context; the model inputs themselves
+# remain what-if controls and are never re-trained.
+import dataset_context  # noqa: E402
+
+_active_tabular = dataset_context.active_tabular()
+if _active_tabular is not None:
+    _frame = _active_tabular["frame"]
+    prediction_data = pd.DataFrame({
+        "location_name": _frame["cell"],
+        "month": pd.to_datetime(_frame["date"], errors="coerce").dt.month,
+        "cumulative_rainfall_mm": _frame["rainfall"],
+        "soil_moisture_pct": _frame.get("soil_moisture", pd.Series(float("nan"),
+                                                                    index=_frame.index)),
+        "flood_within_window": _frame["evidence"].map({"Flood": 1, "No flood": 0}),
+    })
+    prediction_label = _active_tabular["label"]
+else:
+    prediction_data = dataset
+    prediction_label = "Original project dataset"
 best = metrics["best_model"]
 test_best = metrics["test"][best]
 thr = predictor.threshold
-TOP_NAV = ["Dashboard", "Prediction", "3D Explorer", "Explainability", "Data & Provenance", "Research"]
-SIDEBAR_TO_PAGE = {"Overview":"Dashboard","Risk Prediction":"Prediction","3D Map":"3D Explorer","Model Insights":"Model Insights","Data Sources":"Data & Provenance","Reports":"Reports & Downloads","Settings":"Settings"}
-MODULE_TO_PAGE = {"Select a module":"Dashboard","2D Map":"2D Map","Historical Event Replay":"Historical Event Replay","Satellite Intelligence":"Satellite Intelligence","Explainable AI":"Explainability","Research Center":"Research Center","Reports & Downloads":"Reports & Downloads"}
-PAGE_TO_SIDEBAR = {"Dashboard":"Overview","Prediction":"Risk Prediction","3D Explorer":"3D Map","2D Map":"3D Map","Historical Event Replay":"3D Map","Satellite Intelligence":"Data Sources","Explainability":"Model Insights","Model Insights":"Model Insights","Data & Provenance":"Data Sources","Research":"Reports","Research Center":"Reports","Reports & Downloads":"Reports","Settings":"Settings"}
-PAGE_TO_TOP = {"Dashboard":"Dashboard","Prediction":"Prediction","3D Explorer":"3D Explorer","2D Map":"3D Explorer","Historical Event Replay":"3D Explorer","Satellite Intelligence":"Data & Provenance","Explainability":"Explainability","Model Insights":"Explainability","Data & Provenance":"Data & Provenance","Research":"Research","Research Center":"Research","Reports & Downloads":"Research","Settings":"Data & Provenance"}
+TOP_NAV = ["Dashboard", "Prediction", "3D Explorer", "Explainability", "Data & Provenance", "Research", "Data & File Management"]
+SIDEBAR_TO_PAGE = {"Overview":"Dashboard","Risk Prediction":"Prediction","3D Map":"3D Explorer","Model Insights":"Model Insights","Data Sources":"Data & Provenance","Reports":"Reports & Downloads","Settings":"Settings","File Management":"Data & File Management"}
+MODULE_TO_PAGE = {"Select a module":"Dashboard","2D Map":"2D Map","Historical Event Replay":"Historical Event Replay","Satellite Intelligence":"Satellite Intelligence","Explainable AI":"Explainability","Research Center":"Research Center","Reports & Downloads":"Reports & Downloads","File Management":"Data & File Management"}
+PAGE_TO_SIDEBAR = {"Dashboard":"Overview","Prediction":"Risk Prediction","3D Explorer":"3D Map","2D Map":"3D Map","Historical Event Replay":"3D Map","Satellite Intelligence":"Data Sources","Explainability":"Model Insights","Model Insights":"Model Insights","Data & Provenance":"Data Sources","Research":"Reports","Research Center":"Reports","Reports & Downloads":"Reports","Settings":"Settings","Data & File Management":"File Management"}
+PAGE_TO_TOP = {"Dashboard":"Dashboard","Prediction":"Prediction","3D Explorer":"3D Explorer","2D Map":"3D Explorer","Historical Event Replay":"3D Explorer","Satellite Intelligence":"Data & Provenance","Explainability":"Explainability","Model Insights":"Explainability","Data & Provenance":"Data & Provenance","Research":"Research","Research Center":"Research","Reports & Downloads":"Research","Settings":"Data & Provenance","Data & File Management":"Data & File Management"}
 def _sync_from_top():
     selected = st.session_state["main_navigation"]
     st.session_state["active_page"] = selected
@@ -265,9 +290,9 @@ page = st.session_state.get("active_page", page_widget)
 # --------------------------------------------------------------------------- #
 with st.sidebar:
     st.markdown('<div class="dash-kicker">MAIN MENU</div>', unsafe_allow_html=True)
-    st.radio("Main Menu", ["Overview", "Risk Prediction", "3D Map", "Model Insights", "Data Sources", "Reports", "Settings"], key="sidebar_navigation", label_visibility="collapsed", on_change=_sync_from_sidebar)
+    st.radio("Main Menu", ["Overview", "Risk Prediction", "3D Map", "Model Insights", "Data Sources", "Reports", "Settings", "File Management"], key="sidebar_navigation", label_visibility="collapsed", on_change=_sync_from_sidebar)
     with st.expander("Additional intelligence modules", expanded=False):
-        st.radio("Platform modules", ["Select a module", "2D Map", "Historical Event Replay", "Satellite Intelligence", "Explainable AI", "Research Center", "Reports & Downloads"], key="module_navigation", label_visibility="collapsed", on_change=_sync_from_module)
+        st.radio("Platform modules", ["Select a module", "2D Map", "Historical Event Replay", "Satellite Intelligence", "Explainable AI", "Research Center", "Reports & Downloads", "File Management"], key="module_navigation", label_visibility="collapsed", on_change=_sync_from_module)
     st.divider()
     st.markdown('<div class="dash-kicker">PROJECT INFO</div>', unsafe_allow_html=True)
     st.caption("Version · local development build")
@@ -412,246 +437,78 @@ if page == "Prediction":
         st.plotly_chart(bar, width="stretch", config={"displayModeBar": False})
 
     # ---- historical rainfall for the chosen station ----
-    if dataset is not None:
+    if prediction_data is not None and not prediction_data.empty:
         st.divider()
-        st.markdown(f"##### ðŸ“ˆ Historical rainfall â€” {station}")
-        hist = (dataset.loc[dataset["location_name"] == station]
-                .groupby("month")
-                .agg(mean_cumulative=("cumulative_rainfall_mm", "mean"),
-                     mean_soil=("soil_moisture_pct", "mean"),
-                     flood_rate=(TARGET, "mean"),
-                     n=(TARGET, "size"))
-                .reset_index())
+        st.markdown(f"##### Historical rainfall — {station}")
+        station_rows = prediction_data.loc[prediction_data["location_name"] == station]
+        if station_rows.empty:
+            st.info(f"The active dataset ({prediction_label}) has no rows for "
+                    f"{station}; showing every row in the dataset instead.")
+            station_rows = prediction_data
+        history = station_rows.copy()
+        history["month"] = pd.to_numeric(history["month"], errors="coerce").fillna(1).astype(int)
+        hist = history.groupby("month").agg(
+            mean_cumulative=("cumulative_rainfall_mm", "mean"),
+            flood_rate=("flood_within_window", "mean"),
+            n=("cumulative_rainfall_mm", "size")).reset_index()
         hist["month_name"] = hist["month"].apply(
             lambda m: pd.Timestamp(2024, m, 1).strftime("%b"))
         fig = go.Figure()
         fig.add_bar(x=hist["month_name"], y=hist["mean_cumulative"],
                     name="Mean cumulative rainfall (mm)", marker_color="#2c7fb8")
-        fig.add_scatter(x=hist["month_name"], y=hist["flood_rate"] * 100,
-                        name="Observed flood rate (%)", yaxis="y2",
-                        mode="lines+markers", line=dict(color="#b03a2e", width=3))
+        has_rate = hist["flood_rate"].notna().any()
+        if has_rate:
+            fig.add_scatter(x=hist["month_name"], y=hist["flood_rate"].fillna(0) * 100,
+                            name="Observed flood rate (%)", yaxis="y2",
+                            mode="lines+markers", line=dict(color="#b03a2e", width=3))
+        rate_upper = (max(hist["flood_rate"].fillna(0).max() * 100 * 1.6 + 1, 2)
+                      if has_rate else 100)
         fig.update_layout(
             height=320, margin=dict(l=10, r=10, t=10, b=10),
             yaxis=dict(title="rainfall (mm)"),
             yaxis2=dict(title="flood rate (%)", overlaying="y", side="right",
-                        showgrid=False, range=[0, max(hist["flood_rate"] * 100) * 1.6 + 1]),
+                        showgrid=False, range=[0, rate_upper]),
             legend=dict(orientation="h", y=1.12),
             paper_bgcolor="rgba(0,0,0,0)", plot_bgcolor="rgba(0,0,0,0)")
         st.plotly_chart(fig, width="stretch")
+        st.caption(f"Source: **{prediction_label}** · {len(history):,} rows · mean of "
+                   "`cumulative_rainfall_mm` by month"
+                   + ("; flood line from the label column." if has_rate
+                      else "; the table has no flood-label column, so no flood line is drawn."))
 
         k1, k2, k3, k4 = st.columns(4)
-        loc_hist = dataset[dataset["location_name"] == station]
-        k1.markdown(card("Records", f"{len(loc_hist):,}", "station-days in dataset"),
+        loc_hist = history
+        flood_mean = loc_hist["flood_within_window"].mean()
+        soil_mean = (loc_hist["soil_moisture_pct"].mean()
+                     if "soil_moisture_pct" in loc_hist else float("nan"))
+        k1.markdown(card("Records", f"{len(loc_hist):,}", "rows in the active dataset"),
                     unsafe_allow_html=True)
-        k2.markdown(card("Observed flood rate", f"{loc_hist[TARGET].mean():.1%}",
+        k2.markdown(card("Observed flood rate",
+                         f"{flood_mean:.1%}" if pd.notna(flood_mean) else "n/a",
                          "in this station's sample"), unsafe_allow_html=True)
         k3.markdown(card("Wettest month",
                          hist.loc[hist['mean_cumulative'].idxmax(), 'month_name'],
                          f"{hist['mean_cumulative'].max():.0f} mm mean"),
                     unsafe_allow_html=True)
         k4.markdown(card("Mean soil moisture",
-                         f"{loc_hist['soil_moisture_pct'].mean():.1f}%",
+                         f"{soil_mean:.1f}%" if pd.notna(soil_mean) else "n/a",
                          "top-layer volumetric"), unsafe_allow_html=True)
 
 # =========================================================================== #
 # 2. LOCATION MAP
 # =========================================================================== #
 elif page == "Dashboard":
-    sar = load_sar_cells()
-    if sar is None:
-        st.error("Historical Sentinel-1 terrain cells are unavailable.")
-    else:
-        events = sar[["event_id", "event_name"]].drop_duplicates().reset_index(drop=True)
-        event_ids = events["event_id"].tolist()
-        if st.session_state.get("dash_event") not in event_ids:
-            st.session_state["dash_event"] = event_ids[0]
-        map_col, risk_col = st.columns([2.25, .84], gap="small")
-        with map_col:
-            with st.container(border=True):
-                title_col, compass_col = st.columns([8,.35])
-                with title_col:
-                    st.markdown('<div class="map-headline"><div class="dash-title">Himachal Pradesh · 3D terrain</div><span>SRTM elevation · historical SAR evidence</span></div>',unsafe_allow_html=True)
-                with compass_col:
-                    st.markdown('<div class="compass">N ↑</div>',unsafe_allow_html=True)
-                st.markdown('<div style="height:8px"></div>',unsafe_allow_html=True)
-                controls=st.columns([1.8,1.35,1.25,1.55])
-                controls[0].selectbox("Historical event",event_ids,
-                    format_func=lambda val:events.loc[events["event_id"]==val,"event_name"].iloc[0],
-                    key="dash_event",label_visibility="collapsed")
-                ev_all=sar.loc[sar["event_id"]==st.session_state["dash_event"]].copy()
-                dates=sorted(ev_all["observation_date"].dropna().astype(str).unique().tolist())
-                if st.session_state.get("sar_selected_date") not in dates:
-                    st.session_state["sar_selected_date"]=dates[0]
-                controls[1].select_slider("Observation date",options=dates,key="sar_selected_date",label_visibility="collapsed")
-                controls[2].radio("View",["3D terrain","2D cells"],horizontal=True,key="terrain_view",label_visibility="collapsed")
-                ids=sorted(ev_all["location_id"].unique())
-                if st.session_state.get("selected_terrain_cell") not in ids:
-                    st.session_state["selected_terrain_cell"]=ids[0]
-                controls[3].selectbox("Inspect cell",ids,key="selected_terrain_cell",label_visibility="collapsed")
-                ev=ev_all.loc[ev_all["observation_date"].astype(str)==st.session_state["sar_selected_date"]].copy()
-                priority={"Rejected":0,"Uncertain":1,"Probable":2,"Confirmed":3}
-                ev["_rank"]=ev["sar_label_confidence"].map(priority).fillna(0)
-                cells=(ev.sort_values("_rank").groupby("location_id",as_index=False)
-                    .agg(latitude=("latitude","mean"),longitude=("longitude","mean"),
-                        elevation=("elevation","mean"),slope=("slope","mean"),
-                        river_distance=("river_distance","mean"),
-                        cumulative_rainfall=("cumulative_rainfall","max"),
-                        sar_confidence=("sar_label_confidence","last"),
-                        sar_new_water_fraction=("sar_new_water_fraction","max")))
-                picked=cells.loc[cells["location_id"]==st.session_state["selected_terrain_cell"]].iloc[0]
-                detected=cells[cells["sar_confidence"].isin(["Probable","Confirmed"])]
-                if st.session_state["terrain_view"]=="3D terrain":
-                    from scipy.spatial import Delaunay
-                    from intelligence_pages import local_xy_km
-                    terrain_x, terrain_y = local_xy_km(cells["longitude"], cells["latitude"])
-                    triangles=Delaunay(pd.DataFrame({"x": terrain_x, "y": terrain_y}).to_numpy()).simplices
-                    terrain_z=cells["elevation"]*2.5/1000
-                    terrain=go.Figure(go.Mesh3d(x=terrain_x,y=terrain_y,z=terrain_z,
-                        customdata=cells[["longitude","latitude","elevation"]].to_numpy(),
-                        i=triangles[:,0],j=triangles[:,1],k=triangles[:,2],
-                        intensity=cells["elevation"],
-                        colorscale=[[0,"#123950"],[.32,"#176680"],[.62,"#258ca0"],[1,"#d7e8c2"]],
-                        showscale=True,opacity=.93,name="SRTM-derived elevation",
-                        colorbar=dict(title="Elevation<br>m",tickfont=dict(color="#b6cadc")),
-                        hovertemplate="Lon %{customdata[0]:.3f}<br>Lat %{customdata[1]:.3f}<br>Elevation %{customdata[2]:.0f} m<extra>Local km display; 2.5x vertical exaggeration</extra>"))
-                    detected=cells[cells["sar_confidence"].isin(["Probable","Confirmed"])]
-                    if not detected.empty:
-                        detected_x, detected_y = local_xy_km(detected["longitude"], detected["latitude"])
-                        terrain.add_trace(go.Scatter3d(x=detected_x,y=detected_y,
-                            z=detected["elevation"]*2.5/1000+.08,mode="markers",name="Historical SAR detection",
-                            marker=dict(size=4,color="#ff6678"),
-                            customdata=detected[["sar_confidence","cumulative_rainfall","river_distance","elevation"]],
-                            hovertemplate="%{customdata[0]}<br>Rain %{customdata[1]:.1f} mm<br>River %{customdata[2]:.2f} km<br>Elevation %{customdata[3]:.0f} m<extra></extra>"))
-                    picked_x, picked_y = local_xy_km(float(picked["longitude"]), float(picked["latitude"]))
-                    terrain.add_trace(go.Scatter3d(x=[picked_x],y=[picked_y],
-                        z=[picked["elevation"]*2.5/1000+.12],mode="markers",name="Selected cell",
-                        marker=dict(size=7,color="#75e8f5",line=dict(color="white",width=1))))
-                    terrain.update_layout(height=195,margin=dict(l=0,r=0,t=0,b=0),
-                        paper_bgcolor="rgba(0,0,0,0)",scene=dict(bgcolor="#091522",
-                        xaxis_title="Easting (km, local)",yaxis_title="Northing (km, local)",zaxis_title="Elevation (m, 2.5x)",
-                        aspectratio=dict(x=2.2,y=1.5,z=1.45),camera=dict(eye=dict(x=1.55,y=1.35,z=1.05)),
-                        xaxis=dict(gridcolor="#20384a",color="#8ca8bf"),
-                        yaxis=dict(gridcolor="#20384a",color="#8ca8bf"),
-                        zaxis=dict(gridcolor="#20384a",color="#8ca8bf",title="Elevation (m, 2.5x)",tickvals=[0,2.5,5,7.5,10,12.5,15],ticktext=["0","1,000","2,000","3,000","4,000","5,000","6,000"])),
-                        legend=dict(x=.02,y=.02,xanchor="left",yanchor="bottom",font=dict(color="#bed1df"),bgcolor="rgba(8,20,32,.7)"))
-                    st.plotly_chart(terrain,width="stretch",config={"scrollZoom":True,"displayModeBar":False})
-                else:
-                    terrain2=px.scatter_geo(cells,lat="latitude",lon="longitude",color="elevation",
-                        hover_name="location_id",hover_data={"elevation":":,.0f","slope":":.1f",
-                        "river_distance":":.2f","sar_confidence":True},
-                        color_continuous_scale=["#123950","#176680","#258ca0","#d7e8c2"],
-                        labels={"elevation":"Elevation (m)"},projection="mercator")
-                    if not detected.empty:
-                        terrain2.add_scattergeo(lon=detected["longitude"],lat=detected["latitude"],
-                            mode="markers",name="Historical SAR detection",marker=dict(size=8,color="#ff6678"))
-                    terrain2.add_scattergeo(lon=[picked["longitude"]],lat=[picked["latitude"]],
-                        mode="markers",name="Selected cell",marker=dict(size=12,color="white",symbol="circle-open"))
-                    terrain2.update_geos(showland=True,landcolor="#091522",showocean=True,
-                        oceancolor="#08131e",showcountries=True,countrycolor="#456176")
-                    terrain2.update_layout(height=195,margin=dict(l=0,r=0,t=0,b=0),
-                        paper_bgcolor="rgba(0,0,0,0)",geo=dict(bgcolor="#091522"),font=dict(color="#c4d6e5"))
-                    st.plotly_chart(terrain2,width="stretch",config={"displayModeBar":False})
-                st.markdown(f'<div class="dash-meta"><span>Elevation {picked["elevation"]:.0f} m · river {picked["river_distance"]:.2f} km</span><span>Historical · {st.session_state["sar_selected_date"]}</span><span>Flood-risk overlay unavailable</span></div>',unsafe_allow_html=True)
-
-        with risk_col:
-            with st.container(border=True):
-                st.markdown('<div class="dash-title">Flood Risk Index</div><div class="dash-subtitle">No validated live score</div>',unsafe_allow_html=True)
-                risk_gauge=go.Figure(go.Pie(labels=["Very High","High","Moderate","Low","Very Low",""],
-                    values=[1,1,1,1,1,5],hole=.68,rotation=180,sort=False,direction="clockwise",
-                    marker=dict(colors=["#ed5367","#fa8d48","#f4c252","#46ce9a","#258cb0","rgba(0,0,0,0)"],
-                        line=dict(color="#0b192b",width=2)),textinfo="none",hoverinfo="skip"))
-                risk_gauge.update_layout(height=116,margin=dict(l=0,r=0,t=0,b=0),
-                    showlegend=False,paper_bgcolor="rgba(0,0,0,0)")
-                risk_gauge.add_annotation(x=.5,y=.28,text="<b>N/A</b><br><span style='font-size:9px'>LIVE SCORE</span>",
-                    showarrow=False,font=dict(size=17,color="#eaf4fb"))
-                st.plotly_chart(risk_gauge,width="stretch",config={"displayModeBar":False})
-                st.markdown('<div class="dash-meta"><span>Category</span><b>Unavailable</b></div><div class="dash-meta"><span>Confidence</span><b>Not validated</b></div>',unsafe_allow_html=True)
-                st.markdown('<div class="dash-alert"><b>Alert inactive</b><br>No validated live rainfall feed or real-trained operational model is connected.</div>',unsafe_allow_html=True)
-
-        mid1,mid2,mid3=st.columns([1.2,.88,1.0],gap="small")
-        with mid1:
-            with st.container(border=True):
-                st.markdown('<div class="dash-title">Risk Trends &amp; Forecast</div><div class="dash-subtitle">Historical rainfall · ERA5-Land archive</div>',unsafe_allow_html=True)
-                trend=ev_all.groupby("observation_date",as_index=False).agg(rainfall=("cumulative_rainfall","mean"))
-                trend["observation_date"]=pd.to_datetime(trend["observation_date"])
-                trend_fig=go.Figure(go.Scatter(x=trend["observation_date"],y=trend["rainfall"],
-                    mode="lines+markers",name="Mean rainfall",line=dict(color="#33b9ed",width=2),
-                    marker=dict(size=4,color="#73def1")))
-                event_marks=ev_all[ev_all["sar_label_confidence"].isin(["Probable","Confirmed"])]
-                if not event_marks.empty:
-                    marks=event_marks.groupby("observation_date")["cumulative_rainfall"].mean().reset_index()
-                    trend_fig.add_scatter(x=pd.to_datetime(marks["observation_date"]),y=marks["cumulative_rainfall"],
-                        mode="markers",name="Historical SAR evidence",marker=dict(color="#ff6576",size=8,symbol="diamond"))
-                trend_fig.update_layout(height=100,margin=dict(l=4,r=3,t=2,b=0),
-                    paper_bgcolor="rgba(0,0,0,0)",plot_bgcolor="rgba(0,0,0,0)",
-                    xaxis=dict(title="",gridcolor="#1c354b",tickfont=dict(size=8)),
-                    yaxis=dict(title="mm",gridcolor="#1c354b",tickfont=dict(size=8)),
-                    legend=dict(orientation="h",y=1.15,font=dict(size=8)))
-                st.plotly_chart(trend_fig,width="stretch",config={"displayModeBar":False})
-                st.markdown('<span class="dash-chip">FORECAST UNAVAILABLE · HISTORICAL OBSERVATIONS ONLY</span>',unsafe_allow_html=True)
-        with mid2:
-            with st.container(border=True):
-                st.markdown('<div class="dash-title">Risk Distribution</div><div class="dash-subtitle">SAR evidence status · not risk bands</div>',unsafe_allow_html=True)
-                counts=cells["sar_confidence"].value_counts()
-                order=["Confirmed","Probable","Uncertain","Rejected"]
-                labels=[name for name in order if name in counts.index]
-                colors={"Confirmed":"#54dfb5","Probable":"#ff6476","Uncertain":"#ffb84d","Rejected":"#35546d"}
-                donut=go.Figure(go.Pie(labels=labels,values=[int(counts[x]) for x in labels],
-                    hole=.7,sort=False,marker=dict(colors=[colors[x] for x in labels],
-                    line=dict(color="#0b192b",width=2)),textinfo="none",
-                    hovertemplate="%{label}: %{value} cells<extra></extra>"))
-                donut.update_layout(height=106,margin=dict(l=0,r=0,t=0,b=0),showlegend=True,
-                    paper_bgcolor="rgba(0,0,0,0)",legend=dict(font=dict(size=8,color="#c5d9e8"),orientation="h",y=-.12))
-                donut.add_annotation(text=f"<b>{len(cells):,}</b><br><span style='font-size:9px'>CELLS</span>",
-                    x=.5,y=.5,showarrow=False,font=dict(color="#eef7ff",size=14))
-                st.plotly_chart(donut,width="stretch",config={"displayModeBar":False})
-        with mid3:
-            with st.container(border=True):
-                st.markdown('<div class="dash-title">Key Insights</div><div class="dash-subtitle">Selected historical event cells</div>',unsafe_allow_html=True)
-                detections=cells[cells["sar_confidence"].isin(["Probable","Confirmed"])]
-                st.markdown(f'<div class="dash-insight"><span class="dash-bullet">●</span>{len(detections)} SAR detections on selected date</div>',unsafe_allow_html=True)
-                st.markdown(f'<div class="dash-insight"><span class="dash-bullet">●</span>Mean cell rainfall {cells["cumulative_rainfall"].mean():.1f} mm</div>',unsafe_allow_html=True)
-                if not detections.empty:
-                    st.markdown(f'<div class="dash-insight"><span class="dash-bullet">●</span>Median river distance {detections["river_distance"].median():.2f} km</div>',unsafe_allow_html=True)
-                    st.markdown(f'<div class="dash-insight"><span class="dash-bullet">●</span>Detected-cell median elevation {detections["elevation"].median():.0f} m</div>',unsafe_allow_html=True)
-                st.caption("Historical labels are evidence, not current flood alerts.")
-                st.button("Detailed analysis",key="dashboard_research",width="stretch",on_click=_navigate_to,args=("Research",))
-
-        bot1,bot2,bot3=st.columns([.95,1.08,1.0],gap="small")
-        with bot1:
-            with st.container(border=True):
-                st.markdown('<div class="dash-title">Model Performance</div><div class="dash-subtitle">Synthetic benchmark · held-out test metrics</div>',unsafe_allow_html=True)
-                metric_values=[("F1-score",test_best["f1"]),("ROC-AUC",test_best["roc_auc"]),("PR-AUC",test_best["pr_auc"])]
-                ring_cols=st.columns(3)
-                for col,(label,value) in zip(ring_cols,metric_values):
-                    col.markdown(f'<div class="metric-ring" style="--progress:{float(value)*100:.1f}%"><span>{float(value):.2f}</span></div><div class="metric-label">{label}</div>',unsafe_allow_html=True)
-                st.button("View details",key="dashboard_model_details",width="stretch",on_click=_navigate_to,args=("Model Insights",))
-        with bot2:
-            with st.container(border=True):
-                st.markdown('<div class="dash-title">Explainable AI</div><div class="dash-subtitle">SHAP summary · simulation-trained model</div>',unsafe_allow_html=True)
-                shap_path=FIGURES_DIR/"18_shap_summary.png"
-                if shap_path.exists():
-                    st.image(str(shap_path),width=220)
-                else:
-                    st.caption("SHAP summary figure unavailable.")
-                st.button("View SHAP",key="dashboard_shap",width="stretch",on_click=_navigate_to,args=("Explainability",))
-        with bot3:
-            with st.container(border=True):
-                st.markdown('<div class="dash-title">Data Sources</div><div class="dash-subtitle">Verified local project sources</div>',unsafe_allow_html=True)
-                multi_meta=json.loads((ROOT/"data"/"processed"/"multi_event_summary.json").read_text(encoding="utf-8"))
-                sar_meta=json.loads((ROOT/"data"/"processed"/"third_event_meta.json").read_text(encoding="utf-8"))
-                gfd_events=len(multi_meta["events"]); sar_events=len(sar_meta["events"])
-                coverage=sum(float(e.get("grid_coverage_event_pct",0)) for e in sar_meta["events"])/max(1,sar_events)
-                st.markdown(f'<span class="source-pill">GFD/DFO · {gfd_events} events</span><span class="source-pill">Sentinel-1 · {sar_events} probable events</span>',unsafe_allow_html=True)
-                st.markdown(f'<div class="dash-meta"><span>{multi_meta["events"][0]["cells"]} GFD cells/event</span><b>{coverage:.1f}% SAR coverage</b></div>',unsafe_allow_html=True)
-                st.markdown('<div style="height:20px"></div>',unsafe_allow_html=True)
-                st.button("View provenance",key="dashboard_provenance",width="stretch",on_click=_navigate_to,args=("Data & Provenance",))
-                st.caption("Historical snapshots; no live feeds.")
+    from dashboard_view import render_dashboard
+    render_dashboard(metrics, best, test_best, thr)
 
 elif page in {"2D Map", "Historical Event Replay", "Satellite Intelligence",
               "Data & Provenance", "Research", "Research Center", "Reports & Downloads"}:
     from intelligence_pages import render_platform_page
     render_platform_page(page, metrics)
+
+elif page == "Data & File Management":
+    from file_manager import render_page as render_file_manager
+    render_file_manager()
 
 elif page == "3D Explorer":
     hero("Himachal Pradesh · 3D Terrain Explorer",
@@ -701,8 +558,30 @@ elif page == "3D Explorer":
         from intelligence_pages import local_xy_km
         terrain_x, terrain_y = local_xy_km(cells["longitude"], cells["latitude"])
         terrain_z = cells["elevation"] * 2.5 / 1000
+        demo = dataset_context.active_dem()
         fig3 = go.Figure()
-        if show_terrain:
+        if show_terrain and demo is not None:
+            import numpy as np
+            array = np.asarray(demo["array"], dtype=float)
+            lon_min, lat_min, lon_max, lat_max = demo["bounds"]
+            grid_lon = np.linspace(lon_min, lon_max, array.shape[1])
+            grid_lat = np.linspace(lat_max, lat_min, array.shape[0])
+            grid_z = np.where(np.isfinite(array), array * 2.5 / 1000.0, np.nan)
+            fig3.add_trace(go.Surface(
+                x=grid_lon, y=grid_lat, z=grid_z,
+                colorscale=[[0, "#123a50"], [.35, "#16738a"], [.65, "#41b9c5"],
+                            [1, "#d7e8c2"]], showscale=True, opacity=.96,
+                colorbar=dict(title="Elevation<br>m", tickfont=dict(color="#b6cadc")),
+                name="Uploaded DEM surface",
+                customdata=np.where(np.isfinite(array), array, np.nan),
+                hovertemplate="Lon %{x:.3f}<br>Lat %{y:.3f}<br>Elevation "
+                              "%{customdata:.0f} m<extra>" + str(demo["label"]) +
+                              "</extra>"))
+            st.caption(f"Elevation surface regenerated from **{demo['label']}** "
+                       f"({demo['shape'][0]}×{demo['shape'][1]} sampled cells, "
+                       f"{demo['min']:.0f}–{demo['max']:.0f} m, CRS {demo['crs']}). "
+                       "The model and its stored metrics are unchanged.")
+        elif show_terrain:
             from scipy.spatial import Delaunay
             triangles = Delaunay(pd.DataFrame({"x": terrain_x, "y": terrain_y}).to_numpy()).simplices
             fig3.add_trace(go.Mesh3d(

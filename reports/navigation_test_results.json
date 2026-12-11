@@ -91,10 +91,17 @@
       "exceptions": [],
       "plotly_charts": 0,
       "downloads": 0
+    },
+    {
+      "route": "Data & File Management",
+      "status": "PASS",
+      "exceptions": [],
+      "plotly_charts": 0,
+      "downloads": 0
     }
   ],
   "counts": {
-    "PASS": 13,
+    "PASS": 14,
     "FAIL": 0
   }
 }

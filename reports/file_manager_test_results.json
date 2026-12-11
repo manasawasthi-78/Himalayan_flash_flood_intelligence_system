@@ -1,0 +1,459 @@
+{
+  "generated_at": "2026-12-03T00:29:27",
+  "upload_root_used": "C:\\Users\\manas\\AppData\\Local\\Temp\\floodrisk_fm_test_etit8ean\\uploads",
+  "counts": {
+    "PASS": 75
+  },
+  "checks": [
+    {
+      "area": "1. every supported format",
+      "check": "store valid.csv",
+      "status": "PASS",
+      "detail": "stored \u00b7 format CSV table \u00b7 stored"
+    },
+    {
+      "area": "1. every supported format",
+      "check": "store table.xlsx",
+      "status": "PASS",
+      "detail": "stored \u00b7 format Excel workbook \u00b7 stored"
+    },
+    {
+      "area": "1. every supported format",
+      "check": "store legacy.xls",
+      "status": "PASS",
+      "detail": "stored \u00b7 format Excel workbook (legacy) \u00b7 stored \u00b7 1 warning(s)"
+    },
+    {
+      "area": "1. every supported format",
+      "check": "store table.parquet",
+      "status": "PASS",
+      "detail": "stored \u00b7 format Parquet table \u00b7 stored"
+    },
+    {
+      "area": "1. every supported format",
+      "check": "store report.pdf",
+      "status": "PASS",
+      "detail": "stored \u00b7 format PDF document \u00b7 stored"
+    },
+    {
+      "area": "1. every supported format",
+      "check": "store notes.docx",
+      "status": "PASS",
+      "detail": "stored \u00b7 format Word document \u00b7 stored"
+    },
+    {
+      "area": "1. every supported format",
+      "check": "store notes.txt",
+      "status": "PASS",
+      "detail": "stored \u00b7 format Plain text \u00b7 stored"
+    },
+    {
+      "area": "1. every supported format",
+      "check": "store notes.md",
+      "status": "PASS",
+      "detail": "stored \u00b7 format Markdown \u00b7 stored"
+    },
+    {
+      "area": "1. every supported format",
+      "check": "store payload.json",
+      "status": "PASS",
+      "detail": "stored \u00b7 format JSON \u00b7 stored"
+    },
+    {
+      "area": "1. every supported format",
+      "check": "store extent.geojson",
+      "status": "PASS",
+      "detail": "stored \u00b7 format GeoJSON \u00b7 stored"
+    },
+    {
+      "area": "1. every supported format",
+      "check": "store safe.zip",
+      "status": "PASS",
+      "detail": "stored \u00b7 format ZIP archive \u00b7 stored"
+    },
+    {
+      "area": "1. every supported format",
+      "check": "store dem.tif",
+      "status": "PASS",
+      "detail": "stored \u00b7 format GeoTIFF \u00b7 stored"
+    },
+    {
+      "area": "1. every supported format",
+      "check": "store preview.png",
+      "status": "PASS",
+      "detail": "stored \u00b7 format PNG image \u00b7 stored"
+    },
+    {
+      "area": "1. every supported format",
+      "check": "store legacy.doc",
+      "status": "PASS",
+      "detail": "stored \u00b7 format Word document (legacy) \u00b7 stored \u00b7 1 warning(s)"
+    },
+    {
+      "area": "1. every supported format",
+      "check": "preview valid.csv",
+      "status": "PASS",
+      "detail": "preview kind table (expected table)"
+    },
+    {
+      "area": "1. every supported format",
+      "check": "preview table.xlsx",
+      "status": "PASS",
+      "detail": "preview kind table (expected table)"
+    },
+    {
+      "area": "1. every supported format",
+      "check": "preview legacy.xls",
+      "status": "PASS",
+      "detail": "preview kind table (expected table)"
+    },
+    {
+      "area": "1. every supported format",
+      "check": "preview table.parquet",
+      "status": "PASS",
+      "detail": "preview kind table (expected table)"
+    },
+    {
+      "area": "1. every supported format",
+      "check": "preview report.pdf",
+      "status": "PASS",
+      "detail": "preview kind text (expected text)"
+    },
+    {
+      "area": "1. every supported format",
+      "check": "preview notes.docx",
+      "status": "PASS",
+      "detail": "preview kind text (expected text)"
+    },
+    {
+      "area": "1. every supported format",
+      "check": "preview notes.txt",
+      "status": "PASS",
+      "detail": "preview kind text (expected text)"
+    },
+    {
+      "area": "1. every supported format",
+      "check": "preview notes.md",
+      "status": "PASS",
+      "detail": "preview kind text (expected text)"
+    },
+    {
+      "area": "1. every supported format",
+      "check": "preview payload.json",
+      "status": "PASS",
+      "detail": "preview kind json (expected json)"
+    },
+    {
+      "area": "1. every supported format",
+      "check": "preview extent.geojson",
+      "status": "PASS",
+      "detail": "preview kind geojson (expected geojson)"
+    },
+    {
+      "area": "1. every supported format",
+      "check": "preview safe.zip",
+      "status": "PASS",
+      "detail": "preview kind archive (expected archive)"
+    },
+    {
+      "area": "1. every supported format",
+      "check": "preview dem.tif",
+      "status": "PASS",
+      "detail": "preview kind raster (expected raster)"
+    },
+    {
+      "area": "1. every supported format",
+      "check": "preview preview.png",
+      "status": "PASS",
+      "detail": "preview kind image (expected image)"
+    },
+    {
+      "area": "1. every supported format",
+      "check": "preview legacy.doc",
+      "status": "PASS",
+      "detail": "preview kind unsupported (expected unsupported) \u2014 Legacy binary .doc cannot be parsed safely. The original file is stored unchanged; convert it to .docx for a text preview."
+    },
+    {
+      "area": "1. every supported format",
+      "check": "CSV preview reports rows, columns and missing values",
+      "status": "PASS",
+      "detail": "12 rows \u00d7 15 columns, 0 missing cells, 15 column entries"
+    },
+    {
+      "area": "1. every supported format",
+      "check": "Excel preview exposes worksheets",
+      "status": "PASS",
+      "detail": "sheets ['Sheet1']"
+    },
+    {
+      "area": "1. every supported format",
+      "check": "PDF text is extracted",
+      "status": "PASS",
+      "detail": "1 page(s), 49 characters"
+    },
+    {
+      "area": "1. every supported format",
+      "check": "DOCX text and tables are extracted",
+      "status": "PASS",
+      "detail": "2 paragraphs, 1 table"
+    },
+    {
+      "area": "1. every supported format",
+      "check": "GeoJSON preview counts features and geometry types",
+      "status": "PASS",
+      "detail": "2 features \u00b7 {'Point': 1, 'Polygon': 1}"
+    },
+    {
+      "area": "1. every supported format",
+      "check": "GeoJSON map builds traces",
+      "status": "PASS",
+      "detail": "2 traces"
+    },
+    {
+      "area": "1. every supported format",
+      "check": "GeoTIFF preview reports metadata and WGS84 bounds",
+      "status": "PASS",
+      "detail": "30\u00d720, 1 band, CRS EPSG:4326, bounds (76.0, 31.0, 77.0, 32.0)"
+    },
+    {
+      "area": "1. every supported format",
+      "check": "image preview reports dimensions",
+      "status": "PASS",
+      "detail": "64\u00d748 RGB"
+    },
+    {
+      "area": "1. every supported format",
+      "check": "ZIP preview lists entries without extracting",
+      "status": "PASS",
+      "detail": "2 entries, 0 unsafe"
+    },
+    {
+      "area": "1. every supported format",
+      "check": "legacy .doc is stored but preview is declared unavailable",
+      "status": "PASS",
+      "detail": "Legacy binary .doc cannot be parsed safely. The original file is stored unchanged; convert it to .docx for a text preview."
+    },
+    {
+      "area": "2. archive safety",
+      "check": "unsafe archive is accepted but flagged",
+      "status": "PASS",
+      "detail": "stored \u00b7 warnings ['3 unsafe archive entries detected; the archive is never extracted']"
+    },
+    {
+      "area": "2. archive safety",
+      "check": "absolute, traversal and symlink entries are detected",
+      "status": "PASS",
+      "detail": "{\"../evil.txt\": [\"parent-directory traversal\"], \"/absolute.txt\": [\"absolute path\"], \"link.txt\": [\"symbolic link\"]}"
+    },
+    {
+      "area": "2. archive safety",
+      "check": "hostile archive entries are never written to disk",
+      "status": "PASS",
+      "detail": "0 escaped file(s) found under the upload root"
+    },
+    {
+      "area": "3. duplicates, collisions and traversal",
+      "check": "identical content is rejected as a duplicate",
+      "status": "PASS",
+      "detail": "identical content is already stored as 'valid.csv' in Flood Datasets"
+    },
+    {
+      "area": "3. duplicates, collisions and traversal",
+      "check": "same filename with new content never overwrites",
+      "status": "PASS",
+      "detail": "stored as notes_2.txt; original bytes unchanged"
+    },
+    {
+      "area": "3. duplicates, collisions and traversal",
+      "check": "traversal filename is reduced to a safe basename",
+      "status": "PASS",
+      "detail": "stored inside files\\other_files"
+    },
+    {
+      "area": "3. duplicates, collisions and traversal",
+      "check": "filename sanitiser handles reserved names, symbols and length",
+      "status": "PASS",
+      "detail": "'_CON.csv', 'weird__na_me.txt', length 94"
+    },
+    {
+      "area": "3. duplicates, collisions and traversal",
+      "check": "stored bytes are exactly the uploaded bytes",
+      "status": "PASS",
+      "detail": "42 bytes verified on disk"
+    },
+    {
+      "area": "4. invalid, corrupted and oversized files",
+      "check": "reject broken.png",
+      "status": "PASS",
+      "detail": "not a PNG image (bad signature)"
+    },
+    {
+      "area": "4. invalid, corrupted and oversized files",
+      "check": "reject broken.zip",
+      "status": "PASS",
+      "detail": "not a valid ZIP archive (File is not a zip file)"
+    },
+    {
+      "area": "4. invalid, corrupted and oversized files",
+      "check": "reject binary.csv",
+      "status": "PASS",
+      "detail": "file contains binary (NUL) bytes and is not readable text"
+    },
+    {
+      "area": "4. invalid, corrupted and oversized files",
+      "check": "reject empty.csv",
+      "status": "PASS",
+      "detail": "file is empty"
+    },
+    {
+      "area": "4. invalid, corrupted and oversized files",
+      "check": "reject unsupported extension",
+      "status": "PASS",
+      "detail": "unsupported file type '.exe'"
+    },
+    {
+      "area": "4. invalid, corrupted and oversized files",
+      "check": "reject a renamed file whose content does not match",
+      "status": "PASS",
+      "detail": "not a PDF (missing %PDF header)"
+    },
+    {
+      "area": "4. invalid, corrupted and oversized files",
+      "check": "reject an unknown category",
+      "status": "PASS",
+      "detail": "choose a valid category"
+    },
+    {
+      "area": "4. invalid, corrupted and oversized files",
+      "check": "reject a file over the size limit",
+      "status": "PASS",
+      "detail": "file is 804 B, limit is 256 B"
+    },
+    {
+      "area": "5. single and multiple uploads",
+      "check": "five-file batch stores every file",
+      "status": "PASS",
+      "detail": "5/5 stored"
+    },
+    {
+      "area": "5. single and multiple uploads",
+      "check": "category and description are persisted",
+      "status": "PASS",
+      "detail": "Rainfall Data \u00b7 batch item 0"
+    },
+    {
+      "area": "5. single and multiple uploads",
+      "check": "storage summary counts files and bytes",
+      "status": "PASS",
+      "detail": "22 files, 74.0 KB, 4 categories"
+    },
+    {
+      "area": "6. analysis import gate",
+      "check": "schema validation rejects a table without modelling columns",
+      "status": "PASS",
+      "detail": "0/14 required modelling columns present; missing ['rainfall_intensity_mm_hr', 'cumulative_rainfall_mm', 'soil_moisture_pct', 'slope_deg', 'elevation_m', 'river_proximity_m', 'drainage_density_km_per_km2', 'temperature_c', 'humidity_pct', 'prev_rainfall_history_mm', 'latitude', 'longitude', 'prediction_window_hr', 'land_cover']"
+    },
+    {
+      "area": "6. analysis import gate",
+      "check": "schema validation accepts the modelling schema",
+      "status": "PASS",
+      "detail": "12 rows \u00d7 15 columns, 22 PASS checks"
+    },
+    {
+      "area": "6. analysis import gate",
+      "check": "import without explicit confirmation is blocked",
+      "status": "PASS",
+      "detail": "explicit user confirmation is required before import"
+    },
+    {
+      "area": "6. analysis import gate",
+      "check": "invalid schema cannot be imported even when confirmed",
+      "status": "PASS",
+      "detail": "validation failed: 0/14 required modelling columns present; missing ['rainfall_intensity_mm_hr', 'cumulative_rainfall_mm', 'soil_moisture_pct', 'slope_deg', 'elevation_m', 'river_proximity_m', 'drainage_density_km_per_km2', 'temperature_c', 'humidity_pct', 'prev_rainfall_history_mm', 'latitude', 'longitude', 'prediction_window_hr', 'land_cover']"
+    },
+    {
+      "area": "6. analysis import gate",
+      "check": "confirmed valid import writes a separate validated copy",
+      "status": "PASS",
+      "detail": "validated copy written to imported/valid.validated.csv"
+    },
+    {
+      "area": "6. analysis import gate",
+      "check": "import leaves project datasets and model artefacts byte-identical",
+      "status": "PASS",
+      "detail": "3 guarded file(s) unchanged"
+    },
+    {
+      "area": "6. analysis import gate",
+      "check": "Phase 4.7 gate is NO-GO and fails closed",
+      "status": "PASS",
+      "detail": "NO-GO \u00b7 reports/DATASET_READINESS_REPORT.md"
+    },
+    {
+      "area": "6. analysis import gate",
+      "check": "import record cannot enable training",
+      "status": "PASS",
+      "detail": "training_permitted=False, gate=NO-GO"
+    },
+    {
+      "area": "6. analysis import gate",
+      "check": "active training table is reported and unchanged",
+      "status": "PASS",
+      "detail": "data/processed/flood_risk_clean.csv \u00b7 2.7 MB \u00b7 6a01631dee2ff9d1\u2026"
+    },
+    {
+      "area": "6. analysis import gate",
+      "check": "module contains no training entry point",
+      "status": "PASS",
+      "detail": "no training call, fit or model serialisation in the upload centre"
+    },
+    {
+      "area": "7. deletion",
+      "check": "delete removes the file and its registry entry",
+      "status": "PASS",
+      "detail": "removed notes.md"
+    },
+    {
+      "area": "7. deletion",
+      "check": "deleting an unknown id reports not_found",
+      "status": "PASS",
+      "detail": "no stored file has that id"
+    },
+    {
+      "area": "7. deletion",
+      "check": "deleting one file never removes another",
+      "status": "PASS",
+      "detail": "survivor 601b3592c11d intact after deleting 16352919b640"
+    },
+    {
+      "area": "8. restart persistence",
+      "check": "a fresh process sees the same registry",
+      "status": "PASS",
+      "detail": "new process read 21 records (expected 21); id 224373999b24"
+    },
+    {
+      "area": "9. registry integrity",
+      "check": "clean registry passes integrity check",
+      "status": "PASS",
+      "detail": "missing 0, orphans 0"
+    },
+    {
+      "area": "9. registry integrity",
+      "check": "orphan files are reported",
+      "status": "PASS",
+      "detail": "orphans ['files/orphan.txt']"
+    },
+    {
+      "area": "10. dashboard wiring",
+      "check": "top navigation exposes Data & File Management",
+      "status": "PASS",
+      "detail": "top nav, sidebar and module selector entries present"
+    },
+    {
+      "area": "10. dashboard wiring",
+      "check": "page dispatches to the file manager module",
+      "status": "PASS",
+      "detail": "dispatch branch found"
+    }
+  ]
+}

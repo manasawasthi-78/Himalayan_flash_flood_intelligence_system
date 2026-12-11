@@ -13,7 +13,7 @@ PAGES = [
     "Dashboard", "Prediction", "2D Map", "3D Explorer",
     "Historical Event Replay", "Satellite Intelligence", "Model Insights",
     "Explainability", "Data & Provenance", "Research", "Research Center",
-    "Reports & Downloads", "Settings",
+    "Reports & Downloads", "Settings", "Data & File Management",
 ]
 
 

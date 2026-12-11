@@ -1,6 +1,6 @@
 # Functional Test Report — Flash-Flood Risk Prediction Dashboard
 
-**Generated:** 2026-11-24T11:29:54  
+**Generated:** 2026-12-03T01:01:46  
 **Checks:** 65 — ✅ PASS 63, ⚠️ WARN 2
 
 > **Scope of these results.** The model was trained on a **simulated** dataset

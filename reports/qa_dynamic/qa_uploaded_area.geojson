@@ -1,0 +1,51 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "QA uploaded footprint"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.2,
+              31.3
+            ],
+            [
+              77.6,
+              31.3
+            ],
+            [
+              77.6,
+              31.6
+            ],
+            [
+              77.2,
+              31.6
+            ],
+            [
+              77.2,
+              31.3
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "QA summit marker"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4,
+          31.45
+        ]
+      }
+    }
+  ]
+}
